@@ -1,0 +1,492 @@
+@charset "utf-8";
+
+@import url('https://fonts.googleapis.com/css2?family=East+Sea+Dokdo&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.hero {
+  width: 100%;
+  height: 100vh;
+  background-image: url('../img/hero.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* 상단 헤더 */
+header {
+  width: 75%;
+  margin: 0 auto;
+  height: 90px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+/* 로고 */
+.logo img {
+  width: 50px;
+  display: block;
+}
+
+/* 햄버거 메뉴 */
+.menu-btn {
+  width: 30px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* 햄버거 메뉴 가로줄 */
+.menu-btn span {
+  display: block;
+  width: 100%;
+  height: 1px;
+  background-color: white;
+  margin: 6px 0;
+}
+
+/* 메인 문구 */
+.hero-text {
+  width: 75%;
+  margin: 0 auto;
+  padding-top: 50px;
+  color: white;
+}
+
+.hero-text h1 {
+  font-family: 'East Sea Dokdo', cursive;
+  font-size: 120px;
+  font-weight: 400;
+  line-height: 1.1;
+  letter-spacing: 0;
+}
+
+/* 노란색 구분선 */
+.hero-line {
+  width: 45px;
+  height: 2px;
+  background-color: #f2d34e;
+  margin: 35px 0 20px;
+}
+
+/* 메인 설명 문구 */
+.hero-text p {
+  font-size: 18px;
+  font-weight: 300;
+  line-height: 1.8;
+}
+
+/* 주요 서비스 바로가기 */
+.quick-menu {
+  width: 75%;
+  margin: 0 auto;
+  padding: 50px 0 70px;
+  border-bottom: 1px solid #ccc;
+}
+
+.quick-menu h2 {
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+/* 서비스 카드 배치 */
+.quick-list {
+  display: flex;
+  gap: 16px;
+}
+
+/* 개별 서비스 카드 */
+.quick-item {
+  flex: 1;
+  min-height: 180px;
+  padding: 25px;
+  border: 1px solid #ccc;
+  text-decoration: none;
+  color: #222;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.quick-item h3 {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.quick-item p {
+  font-size: 14px;
+}
+
+/* 서비스 카드 디테일 */
+.quick-item {
+  position: relative;
+  justify-content: flex-start;
+  background-color: #fff;
+  transition: background-color 0.4s ease,
+    border-color 0.4s ease;
+}
+
+/* 서비스 아이콘 */
+.quick-item svg {
+  width: 30px;
+  height: 30px;
+  stroke-width: 1.2px;
+  margin-bottom: 25px;
+}
+
+/* 오른쪽 아래 화살표 */
+.quick-item .arrow {
+  position: absolute;
+  right: 20px;
+  bottom: 20px;
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  transition: transform 0.3s;
+}
+
+/* 마우스 호버 효과 */
+.quick-item:hover {
+  background-color: #f2d34e;
+  border-color: #f2d34e;
+}
+
+.quick-item:hover .arrow {
+  transform: translate(3px, -3px);
+}
+
+.quick-item:focus:not(:focus-visible) {
+  outline: none;
+}
+
+.quick-item:focus-visible {
+  outline: 2px solid #f2d34e;
+  outline-offset: 4px;
+}
+
+/* 천일 소식 */
+.news {
+  width: 75%;
+  margin: 0 auto;
+  padding: 60px 0 100px;
+}
+
+.news h2 {
+  font-size: 36px;
+  font-weight: 400;
+  margin-bottom: 50px;
+  color: #333;
+}
+
+/* 소식 목록 */
+.news-list {
+  list-style: none;
+}
+
+.news-list li {
+  border-bottom: 1px solid #ddd;
+}
+
+/* 소식 제목과 날짜 */
+.news-list a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 30px 0;
+  text-decoration: none;
+  color: #333;
+  transition: color 0.3s ease;
+}
+
+.news-list span {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.news-list time {
+  font-size: 14px;
+  color: #666;
+  flex-shrink: 0;
+}
+
+/* 마우스 호버 효과 */
+.news-list a:hover {
+  color: #b59b29;
+}
+/* 천일고속 이야기 */
+.history {
+    width: 80%;
+    margin: 0 auto;
+    padding: 30px 0 120px;
+}
+
+/* 스토리 제목 */
+.history-title {
+    text-align: center;
+}
+
+.history-title p {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.history-title h2 {
+    font-size: 42px;
+    font-weight: 400;
+}
+
+/* 연도 선택 버튼 */
+.history-tabs {
+    display: flex;
+    justify-content: center;
+    gap: 70px;
+    margin: 40px 0;
+}
+
+.history-tabs button {
+    background: none;
+    border: none;
+    border-bottom: 1px solid #ccc;
+    padding: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.history-tabs button.active {
+    border-color: #f2d34e;
+    font-weight: bold;
+}
+
+/* 타임라인 구분선 */
+.history-line {
+    width: 100%;
+    height: 2px;
+    background: linear-gradient(
+        to right,
+        #f2d34e 10%,
+        #333 10%
+    );
+    margin-bottom: 30px;
+}
+/* 스토리 슬라이드 */
+.history-slider {
+    position: relative;
+}
+
+.history-content {
+    display: grid;
+    grid-template-columns: 44% 28% 1fr;
+    gap: 30px;
+}
+
+/* 메인 역사 사진 */
+.history-img img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+
+.history-img p {
+    font-size: 12px;
+    color: #777;
+    margin-top: 10px;
+}
+
+/* 역사 설명 */
+.history-text h3 {
+    font-size: 56px;
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+.history-text h4 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.history-text p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #555;
+}
+
+/* 다음 사진 미리보기 */
+.history-next-img img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+
+/* 좌우 화살표 */
+.history-prev,
+.history-next {
+    position: absolute;
+    top: 175px;
+    transform: translateY(-50%);
+    width: 40px;
+    height: 40px;
+    border: 1px solid #ccc;
+    border-radius: 50%;
+    background: white;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.3s;
+}
+
+.history-prev {
+    left: -60px;
+}
+
+.history-next {
+    right: -60px;
+}
+
+.history-prev:hover,
+.history-next:hover {
+    background: #f2d34e;
+    border-color: #f2d34e;
+}
+/* 사업소개 */
+.service {
+    width: 75%;
+    margin: 0 auto;
+    padding: 60px 0 100px;
+}
+
+.service-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 50px;
+}
+
+.service-title p {
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.service-title h2 {
+    font-size: 32px;
+    font-weight: 400;
+}
+
+/* 사업소개 전체 보기 */
+.service-more {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #333;
+    color: #333;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.service-more svg {
+    width: 16px;
+    height: 16px;
+}
+
+/* 사업소개 카드 배치 */
+.service-list {
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    gap: 20px;
+}
+
+.service-list a {
+    text-decoration: none;
+}
+
+/* 왼쪽 카드 */
+.service-left {
+    color: #222;
+}
+
+.service-left img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+.service-left h3 {
+    font-size: 20px;
+}
+
+.service-left p {
+    font-size: 14px;
+    color: #666;
+    margin-top: 10px;
+}
+/* 오른쪽 카드 */
+.service-right {
+    background-color: #141414;
+    color: white;
+    padding: 25px;
+}
+
+.service-right span {
+    color: #f2d34e;
+    font-size: 14px;
+}
+
+.service-right h3 {
+    font-size: 26px;
+    font-weight: 400;
+    line-height: 1.5;
+    margin: 15px 0;
+}
+
+.service-right p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #ccc;
+    margin-bottom: 25px;
+}
+
+.service-right img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+/* 카드 하단 문구 및 화살표 */
+.service-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.service-info svg {
+    width: 18px;
+    height: 18px;
+}
+
+.service-right .service-info {
+    padding-bottom: 10px;
+    border-bottom: 1px solid #777;
+}
+
+/* 사진 확대 효과 */
+.service-photo {
+    overflow: hidden;
+}
+
+.service-photo img {
+    display: block;
+    transition: transform 0.6s ease;
+}
+
+.service-list a:hover img {
+    transform: scale(1.05);
+}
