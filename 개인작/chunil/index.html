@@ -141,58 +141,97 @@
 
   </section>
   <!-- 사업소개 -->
-  <section class="service">
-
-    <div class="service-title">
-      <div>
-        <p>사업소개</p>
-        <h2>이동의 기본에 충실한 서비스</h2>
+  <section class="service" aria-labelledby="service-title">
+    <div class="service-inner">
+      <div class="service-title">
+        <div>
+          <p>사업소개</p>
+          <h2 id="service-title">이동의 기본에 충실한 서비스</h2>
+        </div>
+        <!-- 사업소개 카드와 전체 보기의 이동 주소는 피그마에 지정되지 않았습니다. -->
+        <span class="service-more">사업 소개 전체 보기 <span aria-hidden="true">↗</span></span>
       </div>
 
-      <a href="#" class="service-more">
-        사업 소개 전체 보기
-        <i data-lucide="arrow-up-right"></i>
-      </a>
+      <div class="service-list">
+        <article class="service-left">
+          <div class="service-photo">
+            <img src="img/business-passenger.jpg" alt="승강장에서 출발을 준비하는 고속버스" width="1376" height="768" loading="lazy">
+          </div>
+          <div class="service-info">
+            <div>
+              <h3>고속버스 여객운송</h3>
+              <p>도시와 도시 사이, 일상과 여행을 이어갑니다.</p>
+            </div>
+            <span class="service-arrow" aria-hidden="true">↗</span>
+          </div>
+        </article>
+
+        <article class="service-right">
+          <div class="service-parcel-copy">
+            <span class="service-number">02</span>
+            <h3>마음을 담은<br>짐까지, 함께.</h3>
+            <p>고속버스 소화물 운송<br>노선과 접수 방법을 안내합니다.</p>
+          </div>
+          <div class="service-photo">
+            <img src="img/business-parcel.jpg" alt="고속버스 화물칸에 소화물을 싣는 모습" width="1264" height="848" loading="lazy">
+          </div>
+          <div class="service-info">
+            <p>소화물 이용안내</p>
+            <span class="service-arrow" aria-hidden="true">↗</span>
+          </div>
+        </article>
+      </div>
     </div>
 
-    <div class="service-list">
+    <section class="service-talent" aria-labelledby="service-talent-title">
+      <div class="service-talent-heading">
+        <p class="service-kicker">인재상</p>
+        <h2 id="service-talent-title">천일고속이 기다리는 사람</h2>
+        <p>정성과 신뢰의 가치를 함께 이어갑니다.</p>
+      </div>
 
-      <!-- 고속버스 여객운송 -->
-      <a href="#" class="service-left">
-        <div class="service-photo">
-          <img src="img/service02.png" alt="고속버스 승차">
-        </div>
+      <ul class="service-values">
+        <li>
+          <img src="img/talent01.png" alt="버스 옆에 서 있는 기사" width="1456" height="816" loading="lazy">
+          <div class="service-value-copy">
+            <span class="service-number">01</span>
+            <h3>신뢰</h3>
+            <p>작은 약속도 소중히 여기며<br> 고객과 동료의 믿음에 답하는 사람</p>
+          </div>
+        </li>
+        <li>
+          <img src="img/talent02.png" alt="출발 전에 차량을 점검하는 기사" width="1456" height="816" loading="lazy">
+          <div class="service-value-copy">
+            <span class="service-number">02</span>
+            <h3>책임감</h3>
+            <p>안전을 최우선으로 생각하고<br> 맡은 일에 끝까지 책임지는 사람</p>
+          </div>
+        </li>
+        <li>
+          <img src="img/business-diligence.jpg" alt="고속버스 좌석을 관리하는 직원" width="1264" height="848" loading="lazy">
+          <div class="service-value-copy">
+            <span class="service-number">03</span>
+            <h3>성실함</h3>
+            <p>보이지 않는 순간에도 기본을 지키며<br> 꾸준히 배우고 성장하는 사람</p>
+          </div>
+        </li>
+        <li>
+          <img src="img/business-customer.jpg" alt="승객을 안내하는 직원" width="1264" height="848" loading="lazy">
+          <div class="service-value-copy">
+            <span class="service-number">04</span>
+            <h3>고객 중심</h3>
+            <p>고객의 입장에서 생각하고<br> 따뜻한 정성으로 함께하는 사람</p>
+          </div>
+        </li>
+      </ul>
 
-        <div class="service-info">
-          <h3>고속버스 여객운송</h3>
-          <i data-lucide="arrow-up-right"></i>
-        </div>
-
-        <p>도시와 도시 사이, 일상과 여행을 이어갑니다.</p>
-      </a>
-
-      <!-- 소화물 운송 -->
-      <a href="#" class="service-right">
-        <span>02</span>
-
-        <h3>마음을 담은<br>짐까지, 함께.</h3>
-
-        <p>
-          고속버스 소화물 운송<br>
-          노선과 접수 방법을 안내합니다.
-        </p>
-
-        <div class="service-photo">
-          <img src="img/service01.png" alt="소화물 운송">
-        </div>
-
-        <div class="service-info">
-          <h4>소화물 이용안내</h4>
-          <i data-lucide="arrow-up-right"></i>
-        </div>
-      </a>
-
-     </div>
+      <nav class="service-recruit" aria-label="채용 정보">
+        <a href="https://www.chunilexpress.com/recruit/jobinfo.asp" target="_blank" rel="noopener">근무환경 <span aria-hidden="true">↗</span></a>
+        <a href="https://www.chunilexpress.com/recruit/welfare.asp" target="_blank" rel="noopener">복리후생 <span aria-hidden="true">↗</span></a>
+        <a href="https://www.chunilexpress.com/recruit/jobinfo.asp" target="_blank" rel="noopener">채용절차 <span aria-hidden="true">↗</span></a>
+      </nav>
+      <div class="service-divider" aria-hidden="true"></div>
+    </section>
   </section>
 
   askfadfaejoalabs
