@@ -84,36 +84,46 @@ if (historySection) {
   const tabs = [...historySection.querySelectorAll('[data-history]')];
   const deck = historySection.querySelector('.history-deck');
   const panel = historySection.querySelector('.history-main');
-  const photo = historySection.querySelector('#history-photo');
-  const preview = historySection.querySelector('#history-preview');
-  const year = historySection.querySelector('#history-year');
-  const title = historySection.querySelector('#history-story-title');
-  const description = historySection.querySelector('#history-description');
-  const caption = historySection.querySelector('#history-caption');
   const status = historySection.querySelector('#history-status');
+  const viewport = document.createElement('div');
+  viewport.className = 'history-window';
+  panel.before(viewport);
+
+  // 세 장을 미리 배치해 이미지 로딩과 설명 길이에 따른 높이 변화를 줄입니다.
+  const slides = stories.map((story, index) => {
+    const slide = index === 0 ? panel : panel.cloneNode(true);
+    if (index) slide.querySelectorAll('[id]').forEach(node => node.removeAttribute('id'));
+    const photo = slide.querySelector('.history-photo img');
+    photo.src = story.image;
+    photo.alt = story.alt;
+    slide.querySelector('.history-preview img').src = stories[(index + 1) % stories.length].image;
+    slide.querySelector('.history-year').textContent = story.year;
+    slide.querySelector('h3').textContent = story.title;
+    slide.querySelector('.history-text p:last-child').textContent = story.description;
+    slide.querySelector('figcaption').textContent = story.caption;
+    slide.setAttribute('aria-hidden', String(index !== 0));
+    viewport.append(slide);
+    return slide;
+  });
+
   let current = 0;
   let touchStart = null;
 
   function showStory(next, focus = false) {
     const index = (next + stories.length) % stories.length;
-    if (index === current) {
-      if (focus) tabs[index].focus();
-      return;
-    }
-    current = index;
-    const story = stories[index];
-    photo.src = story.image;
-    photo.alt = story.alt;
-    preview.src = stories[(index + 1) % stories.length].image;
-    year.textContent = story.year;
-    title.textContent = story.title;
-    description.textContent = story.description;
-    caption.textContent = story.caption;
-    for (const [i, tab] of tabs.entries()) tab.setAttribute('aria-pressed', String(i === index));
-    status.textContent = story.year + ' ' + story.title;
-    panel.classList.remove('is-changing');
-    window.requestAnimationFrame(() => panel.classList.add('is-changing'));
     if (focus) tabs[index].focus();
+    if (index === current) return;
+
+    for (const slide of slides) slide.classList.remove('slide-in', 'slide-out');
+    viewport.style.setProperty('--from', next > current ? '100%' : '-100%');
+    slides[current].classList.add('slide-out');
+    slides[current].setAttribute('aria-hidden', 'true');
+    slides[index].classList.add('slide-in');
+    slides[index].setAttribute('aria-hidden', 'false');
+    historySection.style.setProperty('--story-index', index);
+    current = index;
+    for (const [i, tab] of tabs.entries()) tab.setAttribute('aria-pressed', String(i === index));
+    status.textContent = stories[index].year + ' ' + stories[index].title;
   }
 
   for (const tab of tabs) {
