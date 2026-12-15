@@ -32,8 +32,8 @@
                </a>
 
                <nav class="nav">
-                    <a href="#tier-overview-section">티어표</a>
-                    <a href="#full-tier-section">캐릭터 도감</a>
+                    <a href="#tier-overview-section">티어 요약</a>
+                    <a href="#full-tier-section">전체 티어표</a>
                </nav>
 
                <div class="header-actions">
@@ -134,7 +134,7 @@
                     </div>
 
                     <div class="view-all-wrap">
-                         <button class="view-all-button" id="viewAllButton">
+                         <button class="view-all-button" id="viewAllButton" aria-controls="full-tier-section" aria-expanded="false">
                               전체 티어표 자세히 보기
                               <span class="arrow">→</span>
                          </button>
@@ -160,7 +160,6 @@
                          </div>
                     </div>
 
-                    <div class="role-tabs hidden" id="catalogTabs" role="group" aria-label="도감 종류"></div>
                     <!-- 역할별 티어 선택 -->
                     <div class="role-tabs" id="roleTabs" role="group" aria-label="캐릭터 역할별 티어표">
                          <button type="button" class="role-tab active" data-role="전체" aria-pressed="true">전체</button>
@@ -366,10 +365,6 @@ const gameCharacters = {
                "스타레일": characters,
                ...Object.fromEntries(Object.entries(previewGames).map(([game, data]) => [game, data.characters]))
           };
-          document.querySelector("#catalogTabs").addEventListener("click", event => {
-               const button = event.target.closest("[data-category]");
-               if (button) showCategory(Number(button.dataset.category));
-          });
           document.querySelector('.nav a[href="#full-tier-section"]').addEventListener("click", () => {
                if (document.getElementById("full-tier-section").classList.contains("hidden")) document.getElementById("viewAllButton").click();
           });
@@ -1087,11 +1082,11 @@ const gameCharacters = {
                          title: "최상위 티어",
                          description: currentGame + " · 티어 0 캐릭터"
                     },
-                    ...(currentGame === "스타레일" ? [{
+                    {
                          tier: 0.5,
                          title: "상위 티어",
                          description: currentGame + " · 티어 0.5 캐릭터"
-                    }] : []),
+                    },
                     {
                          tier: 1,
                          title: "1티어",
@@ -1177,7 +1172,6 @@ const gameCharacters = {
 
                const selectedPath = document.getElementById("pathFilter").value;
 
-               if (previewGames[currentGame] && catalogTab !== 0) return renderCatalog(list, search, selectedPath);
                let matchedCount = 0;
                let html = "";
 
@@ -1262,6 +1256,7 @@ const gameCharacters = {
                     // 현재 닫혀 있는지 확인
                     const isHidden = section.classList.contains("hidden");
 
+                    this.setAttribute("aria-expanded", String(isHidden));
                     if (isHidden) {
                          // 전체 티어표 열기
                          section.classList.remove("hidden");
