@@ -158,6 +158,7 @@
                          </div>
                     </div>
 
+                    <div class="role-tabs hidden" id="catalogTabs" role="group" aria-label="도감 종류"></div>
                     <!-- 역할별 티어 선택 -->
                     <div class="role-tabs" id="roleTabs" role="group" aria-label="캐릭터 역할별 티어표">
                          <button type="button" class="role-tab active" data-role="전체" aria-pressed="true">전체</button>
@@ -218,6 +219,8 @@
 
 
      <script src="./data/starrail-guides.js"></script>
+     <script src="./data/game-images.js"></script>
+     <script src="./catalog.js"></script>
      <script>
           /* =========================
              1. 캐릭터 데이터
@@ -352,35 +355,20 @@ for (const c of characters) {
 
 const gameCharacters = {
                "스타레일": characters,
-               "원신": [
-                    { name: "느비예트", tier: 0, path: "메인 딜러", element: "물", symbol: "水", rarity: 5, description: "물 원소 공격을 중심으로 전투하는 캐릭터.", lightCone: "추천 무기는 추후 업데이트", relic: "추천 성유물은 추후 업데이트", team: "추천 파티는 추후 업데이트" },
-                    { name: "푸리나", tier: 0, path: "서포터", element: "물", symbol: "♪", rarity: 5, description: "아군을 지원하는 물 원소 캐릭터.", lightCone: "추천 무기는 추후 업데이트", relic: "추천 성유물은 추후 업데이트", team: "추천 파티는 추후 업데이트" },
-                    { name: "아를레키노", tier: 1, path: "메인 딜러", element: "불", symbol: "✦", rarity: 5, description: "불 원소 공격을 사용하는 캐릭터.", lightCone: "추천 무기는 추후 업데이트", relic: "추천 성유물은 추후 업데이트", team: "추천 파티는 추후 업데이트" },
-                    { name: "나히다", tier: 1, path: "서포터", element: "풀", symbol: "❀", rarity: 5, description: "풀 원소 반응을 지원하는 캐릭터.", lightCone: "추천 무기는 추후 업데이트", relic: "추천 성유물은 추후 업데이트", team: "추천 파티는 추후 업데이트" },
-                    { name: "종려", tier: 2, path: "서포터", element: "바위", symbol: "◇", rarity: 5, description: "아군을 보호하는 캐릭터.", lightCone: "추천 무기는 추후 업데이트", relic: "추천 성유물은 추후 업데이트", team: "추천 파티는 추후 업데이트" },
-                    { name: "바바라", tier: 3, path: "생존 지원", element: "물", symbol: "＋", rarity: 4, description: "아군을 회복하는 캐릭터.", lightCone: "추천 무기는 추후 업데이트", relic: "추천 성유물은 추후 업데이트", team: "추천 파티는 추후 업데이트" }
-               ],
-               "명조": [
-                    { name: "금희", tier: 0, path: "메인 딜러", element: "회절", symbol: "✦", rarity: 5, description: "강력한 회절 피해를 주는 공명자.", lightCone: "추천 무기는 추후 업데이트", relic: "추천 에코는 추후 업데이트", team: "추천 파티는 추후 업데이트" },
-                    { name: "파수인", tier: 0, path: "서포터", element: "회절", symbol: "◇", rarity: 5, description: "팀을 지원하는 공명자.", lightCone: "추천 무기는 추후 업데이트", relic: "추천 에코는 추후 업데이트", team: "추천 파티는 추후 업데이트" },
-                    { name: "장리", tier: 1, path: "메인 딜러", element: "융융", symbol: "火", rarity: 5, description: "융융 피해를 사용하는 공명자.", lightCone: "추천 무기는 추후 업데이트", relic: "추천 에코는 추후 업데이트", team: "추천 파티는 추후 업데이트" },
-                    { name: "음림", tier: 1, path: "서브 딜러", element: "전도", symbol: "雷", rarity: 5, description: "전도 피해를 지원하는 공명자.", lightCone: "추천 무기는 추후 업데이트", relic: "추천 에코는 추후 업데이트", team: "추천 파티는 추후 업데이트" },
-                    { name: "설지", tier: 2, path: "생존 지원", element: "응결", symbol: "＋", rarity: 4, description: "아군을 회복하는 공명자.", lightCone: "추천 무기는 추후 업데이트", relic: "추천 에코는 추후 업데이트", team: "추천 파티는 추후 업데이트" }
-               ],
-               "젠레스 존 제로": [
-                    { name: "미야비", tier: 0, path: "강공", element: "얼음", symbol: "❄", rarity: 5, description: "강력한 이상 피해를 활용하는 에이전트.", lightCone: "추천 엔진은 추후 업데이트", relic: "추천 디스크는 추후 업데이트", team: "추천 파티는 추후 업데이트" },
-                    { name: "야나기", tier: 0, path: "이상", element: "전기", symbol: "雷", rarity: 5, description: "이상 축적과 전기 피해를 활용하는 에이전트.", lightCone: "추천 엔진은 추후 업데이트", relic: "추천 디스크는 추후 업데이트", team: "추천 파티는 추후 업데이트" },
-                    { name: "엘렌", tier: 1, path: "강공", element: "얼음", symbol: "❄", rarity: 5, description: "얼음 피해를 중심으로 전투하는 에이전트.", lightCone: "추천 엔진은 추후 업데이트", relic: "추천 디스크는 추후 업데이트", team: "추천 파티는 추후 업데이트" },
-                    { name: "청의", tier: 1, path: "격파", element: "전기", symbol: "⚡", rarity: 5, description: "적의 그로기를 지원하는 에이전트.", lightCone: "추천 엔진은 추후 업데이트", relic: "추천 디스크는 추후 업데이트", team: "추천 파티는 추후 업데이트" },
-                    { name: "니콜", tier: 2, path: "지원", element: "에테르", symbol: "◇", rarity: 4, description: "아군을 지원하는 에이전트.", lightCone: "추천 엔진은 추후 업데이트", relic: "추천 디스크는 추후 업데이트", team: "추천 파티는 추후 업데이트" }
-               ]
+               ...Object.fromEntries(Object.entries(previewGames).map(([game, data]) => [game, data.characters]))
           };
-
+          document.querySelector("#catalogTabs").addEventListener("click", event => {
+               const button = event.target.closest("[data-category]");
+               if (button) showCategory(Number(button.dataset.category));
+          });
+          document.querySelector('.nav a[href="#full-tier-section"]').addEventListener("click", () => {
+               if (document.getElementById("full-tier-section").classList.contains("hidden")) document.getElementById("viewAllButton").click();
+          });
           let currentGame = "스타레일";
 
-          function updatePathFilter() {
+          function updatePathFilter(rows = characters) {
                const filter = document.getElementById("pathFilter");
-               const categories = [...new Set(characters.map(character => character.path))];
+               const categories = [...new Set(rows.map(character => character.path))];
                filter.innerHTML = '<option value="전체">모든 분류</option>' +
                     categories.map(category => `<option value="${escapeHTML(category)}">${escapeHTML(category)}</option>`).join("");
           }
@@ -402,10 +390,7 @@ const gameCharacters = {
                     }
                });
 
-               updatePathFilter();
-               createOverview();
-               createFullTierList();
-               document.querySelector("#full-tier-section .section-title").textContent = currentGame + " 캐릭터 티어";
+               configureCatalog();
           }
 
           /* =========================
@@ -994,6 +979,7 @@ const gameCharacters = {
                const character = characters.find(item => item.name === characterName);
                if (!character) return;
 
+               const preview = previewGames[currentGame];
                const safeName = escapeHTML(character.name);
                const safePath = escapeHTML(character.path);
                const safeElement = escapeHTML(character.element);
@@ -1016,25 +1002,25 @@ const gameCharacters = {
                detailPage.innerHTML = `
                     <div class="detail-topbar">
                          <div class="container detail-topbar-inner">
-                              <button class="detail-back-button" type="button" id="detailBackButton">← 티어표로 돌아가기</button>
+                              <button class="detail-back-button" type="button" id="detailBackButton">← ${preview ? "도감으로" : "티어표로"} 돌아가기</button>
                               <strong>✦ 별빛 아카이브</strong>
                          </div>
                     </div>
-                    <div class="detail-content ${character.build ? "rail-guide" : ""}">
+                    <div class="detail-content ${preview ? "rail-guide catalog-detail" : "rail-guide"}">
                          <section class="detail-profile">
                               <div class="detail-avatar">${avatar}</div>
                               <div class="detail-tags">
-                                   <span class="detail-tag">티어 ${character.tier}</span>
+                                   <span class="detail-tag">${preview ? "배치 시안" : "티어 " + character.tier}</span>
                                    <span class="detail-tag">${safePath}</span>
-                                   <span class="detail-tag">${safeElement}</span>
+                                   ${safeElement ? `<span class="detail-tag">${safeElement}</span>` : ""}
                                    ${character.build ? `<span class="detail-tag">★${character.rarity} · ${escapeHTML(character.build.role)}</span>` : ""}
                                    ${character.build && character.build.status !== "기존 출시" ? `<span class="detail-tag">${escapeHTML(character.build.status)}</span>` : ""}
                               </div>
                               <h1>${safeName}</h1>
-                              <p class="detail-description">${safeDescription}</p>
+                              <p class="detail-description">${preview ? "장비와 파티, 스탯은 화면 배치를 확인하기 위한 예시예요. 스킬 이미지는 캐릭터별 자료를 사용했어요." : safeDescription}</p>
                          </section>
                          ${character.build ? buildTargets(character.build) : ""}
-                         ${character.build && !character.guide ? renderBuild(character) : `
+                         ${preview ? previewDetail(character) : character.build && !character.guide ? renderBuild(character) : `
                          ${character.guide?.stats?.length ? `<section class="detail-info-card detail-stats-full"><h2>부위별 추천 주옵션</h2>${renderGuideStats(character.guide.stats)}</section>` : ""}
                          ${renderLocalSkillImages(character)}
                          <div class="detail-recommendations">
@@ -1046,6 +1032,7 @@ const gameCharacters = {
                          ${character.build ? buildSources(character.build) : ""}
                     </div>
                `;
+               detailPage.scrollTop = 0;
                const conesCard = detailPage.querySelector(".detail-cones-card");
                const relicCard = detailPage.querySelector(".detail-recommendations > .detail-info-card:nth-child(2)");
                if (conesCard && relicCard) {
@@ -1164,19 +1151,6 @@ const gameCharacters = {
           // 아직 정해지지 않은 캐릭터는 전체 탭에서만 보여줘 (임의 분류 방지).
           const characterRoles = {
                "스타레일": Object.fromEntries(Object.entries(starRailGuides).map(([name,b]) => [name,b.roles])),
-               "원신": {
-                    "느비예트": ["메인 딜러"], "푸리나": ["서브 딜러"],
-                    "아를레키노": ["메인 딜러"], "나히다": ["서브 딜러"],
-                    "종려": ["버퍼·디버퍼"], "바바라": ["생존 지원"]
-               },
-               "명조": {
-                    "금희": ["메인 딜러"], "파수인": ["생존 지원"],
-                    "장리": ["메인 딜러"], "음림": ["서브 딜러"], "설지": ["생존 지원"]
-               },
-               "젠레스 존 제로": {
-                    "미야비": ["메인 딜러"], "야나기": ["메인 딜러"],
-                    "엘렌": ["메인 딜러"], "청의": ["버퍼·디버퍼"], "니콜": ["버퍼·디버퍼"]
-               }
           };
           let selectedRole = "전체";
           document.getElementById("roleTabs").addEventListener("click", function (event) {
@@ -1198,6 +1172,7 @@ const gameCharacters = {
 
                const selectedPath = document.getElementById("pathFilter").value;
 
+               if (previewGames[currentGame]) return renderCatalog(list, search, selectedPath);
                let matchedCount = 0;
                let html = "";
 
@@ -1360,6 +1335,14 @@ const gameCharacters = {
           ========================= */
 
           document.querySelectorAll(".game-tab").forEach(button => {
+               const logo = button.querySelector(".game-tab-icon img");
+               const usePortrait = () => {
+                    logo.classList.add("game-portrait");
+                    logo.src = gameCharacters[button.dataset.game][0].image;
+                    logo.alt = "";
+               };
+               if (logo.complete && !logo.naturalWidth) usePortrait();
+               else logo.addEventListener("error", usePortrait, { once:true });
                button.addEventListener("click", function () {
                     selectGame(this.dataset.game);
                });

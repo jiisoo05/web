@@ -1641,3 +1641,38 @@ body, .header, .hero-box, .tier-card, .full-tier-panel,
     .build-slots .build-gear, .build-party span { flex-direction:column; text-align:center; padding:10px; gap:5px; }
     .build-line { font-size:14px; }
 }
+
+/* 게임 이미지 도감과 상세 공략 시안 */
+#catalogTabs { display:flex; flex-wrap:wrap; gap:8px; }
+#catalogTabs button { white-space:nowrap; }
+.catalog-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(165px,1fr)); gap:10px; }
+.catalog-item { display:flex; align-items:center; gap:10px; min-width:0; padding:10px; background:var(--card-soft); border:1px solid var(--border); border-radius:14px; color:var(--text); font:inherit; text-align:left; word-break:keep-all; overflow-wrap:anywhere; }
+button.catalog-item,button.guide-party-member { cursor:pointer; transition:transform .18s,border-color .18s; }
+button.catalog-item:hover,button.guide-party-member:hover { transform:translateY(-2px); border-color:var(--hover-border); }
+.catalog-image { flex:none; width:54px; height:54px; object-fit:contain; background:var(--blue-light); border-radius:11px; }
+.catalog-item strong,.catalog-item small { display:block; font-size:13px; line-height:1.45; }
+.catalog-item small { margin-top:3px; color:var(--notice-color); font-size:11px; }
+.catalog-detail { overflow-wrap:anywhere; word-break:keep-all; }
+.catalog-detail .guide-cones { display:grid; gap:10px; }
+.catalog-detail .guide-set-heading { margin:12px 0; }
+.catalog-detail .guide-set-heading .guide-image,.catalog-detail .guide-cone .guide-image { object-fit:contain; }
+.catalog-detail .guide-subtitle { margin:18px 0 10px; }
+.catalog-detail .guide-party-members { grid-template-columns:repeat(var(--members), minmax(0,1fr)); }
+.catalog-detail .guide-party-member { font:inherit; min-width:0; }
+.preview-skills,.preview-icons { display:grid; gap:10px; grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr)); }
+.preview-icons { grid-template-columns:repeat(auto-fit,minmax(78px,1fr)); }
+.preview-icons > div { text-align:center; background:var(--card-soft); padding:9px 4px; border-radius:12px; font-size:12px; }
+.preview-icons img { display:block; margin:0 auto 5px; width:52px; height:52px; object-fit:contain; }
+.catalog-detail .growth-skill-heading { margin:0; }
+.catalog-detail .growth-skill-icon,.preview-icons img { background:#465d78; border-radius:12px; padding:4px; object-fit:contain; }
+.preview-art { margin-top:20px; }
+.preview-art summary { cursor:pointer; font-weight:700; font-size:14px; }
+.preview-artwork { display:block; margin:12px auto; max-width:100%; max-height:560px; object-fit:contain; }
+@media(max-width:600px){
+ .catalog-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; }
+ .catalog-item { flex-direction:column; text-align:center; padding:10px 4px; gap:6px; }
+ .catalog-image { width:66px; height:66px; }
+ .catalog-detail .guide-party-members { grid-template-columns:repeat(2,minmax(0,1fr)); }
+ #catalogTabs button { padding:8px 10px; font-size:12px; }
+}
+:root .game-tab[data-game] .game-tab-icon img.game-portrait { width:100%; height:100%; object-fit:cover; border-radius:8px; filter:none; }
