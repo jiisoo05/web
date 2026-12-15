@@ -26,7 +26,7 @@ function railOption(text) {
 }
 
 function railGuide(d, b) {
-  const e=escapeHTML, line=buildLine;
+  const e=escapeHTML, line=(title,v)=>buildLine(title,railText(v));
   const img=(src,cls='rg-icon')=>guideImage(src,'',cls);
   const tag=(v,style='')=>v?'<span class="rg-tag '+style+'">'+e(v)+'</span>':'';
   const card=(title,body)=>'<section class="detail-info-card build-card rail-section"><h2>'+e(title)+'</h2>'+body+'</section>';
@@ -39,17 +39,13 @@ function railGuide(d, b) {
   const st=d.statTargets;
   const slots=st.mainStats.map(x=>'<div><strong>'+e(x.slot)+'</strong>'+img(x.image,'rg-slot')+
     railOption(x.value).split(/\s+>\s+/).map(v=>'<span>'+opt(v)+'</span>').join('')+'</div>').join('');
-  const priority=railOption(st.subStats).split(/\] or \[/i).map((set,i)=>
+  const priority=railOption(railText(st.subStats)).split(/\] or \[/i).map((set,i)=>
     '<div class="rg-rank">'+(i?'<strong>또는</strong>':'')+set.replace(/^\[|\]$/g,'').split(/\s+>\s+/)
       .map((v,j)=>'<span><b>'+(j+1)+'</b>'+opt(v)+'</span>').join('')+'</div>').join('');
   const stats=card('부위별 추천 주옵션','<div class="rg-slots">'+slots+'</div><h3>부옵션 우선순위</h3>'+priority);
-  const cones=d.lightCones.map((x,i)=>{
-    const free=['헤르타 상점','망각의 정원 상점','이벤트'].includes(x.acquisition);
-    return '<article class="rg-item rg-cone">'+img(x.image||coneIndex.get(gearKey(x.name)),'rg-cover')+
-      '<div><div class="rg-tags">'+tag(x.signature?'전용 광추':i?'대체 광추':'우선 추천','primary')+
-      tag(x.rarity?'★ '+x.rarity:'','gold')+tag(free?'무과금 · '+x.acquisition:x.acquisition)+'</div><strong>'+e(x.name)+'</strong><p>'+e(x.description)+'</p></div></article>';
-  }).join('');
+  const cones=renderGuideCones(d.lightCones);
   const sets=(items,planar)=>items.map(x=>{
+    if(x.name==='공격력·속도 2+2')return '<article class="rg-relic"><div class="rg-set">'+img(statOptionIcons['공격력'])+img(statOptionIcons['속도'])+'<strong>'+e(x.name)+'</strong></div><p>'+e(railText(x.description))+'</p></article>';
     const names=x.name.split(' + ');
     const parts=planar?['차원구체','연결매듭']:['머리','팔','몸통','다리'];
     const figures=names.map(name=>{
@@ -61,19 +57,19 @@ function railGuide(d, b) {
       return '<div class="rg-set">'+img(icon)+'<strong>'+e(name)+'</strong>'+(names.length>1?tag('2세트'):'')+'</div>'+
         (pieces?'<div class="rg-pieces">'+pieces+'</div>':'');
     }).join('');
-    return '<article class="rg-relic">'+figures+'<p>'+e(x.description)+'</p></article>';
+    return '<article class="rg-relic">'+figures+'<p>'+e(railText(x.description))+'</p></article>';
   }).join('');
   const equipment=pair(card('추천 광추',cones),card('추천 유물 및 장신구','<h3>터널 유물</h3>'+sets(d.relics,false)+
     '<h3>차원 장신구</h3>'+sets(d.planars,true)+line('세팅 팁',b.note)));
   const teams=card('추천 파티 조합',d.teams.map((t,i)=>{
-    const body='<div class="rg-party">'+t.members.map(m=>'<div>'+img(m.image,'rg-face')+'<strong>'+e(m.name)+'</strong><small>'+e(m.role)+'</small></div>').join('')+
+    const body='<div class="rg-party">'+t.members.map(m=>'<div>'+img(m.image || characters.find(c=>c.name===m.name)?.image,'rg-face')+'<strong>'+e(m.name)+'</strong><small>'+e(m.role)+'</small></div>').join('')+
       '</div>'+pair(line('조합 특징',t.description),line('운용 순서',t.rotation))+
-      '<dl class="rg-roles">'+t.members.map(m=>'<div><dt>'+e(m.name)+'</dt><dd>'+e(m.description)+'</dd></div>').join('')+'</dl>'+line('편성 조건',t.condition);
+      '<dl class="rg-roles">'+t.members.map(m=>'<div><dt>'+e(m.name)+'</dt><dd>'+e(railText(m.description))+'</dd></div>').join('')+'</dl>'+line('편성 조건',t.condition);
     return d.teams.length===1?body:fold(t.name||'조합 '+(i+1),body,!i);
   }).join('')+line('편성 팁',b.partners));
   const skills=list=>list.map(x=>'<article class="rg-item">'+img(x.icon,'rg-skill')+'<div><div class="rg-tags">'+
     tag(x.type||x.unlock||x.label,'primary')+tag(x.mode)+tag(x.level?'Lv. '+x.level:'')+'</div><strong>'+e(x.name)+'</strong>'+
-    (x.description?'<p>'+e(x.description)+'</p>':'')+'</div></article>').join('');
+    (x.description?'<p>'+e(railText(x.description))+'</p>':'')+'</div></article>').join('');
   const combat=card('스킬',skills(d.skills))+card('추가 능력',skills(d.bonusAbilities)+
     (d.more.length?fold('기타 스킬 및 행적 이미지',skills(d.more)):''));
   const g=d.growth;
@@ -90,9 +86,23 @@ function railGuide(d, b) {
 
 function detailedTargets(d,b) {
   const s=d.statTargets;
-  const highlight=v=>escapeHTML(v||'').replace(/[\d][\d,.~–-]*\d%?\+?|[0-9]%?\+?/g,'<b>$&</b>');
+  const highlight=v=>escapeHTML(railText(v)||'').replace(/[\d][\d,.~–-]*\d%?\+?|[0-9]%?\+?/g,'<b>$&</b>');
   return '<section class="detail-info-card build-card rail-section"><h2>스탯 목표</h2><div class="rg-goals">'+
     '<div><strong>실전 시작 기준</strong><p>'+highlight(s.playable)+'</p></div><div><strong>종결 목표 예시</strong><p>'+highlight(s.endgameTarget)+'</p></div></div>'+
-    buildLine((s.setConditionFor||b.planar)+' 발동 조건',s.setCondition)+buildLine('캐릭터 효과',s.abilityCondition)+
-    buildLine('세팅 전제',s.conditions)+buildLine('다음 투자 순서',s.nextUpgrade)+'</section>';
+    buildLine((s.setConditionFor||b.planar)+' 발동 조건',railText(s.setCondition))+buildLine('캐릭터 효과',railText(s.abilityCondition))+
+    buildLine('세팅 전제',railText(s.conditions))+buildLine('다음 투자 순서',railText(s.nextUpgrade))+'</section>';
+}
+
+// Share Silver Wolf's image, rarity and title layout across all Rail guides.
+function renderGuideCones(cones) {
+  return '<div class="guide-cones">'+cones.map((x,index)=>{
+    const free=['헤르타 상점','망각의 정원 상점','이벤트'].includes(x.acquisition);
+    const label=x.signature?'전용 광추':index?'대체 광추':'우선 추천';
+    const source=x.acquisition?(free?'무과금 · ':'')+x.acquisition:'';
+    const title=x.rarity?'<span class="guide-rarity" data-stars="'+Number(x.rarity)+'">★ '+Number(x.rarity)+'</span>':'';
+    const meta=[label,source].filter(Boolean).map(t=>'<small>'+escapeHTML(t)+'</small>').join('');
+    return '<article class="guide-cone">'+guideImage(x.image||coneIndex.get(gearKey(x.name)),x.name)+
+      '<div><div class="guide-cone-meta">'+title+'<strong>'+escapeHTML(x.name)+'</strong>'+meta+
+      '</div><p>'+escapeHTML(railText(x.description))+'</p></div></article>';
+  }).join('')+'</div>';
 }

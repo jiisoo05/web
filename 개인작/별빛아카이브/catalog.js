@@ -17,7 +17,7 @@ function configureCatalog() {
     section.querySelector(".section-title").textContent = currentGame + (preview ? " 도감" : " 캐릭터 티어");
     section.querySelector(".section-description").textContent = preview
        ? "캐릭터를 누르면 상세 공략 시안을 볼 수 있어요. 장비와 파티 조합, 수치는 배치 확인용 예시예요."
-       : "검색과 운명의 길 필터로 원하는 캐릭터를 찾아봐.";
+       : "검색과 운명의 길 필터로 원하는 캐릭터를 찾아보세요.";
     document.querySelector("#viewAllButton").innerHTML = '전체 티어표 자세히 보기 <span class="arrow">→</span>';
     const tabs = document.querySelector("#catalogTabs");
     tabs.classList.toggle("hidden", !preview);
@@ -57,7 +57,7 @@ function renderCatalog(list,search,category) {
             ${guideImage(item.image,"","catalog-image")}
             <span><strong>${label}</strong><small>${escapeHTML([item.path,item.element].filter(Boolean).join(" · "))}</small></span>
         </${tag}>`;
-    }).join("")}</div>` : '<div class="empty-message">검색 결과가 없어. 다른 이름으로 검색해 봐!</div>';
+    }).join("")}</div>` : '<div class="empty-message">검색 결과가 없습니다. 다른 이름으로 검색해 보세요.</div>';
 }
 
 // 이미지 검수용 시안. 실제 티어, 파티 및 장비 추천 데이터와 분리한다.
