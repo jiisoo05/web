@@ -223,13 +223,6 @@
           </div>
         </li>
       </ul>
-
-      <nav class="service-recruit" aria-label="채용 정보">
-        <a href="https://www.chunilexpress.com/recruit/jobinfo.asp" target="_blank" rel="noopener">근무환경 <span class="link-arrow" aria-hidden="true">↗</span></a>
-        <a href="https://www.chunilexpress.com/recruit/welfare.asp" target="_blank" rel="noopener">복리후생 <span class="link-arrow" aria-hidden="true">↗</span></a>
-        <a href="https://www.chunilexpress.com/recruit/jobinfo.asp" target="_blank" rel="noopener">채용절차 <span class="link-arrow" aria-hidden="true">↗</span></a>
-      </nav>
-      <div class="service-divider" aria-hidden="true"></div>
     </section>
   </section>
 
@@ -269,7 +262,10 @@
               </dd>
             </div>
           </dl>
-          <a class="guide-link" href="https://www.chunilexpress.com/recruit/jobinfo.asp" target="_blank" rel="noopener">제출 서류 전체 보기 <span class="link-arrow" aria-hidden="true">↗</span></a>
+          <nav class="guide-links" aria-label="승무직 채용 관련 안내">
+            <a class="guide-link" href="https://www.chunilexpress.com/recruit/jobinfo.asp" target="_blank" rel="noopener">제출 서류 및 채용 절차 <span class="link-arrow" aria-hidden="true">↗</span></a>
+            <a class="guide-link" href="https://www.chunilexpress.com/recruit/welfare.asp" target="_blank" rel="noopener">복리후생 <span class="link-arrow" aria-hidden="true">↗</span></a>
+          </nav>
         </div>
       </article>
     </section>
@@ -331,18 +327,25 @@
   </footer>
 
   <dialog id="site-menu" class="site-menu" aria-labelledby="site-menu-title">
-    <div class="site-menu-head">
-      <p id="site-menu-title">천일고속 <span class="sr-only">전체 메뉴</span></p>
+    <div class="menu-inner site-wrap">
+      <div class="hero-logo" id="site-menu-title">
+        <span class="sr-only">천일고속 전체 메뉴</span>
+        <img src="img/figma/brand-cheon.svg" alt="" class="brand-cheon">
+        <img src="img/figma/brand-il.svg" alt="" class="brand-il">
+        <img src="img/figma/brand-go.svg" alt="" class="brand-go">
+        <img src="img/figma/brand-sok.svg" alt="" class="brand-sok">
+        <img src="img/figma/brand-seal.svg" alt="" class="brand-seal">
+      </div>
       <button type="button" class="menu-close" aria-label="전체 메뉴 닫기"></button>
+      <nav aria-label="전체 메뉴">
+        <a href="#quick-services">고객편의 서비스 <span class="link-arrow" aria-hidden="true">↗</span></a>
+        <a href="#news">천일 소식 <span class="link-arrow" aria-hidden="true">↗</span></a>
+        <a href="#history">천일고속 이야기 <span class="link-arrow" aria-hidden="true">↗</span></a>
+        <a href="#business">사업소개 <span class="link-arrow" aria-hidden="true">↗</span></a>
+        <a href="#talent">인재상 <span class="link-arrow" aria-hidden="true">↗</span></a>
+        <a href="#recruit">채용공고 <span class="link-arrow" aria-hidden="true">↗</span></a>
+      </nav>
     </div>
-    <nav aria-label="전체 메뉴">
-      <a href="#quick-services">고객편의 서비스 <span class="link-arrow" aria-hidden="true">↗</span></a>
-      <a href="#news">천일 소식 <span class="link-arrow" aria-hidden="true">↗</span></a>
-      <a href="#history">천일고속 이야기 <span class="link-arrow" aria-hidden="true">↗</span></a>
-      <a href="#business">사업소개 <span class="link-arrow" aria-hidden="true">↗</span></a>
-      <a href="#talent">인재상 <span class="link-arrow" aria-hidden="true">↗</span></a>
-      <a href="#recruit">채용공고 <span class="link-arrow" aria-hidden="true">↗</span></a>
-    </nav>
   </dialog>
 
   <script src="js/script.js"></script>
