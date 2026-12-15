@@ -162,13 +162,7 @@
                     </div>
 
                     <!-- 역할별 티어 선택 -->
-                    <div class="role-tabs" id="roleTabs" role="group" aria-label="캐릭터 역할별 티어표">
-                         <button type="button" class="role-tab active" data-role="전체" aria-pressed="true">전체</button>
-                         <button type="button" class="role-tab" data-role="메인 딜러" aria-pressed="false">메인 딜러</button>
-                         <button type="button" class="role-tab" data-role="서브 딜러" aria-pressed="false">서브 딜러</button>
-                         <button type="button" class="role-tab" data-role="버퍼·디버퍼" aria-pressed="false">버퍼·디버퍼</button>
-                         <button type="button" class="role-tab" data-role="생존 지원" aria-pressed="false">생존 지원</button>
-                    </div>
+                    <div class="role-tabs" id="roleTabs" role="group" aria-label="캐릭터 역할별 티어표"></div>
 
                     <div class="full-tier-panel">
 
@@ -1152,11 +1146,7 @@ const gameCharacters = {
              5. 전체 티어표 생성
           ========================= */
 
-          // 캐릭터 역할은 게임별로 여기서 관리해. 여러 역할은 배열에 함께 적어줘.
-          // 아직 정해지지 않은 캐릭터는 전체 탭에서만 보여줘 (임의 분류 방지).
-          const characterRoles = {
-               "스타레일": Object.fromEntries(Object.entries(starRailGuides).map(([name,b]) => [name,b.roles])),
-          };
+          const characterRoles = buildCharacterRoles();
           let selectedRole = "전체";
           document.getElementById("roleTabs").addEventListener("click", function (event) {
                const button = event.target.closest("[data-role]");
@@ -1239,7 +1229,7 @@ const gameCharacters = {
                if (matchedCount === 0) {
                     html = `
           <div class="empty-message">
-            검색 결과가 없습니다. 다른 이름으로 검색해 보세요.
+            조건에 맞는 캐릭터가 없습니다. 역할이나 검색 조건을 바꿔 보세요.
           </div>
         `;
                }
