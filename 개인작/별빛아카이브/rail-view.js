@@ -1,37 +1,98 @@
-// Detailed Star Rail guide. Keep the original Silver Wolf layout available.
+// Translate the guide's shorthand without changing its thresholds or equal priorities.
+function railOption(text) {
+  return text.replace(/best until 8k then equal/i,'8,000까지 우선, 이후 동순위').replace(/until 100% in combat/i,'(전투 중 100%까지)').replace(/to 200 or more/i,'(200 이상)').replace(/Healing Boost/gi,'치유량 보너스')
+    .replace(/crit dmg/gi,'치명타 피해').replace(/\bcrit( rate)?\b/gi,'치명타 확률')
+    .replace(/EFF RES/gi,'효과 저항').replace(/EHR/g,'효과 명중').replace(/BREAK( EFFECT)?%/g,'격파 특수효과%')
+    .replace(/Defensive Stats/g,'생존 옵션').replace(/효과 명중 to 120%/g,'효과 명중 (120%까지)')
+    .replace(/until 30% \(if running Broken Keel\)/i,'(부러진 용골 사용 시 30%까지)')
+    .replace(/until desired breakpoint and only if playing Fast Tribbie/i,'고속 트리비 세팅에서만 목표치까지')
+    .replace(/breakpoint if you play 134\+ Acheron; with Sparkle, fully ignore 속도/i,'고속 아케론은 134 이상, 스파클과 편성 시 생략')
+    .replace(/until breakpoint to make -1 속도 setup work/i,'딜러보다 속도 1 낮게')
+    .replace(/until breakpoint OR as much as possible/i,'목표치까지 또는 최대한 높게')
+    .replace(/until breakpoint OR if you got nothing else to stack/i,'목표치까지 또는 다른 옵션이 충분할 때')
+    .replace(/breakpoint if desired/i,'필요한 경우 목표치까지')
+    .replace(/(until (the )?)?(desired )?(breakpoint|속도 build|speed build)/gi,'목표치까지')
+    .replace(/until 100% (with buffs|buffed)/i,'버프 포함 100%까지')
+    .replace(/until 64% OR skip if no Freeze build/i,'빙결 세팅에서만 64%까지')
+    .replace(/until 220% or 250% For Iron Cavalry/i,'220%까지, 철기군은 250%까지')
+    .replace(/(until )?30% (if (using )?|with )(Broken )?Keel/i,'부러진 용골 사용 시 30%까지')
+    .replace(/until (cap|recommended)/gi,(_,x)=>x.toLowerCase()==='cap'?'상한까지':'권장치까지')
+    .replace(/until soft cap/i,'효율이 낮아지기 전까지').replace(/after soft cap/i,'효율이 낮아진 이후')
+    .replace(/(until|up to) ([\d%/-]+)/gi,'$2까지').replace(/less than 95/i,'95 미만')
+    .replace(/aim for 4k/i,'4,000 목표')
+    .replace(/after team buffs/i,'파티 버프 적용 후').replace(/as much as possible/i,'최대한 높게')
+    .replace(/if break build/i,'격파 세팅 시').replace(/only if needed for your team/i,'파티에 필요한 경우')
+    .replace(/if (desired|needed)/gi,'필요한 경우').replace(/\s+%/g,'%').replace(/>=/g,'≥');
+}
+
 function railGuide(d, b) {
-  const e = escapeHTML;
-  const line = buildLine;
-  const card = (title, body) => '<section class="detail-info-card build-card rail-section"><h2>'+e(title)+'</h2>'+body+'</section>';
-  const fold = (title, body, open=false) => '<details class="rail-fold"'+(open?' open':'')+'><summary>'+e(title)+'</summary>'+body+'</details>';
-  const pair = (a,b) => '<div class="build-pair">'+a+b+'</div>';
-  const row = (img,title,desc,tag) => '<div class="build-gear">'+guideImage(img,'','build-icon')+
-    '<div>'+(tag?'<small>'+e(tag)+'</small>':'')+line(title,desc||' ')+'</div></div>';
-  const st = d.statTargets;
-  const slots = '<div class="build-slots">'+st.mainStats.map(x=>row(x.image,x.slot,x.value)).join('')+'</div>';
-  const stats = card('부위별 추천 주옵션',slots+line('부옵션 우선순위',st.subStats));
-  const equipment = pair(card('추천 광추',d.lightCones.map((x,i)=>row(x.image,x.name,x.description,
-    [x.signature?'전용 광추':i?'대체 광추':'추천 광추',x.rarity?'★'+x.rarity:'',x.acquisition].filter(Boolean).join(' · '))).join('')),
-    card('추천 유물 및 장신구',[...d.relics.map(x=>row(x.image,x.name,x.description,'터널 유물')),
-      ...d.planars.map(x=>row(x.image,x.name,x.description,'차원 장신구'))].join('')+line('세팅 팁',b.note)));
-  const teams = card('추천 파티 조합',d.teams.map((t,i)=>fold(t.name||t.members.map(m=>m.name).join(' · '),
-    line('조합 특징',t.description)+line('운용 순서',t.rotation)+line('편성 조건',t.condition)+
-    '<div class="rail-members">'+t.members.map(m=>row(m.image,m.name,m.description,m.role)).join('')+'</div>',!i)).join('')+line('편성 팁',b.partners));
-  const skills = list=>list.map(x=>row(x.icon,x.name,x.description,[x.type||x.unlock||x.label,x.mode,x.level?'Lv. '+x.level:''].filter(Boolean).join(' · '))).join('');
-  const combat = card('스킬',skills(d.skills))+card('추가 능력',skills(d.bonusAbilities)+
+  const e=escapeHTML, line=buildLine;
+  const img=(src,cls='rg-icon')=>guideImage(src,'',cls);
+  const tag=(v,style='')=>v?'<span class="rg-tag '+style+'">'+e(v)+'</span>':'';
+  const card=(title,body)=>'<section class="detail-info-card build-card rail-section"><h2>'+e(title)+'</h2>'+body+'</section>';
+  const fold=(title,body,open=false)=>'<details class="rail-fold"'+(open?' open':'')+'><summary>'+e(title)+'</summary>'+body+'</details>';
+  const pair=(a,c)=>'<div class="build-pair">'+a+c+'</div>';
+  const opt=v=>{
+    const key=Object.keys(statOptionIcons).find(k=>v.startsWith(k));
+    return img(statOptionIcons[key],'rg-mini')+e(v);
+  };
+  const st=d.statTargets;
+  const slots=st.mainStats.map(x=>'<div><strong>'+e(x.slot)+'</strong>'+img(x.image,'rg-slot')+
+    railOption(x.value).split(/\s+>\s+/).map(v=>'<span>'+opt(v)+'</span>').join('')+'</div>').join('');
+  const priority=railOption(st.subStats).split(/\] or \[/i).map((set,i)=>
+    '<div class="rg-rank">'+(i?'<strong>또는</strong>':'')+set.replace(/^\[|\]$/g,'').split(/\s+>\s+/)
+      .map((v,j)=>'<span><b>'+(j+1)+'</b>'+opt(v)+'</span>').join('')+'</div>').join('');
+  const stats=card('부위별 추천 주옵션','<div class="rg-slots">'+slots+'</div><h3>부옵션 우선순위</h3>'+priority);
+  const cones=d.lightCones.map((x,i)=>{
+    const free=['헤르타 상점','망각의 정원 상점','이벤트'].includes(x.acquisition);
+    return '<article class="rg-item rg-cone">'+img(x.image||coneIndex.get(gearKey(x.name)),'rg-cover')+
+      '<div><div class="rg-tags">'+tag(x.signature?'전용 광추':i?'대체 광추':'우선 추천','primary')+
+      tag(x.rarity?'★ '+x.rarity:'','gold')+tag(free?'무과금 · '+x.acquisition:x.acquisition)+'</div><strong>'+e(x.name)+'</strong><p>'+e(x.description)+'</p></div></article>';
+  }).join('');
+  const sets=(items,planar)=>items.map(x=>{
+    const names=x.name.split(' + ');
+    const parts=planar?['차원구체','연결매듭']:['머리','팔','몸통','다리'];
+    const figures=names.map(name=>{
+      const icon=relicIndex.get(gearKey(name+' 세트'))||x.image;
+      const pieces=parts.map(slot=>{
+        const url=relicIndex.get(gearKey(name+' '+slot));
+        return url?'<div>'+img(url)+'<small>'+e(slot)+'</small></div>':'';
+      }).join('');
+      return '<div class="rg-set">'+img(icon)+'<strong>'+e(name)+'</strong>'+(names.length>1?tag('2세트'):'')+'</div>'+
+        (pieces?'<div class="rg-pieces">'+pieces+'</div>':'');
+    }).join('');
+    return '<article class="rg-relic">'+figures+'<p>'+e(x.description)+'</p></article>';
+  }).join('');
+  const equipment=pair(card('추천 광추',cones),card('추천 유물 및 장신구','<h3>터널 유물</h3>'+sets(d.relics,false)+
+    '<h3>차원 장신구</h3>'+sets(d.planars,true)+line('세팅 팁',b.note)));
+  const teams=card('추천 파티 조합',d.teams.map((t,i)=>{
+    const body='<div class="rg-party">'+t.members.map(m=>'<div>'+img(m.image,'rg-face')+'<strong>'+e(m.name)+'</strong><small>'+e(m.role)+'</small></div>').join('')+
+      '</div>'+pair(line('조합 특징',t.description),line('운용 순서',t.rotation))+
+      '<dl class="rg-roles">'+t.members.map(m=>'<div><dt>'+e(m.name)+'</dt><dd>'+e(m.description)+'</dd></div>').join('')+'</dl>'+line('편성 조건',t.condition);
+    return d.teams.length===1?body:fold(t.name||'조합 '+(i+1),body,!i);
+  }).join('')+line('편성 팁',b.partners));
+  const skills=list=>list.map(x=>'<article class="rg-item">'+img(x.icon,'rg-skill')+'<div><div class="rg-tags">'+
+    tag(x.type||x.unlock||x.label,'primary')+tag(x.mode)+tag(x.level?'Lv. '+x.level:'')+'</div><strong>'+e(x.name)+'</strong>'+
+    (x.description?'<p>'+e(x.description)+'</p>':'')+'</div></article>').join('');
+  const combat=card('스킬',skills(d.skills))+card('추가 능력',skills(d.bonusAbilities)+
     (d.more.length?fold('기타 스킬 및 행적 이미지',skills(d.more)):''));
   const g=d.growth;
-  const mats = items => (items||[]).map(x=>x.name+' × '+Number(x.count).toLocaleString('ko-KR')).join('  ·  ');
-  const growth = card('육성 정보',line('행적 우선순위',g.priority)+line('추가 능력 개방',g.traceOrder)+line('투자 순서',g.howToInvest)+
-    pair(line('돌파 재료 합계',mats(g.ascensionTotals)||'출시 전 미확정'),line('행적 재료 합계',mats(g.traceTotals)||'출시 전 미확정'))+
-    line('집계 기준',g.scope)+(g.ascensionStages?.length?fold('단계별 돌파 재료',g.ascensionStages.map(x=>line(x.stage+'단계 · Lv. '+x.levelBefore+' → '+x.levelAfter,mats(x.materials))).join('')):line('단계별 돌파 재료','출시 전 미확정'))+
+  const mats=(title,items)=>'<div class="rg-materials"><h3>'+e(title)+'</h3>'+(items?.length?
+    '<table><thead><tr><th scope="col">재료</th><th scope="col">필요 수량</th></tr></thead><tbody>'+
+    items.map(x=>'<tr><th scope="row">'+e(x.name)+'</th><td>'+Number(x.count).toLocaleString('ko-KR')+'</td></tr>').join('')+
+    '</tbody></table>':'출시 전 미확정')+'</div>';
+  const growth=card('육성 정보',pair(line('행적 우선순위',g.priority),line('추가 능력 개방',g.traceOrder))+line('투자 순서',g.howToInvest)+
+    pair(mats('돌파 재료 합계',g.ascensionTotals),mats('행적 재료 합계',g.traceTotals))+line('집계 기준',g.scope)+
+    (g.ascensionStages?.length?fold('단계별 돌파 재료','<div class="build-pair">'+g.ascensionStages.map(x=>mats(x.stage+'단계 · Lv. '+x.levelBefore+' → '+x.levelAfter,x.materials)).join('')+'</div>'):line('단계별 돌파 재료','출시 전 미확정'))+
     fold('먼저 모을 재료와 획득처',g.farmingFirst.map(x=>line(x.name,x.where.join(' · '))).join('')));
   return stats+equipment+teams+growth+combat;
 }
 
 function detailedTargets(d,b) {
   const s=d.statTargets;
-  return buildTargets({...b, playable:s.playable, endgameTarget:s.endgameTarget,
-    planar:s.setConditionFor||b.planar, gearActivation:s.setCondition,
-    kitActivation:s.abilityCondition, assumptions:s.conditions, nextUpgrade:s.nextUpgrade});
+  const highlight=v=>escapeHTML(v||'').replace(/[\d][\d,.~–-]*\d%?\+?|[0-9]%?\+?/g,'<b>$&</b>');
+  return '<section class="detail-info-card build-card rail-section"><h2>스탯 목표</h2><div class="rg-goals">'+
+    '<div><strong>실전 시작 기준</strong><p>'+highlight(s.playable)+'</p></div><div><strong>종결 목표 예시</strong><p>'+highlight(s.endgameTarget)+'</p></div></div>'+
+    buildLine((s.setConditionFor||b.planar)+' 발동 조건',s.setCondition)+buildLine('캐릭터 효과',s.abilityCondition)+
+    buildLine('세팅 전제',s.conditions)+buildLine('다음 투자 순서',s.nextUpgrade)+'</section>';
 }

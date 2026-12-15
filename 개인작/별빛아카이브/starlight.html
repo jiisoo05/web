@@ -6,6 +6,7 @@
      <meta name="viewport" content="width=device-width, initial-scale=1.0">
      <title>별빛 아카이브 | 서브컬쳐 가이드</title>
      <link rel="stylesheet" href="./css/starlight.css">
+     <link rel="stylesheet" href="./css/rail-guide.css">
      <script>
           try { document.documentElement.dataset.theme = localStorage.getItem("starlight-theme") === "dark" ? "dark" : "light"; }
           catch (error) { document.documentElement.dataset.theme = "light"; }
@@ -223,19 +224,6 @@
      <script src="./catalog.js"></script>
      <script src="./data/rail-details.js"></script>
      <script src="./rail-view.js"></script>
-     <style>
-       .rail-guide .rail-fold { margin-top:16px; padding-top:12px; border-top:1px solid var(--accent-border); }
-       .rail-fold summary { color:var(--blue-dark); cursor:pointer; font-weight:700; padding:6px 0; }
-       .rail-fold .build-line, .rail-members { margin-top:10px; }
-       .rail-section .build-gear > div { min-width:0; }
-       .rail-section .build-gear small { font-weight:600; opacity:.85; }
-       .rail-guide .rail-section .build-gear { align-items:flex-start; }
-       .rail-guide .rail-section .build-slots .build-gear { align-items:center; }
-       .rail-guide .rail-section .build-icon { background:#516886; border-radius:12px; }
-       .rail-guide .rail-section .build-line strong { font-size:15px; }
-       .rail-extra > summary { padding:16px; cursor:pointer; font-weight:700; color:var(--blue-dark); }
-       .rail-extra > * + * { margin-top:18px; }
-     </style>
      <script>
           /* =========================
              1. 캐릭터 데이터
