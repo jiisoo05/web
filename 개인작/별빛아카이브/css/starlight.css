@@ -1599,6 +1599,9 @@ body, .header, .hero-box, .tier-card, .full-tier-panel,
 .stat-option-values {display:flex;flex-direction:column;align-items:center;gap:7px;}
 .stat-option {display:flex!important;align-items:center;justify-content:center;gap:5px;font-size:11px;line-height:1.35;}
 .stat-value-icon {width:17px;height:17px;object-fit:contain;flex-shrink:0;}
+/* 흰색 원본 아이콘이 밝은 배경에서도 보이도록 명암 조정 */
+:root:not([data-theme="dark"]) .stat-value-icon { filter:brightness(.32); }
+:root:not([data-theme="dark"]) .stat-table-icon { background:#425978; }
 .substat-priority {display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:15px;}
 .substat-priority > strong {font-size:13px;}
 .substat-priority > div {display:flex;flex-wrap:wrap;gap:9px;}
