@@ -90,13 +90,9 @@ function renderGameGuide(c,d){
       return i?fold('대체 세팅 · '+x.name,body+extra):body+extra;
     });
   }
-  function mainStats(gear){
-    const layout=(list,sub)=>'<div class="book-options">'+rows(list,([name,v])=>goal(name,v))+'</div>'+line('부옵션 우선순위',sub);
-    return ww?rows(gear.statLayouts,l=>'<h3>코스트 '+e(l.costLayout)+'</h3>'+layout(l.mainStats.map(v=>[v.cost+'코스트',v.option]),l.substatPriority)):
-      layout(Object.entries(gear.mainStats).map(([slot,v])=>[zz?slot+'번 디스크':slot,v]),gear.subStats||gear.substats);
-  }
+  const mainStats=gear=>gameOptionBoard(gear,g);
   const gearLabel=ww?'화음 이펙트와 주 에코':gi?'성유물':'드라이브 디스크';
-  const loadout=card('추천 주옵션과 부옵션',mainStats(d.gear))+
+  const loadout=card('부위별 추천 주옵션',mainStats(d.gear))+
     pair(card('추천 '+g.weapon,line('전용 장비',d.signature||d.signatureStatus)+weaponPanel(d.weapons)),card(gearLabel,gearPanel(d.gear)))+
     card('다른 육성 방식',rows(d.buildVariants,v=>fold(v.name,mainStats(v.gear)+pair('<div>'+weaponPanel(v.weapons)+'</div>','<div>'+gearPanel(v.gear)+'</div>'))));
   const teams=card('추천 파티 조합',rows(d.teams,(t,i)=>{
@@ -168,4 +164,98 @@ function kitSources(c,d){
   if(!id)return [];
   if(currentGame==='원신')return [{label:'한국어 특성 자료 · genshin-db',url:'https://github.com/theBowja/genshin-db/blob/main/src/data/Korean/talents/'+id.replaceAll('-','')+'.json'},{label:'성유물 이미지 · Genshin Optimizer',url:'https://github.com/frzyc/genshin-optimizer/tree/main/libs/gi/assets/src/gen/artifacts'}];
   return id==='prydwen'?[{label:'스킬 운용 · Prydwen',url:'https://www.prydwen.gg/wuthering-waves/characters/'+d.slug}]:[{label:'한국어 스킬 자료 · WuwaMetric / Encore',url:'https://github.com/WuwaMetric/WuwaMetric-Data/blob/main/ko-kr/character/'+id+'.json'}];
+}
+
+// 부위별 장비 이미지와 능력치 표시. 게임마다 다른 부위 순서와 동순위를 유지합니다.
+const optionGlyphs = {
+  echo:'M12 2 3 7v10l9 5 9-5V7ZM5 12h3l2-5 3 10 2-7 2 2h2',
+  heart:'M12 21 3 12C-2 4 8 0 12 7c4-7 14-3 9 5Z',
+  sword:'M8 14 18 4l4-1-1 5-10 10M5 12l8 8M8 17l-5 5',
+  shield:'M12 2 3 6v5q1 7 9 11 8-4 9-11V6Z M12 7v9',
+  crit:'M12 2v4m0 12v4M2 12h4m12 0h4M20 12a8 8 0 1 1-16 0 8 8 0 1 1 16 0M10 12h4m-2-2v4',
+  burst:'m13 2-2 7-7-5 4 8-6 3 8 1-1 6 6-7 7 2-4-6 4-6-8 4Z',
+  heal:'M9 3h6v6h6v6h-6v6H9v-6H3V9h6Z',
+  energy:'M20 8A9 9 0 1 0 21 14M20 3v5h-5M13 7l-4 6h5l-3 5',
+  mastery:'M12 2Q2 13 12 19 22 13 12 2Zm0 17Q3 22 2 10l5 2m10 0 5-2q-1 12-10 9',
+  impact:'M14 2 4 14h7l-1 8 10-13h-7Z',
+  pierce:'M3 21 20 4m-8 1 9-2-2 9M4 10l10 10m-5-13 8 8',
+  anomaly:'M2 13h4l3-9 5 16 4-12 2 5h2',
+  focus:'M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6M8 12l3 3 6-7',
+  star:'M12 2Q13 11 22 12 13 13 12 22 11 13 2 12 11 11 12 2Z',
+  flower:'M12 8C4-6-2 11 8 12c-13 7 3 15 4 4 7 13 15-3 4-4C29 5 13-3 12 8Zm0 0a4 4 0 1 0 .1 0',
+  plume:'M3 21 16 8M6 18Q4 4 21 3q0 12-6 12h-3l-1 3Z',
+  sand:'M5 3h14M5 21h14M7 3c0 11 10 7 10 18M17 3c0 11-10 7-10 18',
+  cup:'M5 3h14l-1 7a6 6 0 0 1-12 0Zm7 13v5m-5 0h10',
+  crown:'M3 6l5 5 4-8 4 8 5-5-2 11H5ZM6 21h12'
+};
+function optionGlyph(kind) {
+  return '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="'+optionGlyphs[kind]+'"/></svg>';
+}
+function optionSymbol(label) {
+  const game=previewGames[currentGame];
+  const element=game?.extra.find(([name])=>name==='분류 아이콘')?.[1].find(x=>{
+    const key=x.name.replace(/ 속성$/,'');
+    return label.startsWith(key+' 피해')||label.startsWith(key+' 원소 피해');
+  });
+  let src=element?.image;
+  if(!game) {
+    const type=label.match(/^(물리|바람|번개|양자|얼음|허수|화염) 피해/)?.[1];
+    const key=Object.keys(statOptionIcons).find(k=>label.startsWith(k));
+    const file=type?type+'속성피해증가 아이콘':label.startsWith('에너지')?'에너지회복효율아이콘':'';
+    src=file?'./별빛아카이브_스타레일/images/stats/'+file+'.webp':statOptionIcons[key];
+  }
+  if(src)return guideImage(src,'',game?'os-element':'os-stat');
+  const match=[
+    [/치명타 피해|크리티컬 피해/,'burst'],[/치명타|크리티컬|치확/,'crit'],
+    [/치유|치료/,'heal'],[/에너지|충전|공명 효율/,'energy'],[/이상/,'anomaly'],[/관통/,'pierce'],
+    [/원소 마스터리/,'mastery'],[/충격|격파/,'impact'],[/명중/,'focus'],[/방어|저항|생존/,'shield'],
+    [/HP|체력/,'heart'],[/공격|피해/,'sword']
+  ].find(([re])=>re.test(label));
+  return optionGlyph(match?.[1]||'star');
+}
+function optionGroups(value) {
+  return [value].flat().filter(Boolean).map(v=>localizeBuild(String(v)).replace(/\(도달까지 ([\d,]+%?)\)/g,'($1까지)').replace(/치명타 확률 \/ 피해/g,'치명타 확률 / 치명타 피해').replace(/\s+%/g,'%'));
+}
+function optionBoard(slots,priority,legend='',portrait='') {
+  const e=escapeHTML;
+  const option=v=>'<span class="os-option">'+optionSymbol(v)+'<span>'+e(v)+'</span></span>';
+  const parts=s=>s.split(/(\s+(?:[=≥\/]|>{1,3})\s+|\/(?=방어력|고정 공격력|HP))/).map((v,i)=>i%2?'<span class="os-sign">'+e(v.trim())+'</span>':option(v)).join('');
+  const columns=slots.map(x=>{
+    const image=x.image?guideImage(x.image,'','os-art'):optionGlyph(x.glyph||'star');
+    return '<div class="os-cell"><strong>'+e(x.slot)+'</strong><div class="os-picture">'+image+
+      (x.badge?'<b>'+e(x.badge)+'</b>':'')+'</div><div class="os-options">'+
+      optionGroups(x.value).map(v=>'<div>'+parts(v)+'</div>').join('')+'</div></div>';
+  }).join('');
+  const ranks=optionGroups(priority).flatMap(s=>s.split(/\s+>{1,3}\s+/)).map((v,i)=>
+    '<span class="os-chip"><b>'+(i+1)+'</b>'+parts(v)+'</span>').join('');
+  return (legend?'<div class="os-legend">'+guideImage(portrait,'','os-echo')+e(legend)+'</div>':'')+
+    (slots.length?'<div class="os-grid" style="--slots:'+slots.length+'">'+columns+'</div>':'')+
+    (ranks?'<div class="os-priority"><strong>부옵션 우선순위</strong>'+ranks+'</div>':'');
+}
+function gameOptionBoard(gear,g) {
+  if(gear.statLayouts) {
+    const set=gear.builds[0].sets[0];
+    const image=g.sets.find(t=>t.name===set.name)?.image;
+    const echoes=g.extra.find(([name])=>name==='에코')[1];
+    const main=gear.builds[0].mainEchoes[0];
+    const portrait=echoes.find(x=>x.name===main?.name)?.image;
+    const note=portrait?' · 주 에코 예시 '+main.name:'';
+    return gear.statLayouts.map(l=>optionBoard(l.mainStats.map(x=>({
+      slot:x.cost+'코스트',image,glyph:'echo',badge:String(x.cost),value:x.option
+    })),l.substatPriority,'에코 코스트 '+l.costLayout+' · '+set.name+note,portrait)).join('');
+  }
+  const priority=gear.subStats||gear.substats;
+  const first=gear.sets[0];
+  if(currentGame==='젠레스 존 제로'){
+    const image=g.sets.find(t=>t.name===first.name)?.image;
+    return optionBoard(['HP 고정','공격력 고정','방어력 고정',...Object.values(gear.mainStats)].map((value,i)=>({
+      slot:(i+1)+'번 디스크',value,image,badge:String(i+1)
+    })),priority,'드라이브 디스크 · '+first.name+' 이미지 기준');
+  }
+  const labels=['생명의 꽃','죽음의 깃털','시간의 모래','공간의 성배','이성의 왕관'];
+  const pieces=first.components?[]:artifactPieces(first,g.sets);
+  return optionBoard(labels.map((slot,i)=>({
+    slot,image:pieces.find(t=>t.path===slot)?.image,glyph:['flower','plume','sand','cup','crown'][i],
+    value:['HP 고정','공격력 고정'][i]||gear.mainStats[slot]
+  })),priority,'성유물 · '+first.name);
 }

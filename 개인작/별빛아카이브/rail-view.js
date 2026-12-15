@@ -32,17 +32,10 @@ function railGuide(d, b) {
   const card=(title,body)=>'<section class="detail-info-card build-card rail-section"><h2>'+e(title)+'</h2>'+body+'</section>';
   const fold=(title,body,open=false)=>'<details class="rail-fold"'+(open?' open':'')+'><summary>'+e(title)+'</summary>'+body+'</details>';
   const pair=(a,c)=>'<div class="build-pair">'+a+c+'</div>';
-  const opt=v=>{
-    const key=Object.keys(statOptionIcons).find(k=>v.startsWith(k));
-    return img(statOptionIcons[key],'rg-mini')+e(v);
-  };
   const st=d.statTargets;
-  const slots=st.mainStats.map(x=>'<div><strong>'+e(x.slot)+'</strong>'+img(x.image,'rg-slot')+
-    railOption(x.value).split(/\s+>\s+/).map(v=>'<span>'+opt(v)+'</span>').join('')+'</div>').join('');
-  const priority=railOption(railText(st.subStats)).split(/\] or \[/i).map((set,i)=>
-    '<div class="rg-rank">'+(i?'<strong>또는</strong>':'')+set.replace(/^\[|\]$/g,'').split(/\s+>\s+/)
-      .map((v,j)=>'<span><b>'+(j+1)+'</b>'+opt(v)+'</span>').join('')+'</div>').join('');
-  const stats=card('부위별 추천 주옵션','<div class="rg-slots">'+slots+'</div><h3>부옵션 우선순위</h3>'+priority);
+  const slots=st.mainStats.map(x=>({...x,value:railOption(x.value)}));
+  const choices=railOption(railText(st.subStats)).split(/\] or \[/i);
+  const stats=card('부위별 추천 주옵션',choices.map((set,i)=>optionBoard(i?[]:slots,set.replace(/^\[|\]$/g,''),i?'또는':'')).join(''));
   const cones=renderGuideCones(d.lightCones);
   const sets=(items,planar)=>items.map(x=>{
     if(x.name==='공격력·속도 2+2')return '<article class="rg-relic"><div class="rg-set">'+img(statOptionIcons['공격력'])+img(statOptionIcons['속도'])+'<strong>'+e(x.name)+'</strong></div><p>'+e(railText(x.description))+'</p></article>';
