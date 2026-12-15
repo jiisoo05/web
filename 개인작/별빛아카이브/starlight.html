@@ -1114,7 +1114,7 @@ const gameCharacters = {
                     <button
                       class="character-card"
                       data-character="${escapeHTML(character.name)}"
-                      aria-label="${escapeHTML(character.name)} 상세 정보 열기"
+                      aria-label="${escapeHTML([character.name, character.path, character.element].filter(Boolean).join(', '))} 상세 정보 열기"
                     >
 
                          <span class="character-avatar">
@@ -1125,11 +1125,9 @@ const gameCharacters = {
                                         : escapeHTML(character.symbol)}
                                         </span>
 
-                      <span class="character-name">
-                        ${escapeHTML(character.name)}
-                      </span>
-                      <span class="character-path">
-                        ${escapeHTML(character.path)}
+                      <span class="character-caption">
+                        <span class="character-name">${escapeHTML(character.name)}</span>
+                        <span class="character-path">${escapeHTML([character.path, character.element].filter(Boolean).join(" · "))}</span>
                       </span>
                     </button>
                   `).join("")

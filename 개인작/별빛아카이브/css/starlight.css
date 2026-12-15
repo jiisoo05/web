@@ -921,11 +921,6 @@
     white-space: nowrap;
 }
 
-/* 캐릭터 분류는 일단 숨김 */
-.character-path {
-    display: none;
-}
-
 /* 마우스를 올렸을 때 */
 .character-card:hover {
     transform: translateY(-2px);
@@ -1606,10 +1601,20 @@ body, .header, .hero-box, .tier-card, .full-tier-panel,
  width: 100%; min-width: 0; min-height: 58px; padding: 7px 8px; gap: 7px;
 }
 #tierOverview .character-avatar { width: 38px; height: 38px; flex-shrink: 0; }
-#tierOverview .character-name { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+#tierOverview .character-caption { min-width: 0; line-height: 1.35; }
+#tierOverview .character-name { white-space: normal; word-break: keep-all; overflow-wrap: anywhere; }
+#tierOverview .character-path {
+ margin-top: 2px; color: #486680; font-size: 11px; font-weight: 550; letter-spacing: -.02em; word-break: keep-all;
+}
+[data-theme="dark"] #tierOverview .character-path { color: var(--notice-color); }
 @media (max-width: 1350px) { #tierOverview .tier-characters { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
 @media (max-width: 1000px) { #tierOverview .tier-characters { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 @media (max-width: 650px) { #tierOverview .tier-characters { grid-template-columns: repeat(2, minmax(0, 1fr)); padding: 8px; gap: 7px; } }
+
+@media (max-width: 360px) {
+ #tierOverview .character-card { padding-inline: 5px; gap: 5px; }
+ #tierOverview .character-avatar { width: 32px; height: 32px; }
+}
 
 /* 스타레일 상세 공략 */
 .detail-content.rail-guide { display:flex; flex-direction:column; align-items:stretch; }
