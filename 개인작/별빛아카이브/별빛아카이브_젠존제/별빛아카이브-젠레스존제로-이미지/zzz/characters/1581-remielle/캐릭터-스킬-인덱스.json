@@ -1,0 +1,133 @@
+{
+  "id": 1581,
+  "slug": "remielle",
+  "nameKo": "레미엘",
+  "nameFullKo": "레미엘 댄",
+  "sourcePage": "https://zzz.gachabase.net/agents/1581/remielle/release/3.4.0/21075041?lang=ko",
+  "assets": {
+    "portrait": "zzz/characters/1581-remielle/portrait.webp",
+    "splash": "zzz/characters/1581-remielle/splash.webp"
+  },
+  "skillTypes": [
+    {
+      "typeId": 0,
+      "typeKo": "일반 공격",
+      "moves": [
+        {
+          "nameKo": "일반 공격: 나풀나풀",
+          "id": 158100001
+        },
+        {
+          "nameKo": "일반 공격: 독무",
+          "id": 158100002
+        },
+        {
+          "nameKo": "일반 공격: 드리운 무지개",
+          "id": 158100003
+        },
+        {
+          "nameKo": "일반 공격: 우아한 날갯짓",
+          "id": 158100004
+        }
+      ],
+      "image": "zzz/characters/1581-remielle/skills/0.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 1,
+      "typeKo": "특수 스킬",
+      "moves": [
+        {
+          "nameKo": "특수 스킬: 희미한 빛",
+          "id": 158100005
+        },
+        {
+          "nameKo": "강화 특수 스킬: 여명의 찬가",
+          "id": 158100006
+        },
+        {
+          "nameKo": "특수 스킬: 여명의 찬가·광변",
+          "id": 158100007
+        }
+      ],
+      "image": "zzz/characters/1581-remielle/skills/1.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 2,
+      "typeKo": "회피",
+      "moves": [
+        {
+          "nameKo": "회피: 거두어진 빛",
+          "id": 158100008
+        },
+        {
+          "nameKo": "대시 공격: 예리한 빛",
+          "id": 158100009
+        },
+        {
+          "nameKo": "회피 반격: 마주한 그림자",
+          "id": 158100010
+        }
+      ],
+      "image": "zzz/characters/1581-remielle/skills/2.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 3,
+      "typeKo": "콤보 스킬",
+      "moves": [
+        {
+          "nameKo": "콤보 스킬: 겹치는 춤사위",
+          "id": 158100011
+        },
+        {
+          "nameKo": "궁극기: 현란한 피날레",
+          "id": 158100012
+        }
+      ],
+      "image": "zzz/characters/1581-remielle/skills/3.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 6,
+      "typeKo": "지원 스킬",
+      "moves": [
+        {
+          "nameKo": "빠른 지원: 다시 태어난 깃털",
+          "id": 158100014
+        },
+        {
+          "nameKo": "패링 지원: 덧없는 빛",
+          "id": 158100015
+        },
+        {
+          "nameKo": "지원 돌격: 희미하게 깨어난 빛",
+          "id": 158100016
+        },
+        {
+          "nameKo": "지원 스킬: 꽃깃의 춤",
+          "id": 158100017
+        }
+      ],
+      "image": "zzz/characters/1581-remielle/skills/6.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 5,
+      "typeKo": "핵심 스킬",
+      "moves": [
+        {
+          "nameKo": "핵심 패시브: 시서·만색의 정체",
+          "id": null
+        },
+        {
+          "nameKo": "추가 능력: 향기로운 초대",
+          "id": null
+        }
+      ],
+      "image": "zzz/characters/1581-remielle/skills/5.webp",
+      "iconScope": "shared-skill-type"
+    }
+  ]
+}

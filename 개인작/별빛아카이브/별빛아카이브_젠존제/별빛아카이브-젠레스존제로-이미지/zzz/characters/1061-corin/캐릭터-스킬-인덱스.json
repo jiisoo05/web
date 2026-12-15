@@ -1,0 +1,113 @@
+{
+  "id": 1061,
+  "slug": "corin",
+  "nameKo": "코린",
+  "nameFullKo": "코린 위크스",
+  "sourcePage": "https://zzz.gachabase.net/agents/1061/corin/release/3.4.0/21075041?lang=ko",
+  "assets": {
+    "portrait": "zzz/characters/1061-corin/portrait.webp",
+    "splash": "zzz/characters/1061-corin/splash.webp"
+  },
+  "skillTypes": [
+    {
+      "typeId": 0,
+      "typeKo": "일반 공격",
+      "moves": [
+        {
+          "nameKo": "일반 공격: 청소 시작",
+          "id": 106100001
+        }
+      ],
+      "image": "zzz/characters/1061-corin/skills/0.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 1,
+      "typeKo": "특수 스킬",
+      "moves": [
+        {
+          "nameKo": "특수 스킬: 초강력 청소",
+          "id": 106100002
+        },
+        {
+          "nameKo": "강화 특수 스킬: 치맛자락 조심하세요",
+          "id": 106100003
+        }
+      ],
+      "image": "zzz/characters/1061-corin/skills/1.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 2,
+      "typeKo": "회피",
+      "moves": [
+        {
+          "nameKo": "회피: [벗어나기]",
+          "id": 106100004
+        },
+        {
+          "nameKo": "대시 공격: [끊기]",
+          "id": 106100005
+        },
+        {
+          "nameKo": "회피 반격: [버리기]",
+          "id": 106100006
+        }
+      ],
+      "image": "zzz/characters/1061-corin/skills/2.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 3,
+      "typeKo": "콤보 스킬",
+      "moves": [
+        {
+          "nameKo": "콤보 스킬: 죄송해요…",
+          "id": 106100007
+        },
+        {
+          "nameKo": "궁극기: 진, 진짜 죄송해요!",
+          "id": 106100008
+        }
+      ],
+      "image": "zzz/characters/1061-corin/skills/3.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 6,
+      "typeKo": "지원 스킬",
+      "moves": [
+        {
+          "nameKo": "빠른 지원: 긴급 조치",
+          "id": 106100010
+        },
+        {
+          "nameKo": "패링 지원: 제, 제가 할게요!",
+          "id": 106100011
+        },
+        {
+          "nameKo": "지원 돌격: 빠른 청소",
+          "id": 106100012
+        }
+      ],
+      "image": "zzz/characters/1061-corin/skills/6.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 5,
+      "typeKo": "핵심 스킬",
+      "moves": [
+        {
+          "nameKo": "핵심 패시브: 집중",
+          "id": null
+        },
+        {
+          "nameKo": "추가 능력: 청소 도우미",
+          "id": null
+        }
+      ],
+      "image": "zzz/characters/1061-corin/skills/5.webp",
+      "iconScope": "shared-skill-type"
+    }
+  ]
+}

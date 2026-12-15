@@ -1,0 +1,197 @@
+{
+  "id": 1601,
+  "slug": "sunbringer",
+  "nameKo": "태양을 가져온 자",
+  "nameFullKo": "태양을 가져온 자",
+  "sourcePage": "https://zzz.gachabase.net/agents/1601/sunbringer/release/3.4.0/21075041?lang=ko",
+  "assets": {
+    "portrait": "zzz/characters/1601-sunbringer/portrait.webp",
+    "splash": "zzz/characters/1601-sunbringer/splash.webp"
+  },
+  "skillTypes": [
+    {
+      "typeId": 0,
+      "typeKo": "일반 공격",
+      "moves": [
+        {
+          "nameKo": "일반 공격: 가시를 베며",
+          "id": 160100001
+        },
+        {
+          "nameKo": "일반 공격: 깃발을 든 자",
+          "id": 160100002
+        },
+        {
+          "nameKo": "일반 공격: 깃발을 든 자·모인 칼날",
+          "id": 160100003
+        },
+        {
+          "nameKo": "일반 공격: 던진 빛",
+          "id": 160100004
+        }
+      ],
+      "image": "zzz/characters/1601-sunbringer/skills/0.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 1,
+      "typeKo": "특수 스킬",
+      "moves": [
+        {
+          "nameKo": "특수 스킬: 불타는 밤",
+          "id": 160100005
+        },
+        {
+          "nameKo": "강화 특수 스킬: 불타는 밤·새벽",
+          "id": 160100006
+        },
+        {
+          "nameKo": "강화 특수 스킬: 불타는 밤·새벽(개조)",
+          "id": 160100007
+        },
+        {
+          "nameKo": "강화 특수 스킬: 불타는 밤·긴 어둠의 끝",
+          "id": 160100008
+        },
+        {
+          "nameKo": "특수 스킬: 등불을 켜다",
+          "id": 160100009
+        },
+        {
+          "nameKo": "강화 특수 스킬: 등불을 켜다·사라진 어둠",
+          "id": 160100010
+        },
+        {
+          "nameKo": "강화 특수 스킬: 등불을 켜다·사라진 어둠(개조)",
+          "id": 160100011
+        },
+        {
+          "nameKo": "강화 특수 스킬: 등불을 켜다·영원한 횃불",
+          "id": 160100012
+        }
+      ],
+      "image": "zzz/characters/1601-sunbringer/skills/1.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 2,
+      "typeKo": "회피",
+      "moves": [
+        {
+          "nameKo": "회피: 위상 충돌",
+          "id": 160100013
+        },
+        {
+          "nameKo": "대시 공격: 허공을 찢고",
+          "id": 160100014
+        },
+        {
+          "nameKo": "회피 반격: 거세지는 불길",
+          "id": 160100015
+        },
+        {
+          "nameKo": "회피: 공간 재구축",
+          "id": 160100016
+        },
+        {
+          "nameKo": "대시 공격: 허와 실 역전",
+          "id": 160100017
+        },
+        {
+          "nameKo": "회피: 원정",
+          "id": 160100018
+        },
+        {
+          "nameKo": "대시 공격: 원정·그림자 영역 급습",
+          "id": 160100019
+        },
+        {
+          "nameKo": "회피 반격: 서리불의 날",
+          "id": 160100020
+        },
+        {
+          "nameKo": "메인 조작 교체: 일심동체",
+          "id": 160100021
+        }
+      ],
+      "image": "zzz/characters/1601-sunbringer/skills/2.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 3,
+      "typeKo": "콤보 스킬",
+      "moves": [
+        {
+          "nameKo": "콤보 스킬: 「모두를 위한 꿈」",
+          "id": 160100022
+        },
+        {
+          "nameKo": "궁극기: 「여정, 함께 나아가리」",
+          "id": 160100023
+        },
+        {
+          "nameKo": "콤보 스킬: 「태양을 가져온 자의 이름으로」",
+          "id": 160100024
+        },
+        {
+          "nameKo": "궁극기: 「소원, 만상을 다시 빚어내리」",
+          "id": 160100025
+        }
+      ],
+      "image": "zzz/characters/1601-sunbringer/skills/3.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 6,
+      "typeKo": "지원 스킬",
+      "moves": [
+        {
+          "nameKo": "빠른 지원: 두려움 없는 지원",
+          "id": 160100027
+        },
+        {
+          "nameKo": "지원 돌격: 불멸의 열정",
+          "id": 160100028
+        },
+        {
+          "nameKo": "빠른 지원: 예기가 향하는 곳",
+          "id": 160100029
+        },
+        {
+          "nameKo": "지원 돌격: 변치 않는 헌신",
+          "id": 160100030
+        },
+        {
+          "nameKo": "패링 지원: 굳건한 맹세",
+          "id": 160100031
+        },
+        {
+          "nameKo": "반격 지원: 희망의 보루",
+          "id": 160100032
+        },
+        {
+          "nameKo": "지원 돌격: 등대, 창공에 서다",
+          "id": 160100033
+        }
+      ],
+      "image": "zzz/characters/1601-sunbringer/skills/6.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 5,
+      "typeKo": "핵심 스킬",
+      "moves": [
+        {
+          "nameKo": "핵심 패시브: 몽현·원질 재구축",
+          "id": null
+        },
+        {
+          "nameKo": "추가 능력: 리더의 증표",
+          "id": null
+        }
+      ],
+      "image": "zzz/characters/1601-sunbringer/skills/5.webp",
+      "iconScope": "shared-skill-type"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "id": 1441,
+  "slug": "manato",
+  "nameKo": "마나토",
+  "nameFullKo": "코마노 마나토",
+  "sourcePage": "https://zzz.gachabase.net/agents/1441/manato/release/3.4.0/21075041?lang=ko",
+  "assets": {
+    "portrait": "zzz/characters/1441-manato/portrait.webp",
+    "splash": "zzz/characters/1441-manato/splash.webp"
+  },
+  "skillTypes": [
+    {
+      "typeId": 0,
+      "typeKo": "일반 공격",
+      "moves": [
+        {
+          "nameKo": "일반 공격: 열풍참",
+          "id": 144100001
+        },
+        {
+          "nameKo": "일반 공격: 열풍·어둠 베기",
+          "id": 144100002
+        }
+      ],
+      "image": "zzz/characters/1441-manato/skills/0.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 1,
+      "typeKo": "특수 스킬",
+      "moves": [
+        {
+          "nameKo": "특수 스킬: 잔재",
+          "id": 144100003
+        },
+        {
+          "nameKo": "특수 스킬: 잔재·희생",
+          "id": 144100004
+        },
+        {
+          "nameKo": "강화 특수 스킬: 잔재·추락",
+          "id": 144100005
+        }
+      ],
+      "image": "zzz/characters/1441-manato/skills/1.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 2,
+      "typeKo": "회피",
+      "moves": [
+        {
+          "nameKo": "회피: 빛나는 칼날",
+          "id": 144100006
+        },
+        {
+          "nameKo": "대시 공격: 빛나는 칼날·잔심",
+          "id": 144100007
+        },
+        {
+          "nameKo": "회피 반격: 빛나는 칼날·교란",
+          "id": 144100008
+        }
+      ],
+      "image": "zzz/characters/1441-manato/skills/2.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 3,
+      "typeKo": "콤보 스킬",
+      "moves": [
+        {
+          "nameKo": "콤보 스킬: 맹렬한 폭발",
+          "id": 144100009
+        },
+        {
+          "nameKo": "궁극기: 무상의 거친 혼",
+          "id": 144100010
+        }
+      ],
+      "image": "zzz/characters/1441-manato/skills/3.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 6,
+      "typeKo": "지원 스킬",
+      "moves": [
+        {
+          "nameKo": "빠른 지원: 고영·진영 복귀",
+          "id": 144100012
+        },
+        {
+          "nameKo": "패링 지원: 고영·우뚝 솟은 산",
+          "id": 144100013
+        },
+        {
+          "nameKo": "지원 돌격: 고영·송곳니 끊기",
+          "id": 144100014
+        }
+      ],
+      "image": "zzz/characters/1441-manato/skills/6.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 5,
+      "typeKo": "핵심 스킬",
+      "moves": [
+        {
+          "nameKo": "핵심 패시브: 달궈진 칼날의 기세",
+          "id": null
+        },
+        {
+          "nameKo": "추가 능력: 다시 타오르는 마음",
+          "id": null
+        }
+      ],
+      "image": "zzz/characters/1441-manato/skills/5.webp",
+      "iconScope": "shared-skill-type"
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "id": 1121,
+  "slug": "ben",
+  "nameKo": "벤",
+  "nameFullKo": "벤 비거",
+  "sourcePage": "https://zzz.gachabase.net/agents/1121/ben/release/3.4.0/21075041?lang=ko",
+  "assets": {
+    "portrait": "zzz/characters/1121-ben/portrait.webp",
+    "splash": "zzz/characters/1121-ben/splash.webp"
+  },
+  "skillTypes": [
+    {
+      "typeId": 0,
+      "typeKo": "일반 공격",
+      "moves": [
+        {
+          "nameKo": "일반 공격: 정산",
+          "id": 112100001
+        }
+      ],
+      "image": "zzz/characters/1121-ben/skills/0.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 1,
+      "typeKo": "특수 스킬",
+      "moves": [
+        {
+          "nameKo": "특수 스킬: 채「권」 통계",
+          "id": 112100002
+        },
+        {
+          "nameKo": "강화 특수 스킬: 만기를 알리는 주먹",
+          "id": 112100003
+        }
+      ],
+      "image": "zzz/characters/1121-ben/skills/1.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 2,
+      "typeKo": "회피",
+      "moves": [
+        {
+          "nameKo": "회피: 영수증 오류",
+          "id": 112100004
+        },
+        {
+          "nameKo": "대시 공격: 비용 청구",
+          "id": 112100005
+        },
+        {
+          "nameKo": "회피 반격: 청산",
+          "id": 112100006
+        }
+      ],
+      "image": "zzz/characters/1121-ben/skills/2.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 3,
+      "typeKo": "콤보 스킬",
+      "moves": [
+        {
+          "nameKo": "콤보 스킬: 날인, 결산",
+          "id": 112100007
+        },
+        {
+          "nameKo": "궁극기: 채「권」, 전면 청산",
+          "id": 112100008
+        }
+      ],
+      "image": "zzz/characters/1121-ben/skills/3.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 6,
+      "typeKo": "지원 스킬",
+      "moves": [
+        {
+          "nameKo": "빠른 지원: 공동 채권추심",
+          "id": 112100010
+        },
+        {
+          "nameKo": "패링 지원: 위험 분산",
+          "id": 112100011
+        },
+        {
+          "nameKo": "지원 돌격: 계약 위반 징벌",
+          "id": 112100012
+        }
+      ],
+      "image": "zzz/characters/1121-ben/skills/6.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 5,
+      "typeKo": "핵심 스킬",
+      "moves": [
+        {
+          "nameKo": "핵심 패시브: 수비",
+          "id": null
+        },
+        {
+          "nameKo": "추가 능력: 합의 계약",
+          "id": null
+        }
+      ],
+      "image": "zzz/characters/1121-ben/skills/5.webp",
+      "iconScope": "shared-skill-type"
+    }
+  ]
+}

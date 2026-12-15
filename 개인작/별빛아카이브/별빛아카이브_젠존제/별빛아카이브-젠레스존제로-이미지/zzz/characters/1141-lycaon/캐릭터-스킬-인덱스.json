@@ -1,0 +1,117 @@
+{
+  "id": 1141,
+  "slug": "lycaon",
+  "nameKo": "리카온",
+  "nameFullKo": "본 리카온",
+  "sourcePage": "https://zzz.gachabase.net/agents/1141/lycaon/release/3.4.0/21075041?lang=ko",
+  "assets": {
+    "portrait": "zzz/characters/1141-lycaon/portrait.webp",
+    "splash": "zzz/characters/1141-lycaon/splash.webp"
+  },
+  "skillTypes": [
+    {
+      "typeId": 0,
+      "typeKo": "일반 공격",
+      "moves": [
+        {
+          "nameKo": "일반 공격: 달밤의 사냥",
+          "id": 114100001
+        }
+      ],
+      "image": "zzz/characters/1141-lycaon/skills/0.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 1,
+      "typeKo": "특수 스킬",
+      "moves": [
+        {
+          "nameKo": "특수 스킬: 사냥 시간",
+          "id": 114100002
+        },
+        {
+          "nameKo": "강화 특수 스킬: 광폭한 사냥 시간",
+          "id": 114100003
+        }
+      ],
+      "image": "zzz/characters/1141-lycaon/skills/1.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 2,
+      "typeKo": "회피",
+      "moves": [
+        {
+          "nameKo": "회피: 적절한 포지셔닝",
+          "id": 114100004
+        },
+        {
+          "nameKo": "대시 공격: 청결 유지",
+          "id": 114100005
+        },
+        {
+          "nameKo": "회피 반격: 예절 교육",
+          "id": 114100006
+        }
+      ],
+      "image": "zzz/characters/1141-lycaon/skills/2.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 3,
+      "typeKo": "콤보 스킬",
+      "moves": [
+        {
+          "nameKo": "콤보 스킬: 명을 따르겠습니다",
+          "id": 114100007
+        },
+        {
+          "nameKo": "궁극기: 사명 완수",
+          "id": 114100008
+        }
+      ],
+      "image": "zzz/characters/1141-lycaon/skills/3.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 6,
+      "typeKo": "지원 스킬",
+      "moves": [
+        {
+          "nameKo": "빠른 지원: 늑대 무리",
+          "id": 114100011
+        },
+        {
+          "nameKo": "패링 지원: 사냥 개입",
+          "id": 114100013
+        },
+        {
+          "nameKo": "지원 돌격: 복수의 반격",
+          "id": 114100014
+        },
+        {
+          "nameKo": "지원 돌격: 복수의 반격·얼음의 춤",
+          "id": 114100015
+        }
+      ],
+      "image": "zzz/characters/1141-lycaon/skills/6.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 5,
+      "typeKo": "핵심 스킬",
+      "moves": [
+        {
+          "nameKo": "핵심 패시브: 금속 늑대 다리",
+          "id": null
+        },
+        {
+          "nameKo": "추가 능력: 우아한 사냥꾼",
+          "id": null
+        }
+      ],
+      "image": "zzz/characters/1141-lycaon/skills/5.webp",
+      "iconScope": "shared-skill-type"
+    }
+  ]
+}

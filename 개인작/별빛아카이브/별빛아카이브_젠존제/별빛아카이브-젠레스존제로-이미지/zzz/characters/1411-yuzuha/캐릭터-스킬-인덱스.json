@@ -1,0 +1,145 @@
+{
+  "id": 1411,
+  "slug": "yuzuha",
+  "nameKo": "유즈하",
+  "nameFullKo": "우키나미 유즈하",
+  "sourcePage": "https://zzz.gachabase.net/agents/1411/yuzuha/release/3.4.0/21075041?lang=ko",
+  "assets": {
+    "portrait": "zzz/characters/1411-yuzuha/portrait.webp",
+    "splash": "zzz/characters/1411-yuzuha/splash.webp"
+  },
+  "skillTypes": [
+    {
+      "typeId": 0,
+      "typeKo": "일반 공격",
+      "moves": [
+        {
+          "nameKo": "일반 공격: 너구리의 발톱",
+          "id": 141100001
+        },
+        {
+          "nameKo": "일반 공격: 너구리의 장막",
+          "id": 141100002
+        },
+        {
+          "nameKo": "일반 공격: 하드 캔디 샷",
+          "id": 141100003
+        },
+        {
+          "nameKo": "일반 공격: 스프링클 버스트",
+          "id": 141100004
+        },
+        {
+          "nameKo": "일반 공격: 스프링클 버스트·맥스",
+          "id": 141100005
+        },
+        {
+          "nameKo": "일반 공격: 너구리의 도움",
+          "id": 141100006
+        }
+      ],
+      "image": "zzz/characters/1411-yuzuha/skills/0.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 1,
+      "typeKo": "특수 스킬",
+      "moves": [
+        {
+          "nameKo": "특수 스킬: 젤리 폭격",
+          "id": 141100007
+        },
+        {
+          "nameKo": "강화 특수 스킬: 충치 조심해",
+          "id": 141100008
+        },
+        {
+          "nameKo": "강화 특수 스킬: 충치 조심해, 바로 지금 말이야!",
+          "id": 141100009
+        },
+        {
+          "nameKo": "달콤한 공포",
+          "id": 141100010
+        }
+      ],
+      "image": "zzz/characters/1411-yuzuha/skills/1.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 2,
+      "typeKo": "회피",
+      "moves": [
+        {
+          "nameKo": "회피: 깜짝 놀랐지?",
+          "id": 141100011
+        },
+        {
+          "nameKo": "대시 공격: 너 이제 큰일 났다!",
+          "id": 141100012
+        },
+        {
+          "nameKo": "회피 반격: 복수 시작~",
+          "id": 141100013
+        }
+      ],
+      "image": "zzz/characters/1411-yuzuha/skills/2.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 3,
+      "typeKo": "콤보 스킬",
+      "moves": [
+        {
+          "nameKo": "콤보 스킬: 짓궂은 공격",
+          "id": 141100014
+        },
+        {
+          "nameKo": "궁극기: 항복하면 안 잡아먹지",
+          "id": 141100015
+        }
+      ],
+      "image": "zzz/characters/1411-yuzuha/skills/3.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 6,
+      "typeKo": "지원 스킬",
+      "moves": [
+        {
+          "nameKo": "빠른 지원: 디저트 타임",
+          "id": 141100017
+        },
+        {
+          "nameKo": "패링 지원: 재미 더하기",
+          "id": 141100018
+        },
+        {
+          "nameKo": "지원 돌격: 쿠키 한 조각 어때",
+          "id": 141100019
+        },
+        {
+          "nameKo": "지원 돌격: 필링 하드 캔디 샷",
+          "id": 141100020
+        }
+      ],
+      "image": "zzz/characters/1411-yuzuha/skills/6.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 5,
+      "typeKo": "핵심 스킬",
+      "moves": [
+        {
+          "nameKo": "핵심 패시브: 다채로운 기교",
+          "id": null
+        },
+        {
+          "nameKo": "추가 능력: 사람이 많을수록 재밌지",
+          "id": null
+        }
+      ],
+      "image": "zzz/characters/1411-yuzuha/skills/5.webp",
+      "iconScope": "shared-skill-type"
+    }
+  ]
+}

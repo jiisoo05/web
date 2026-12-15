@@ -1,0 +1,125 @@
+{
+  "id": 1461,
+  "slug": "seed",
+  "nameKo": "「시드」",
+  "nameFullKo": "「시드」",
+  "sourcePage": "https://zzz.gachabase.net/agents/1461/seed/release/3.4.0/21075041?lang=ko",
+  "assets": {
+    "portrait": "zzz/characters/1461-seed/portrait.webp",
+    "splash": "zzz/characters/1461-seed/splash.webp"
+  },
+  "skillTypes": [
+    {
+      "typeId": 0,
+      "typeKo": "일반 공격",
+      "moves": [
+        {
+          "nameKo": "일반 공격: 국화꽃의 윤무",
+          "id": 146100001
+        },
+        {
+          "nameKo": "일반 공격: 낙화·도륙",
+          "id": 146100002
+        },
+        {
+          "nameKo": "일반 공격: 낙화·붕괴",
+          "id": 146100003
+        }
+      ],
+      "image": "zzz/characters/1461-seed/skills/0.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 1,
+      "typeKo": "특수 스킬",
+      "moves": [
+        {
+          "nameKo": "특수 스킬: 푸른 서리의 영락",
+          "id": 146100004
+        },
+        {
+          "nameKo": "강화 특수 스킬: 강철 꽃잎과 비의 장막",
+          "id": 146100005
+        },
+        {
+          "nameKo": "강화 특수 스킬: 강철 꽃잎과 비의 장막·이별",
+          "id": 146100006
+        }
+      ],
+      "image": "zzz/characters/1461-seed/skills/1.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 2,
+      "typeKo": "회피",
+      "moves": [
+        {
+          "nameKo": "회피: 꽃잎 위를 노닐다",
+          "id": 146100007
+        },
+        {
+          "nameKo": "대시 공격: 전자의 윤무",
+          "id": 146100008
+        },
+        {
+          "nameKo": "회피 반격: 갈라진 꽃받침",
+          "id": 146100009
+        }
+      ],
+      "image": "zzz/characters/1461-seed/skills/2.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 3,
+      "typeKo": "콤보 스킬",
+      "moves": [
+        {
+          "nameKo": "콤보 스킬: 서리 꽃잎의 폭풍",
+          "id": 146100010
+        },
+        {
+          "nameKo": "궁극기: 기계식 꽃밭·만개",
+          "id": 146100011
+        }
+      ],
+      "image": "zzz/characters/1461-seed/skills/3.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 6,
+      "typeKo": "지원 스킬",
+      "moves": [
+        {
+          "nameKo": "빠른 지원: 꽃비 집중 사격",
+          "id": 146100013
+        },
+        {
+          "nameKo": "패링 지원: 어린 꽃의 배리어",
+          "id": 146100014
+        },
+        {
+          "nameKo": "지원 돌격: 붉은 코어의 폭렬",
+          "id": 146100015
+        }
+      ],
+      "image": "zzz/characters/1461-seed/skills/6.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 5,
+      "typeKo": "핵심 스킬",
+      "moves": [
+        {
+          "nameKo": "핵심 패시브: 꽃사슬의 협약",
+          "id": null
+        },
+        {
+          "nameKo": "추가 능력: 급습 작전",
+          "id": null
+        }
+      ],
+      "image": "zzz/characters/1461-seed/skills/5.webp",
+      "iconScope": "shared-skill-type"
+    }
+  ]
+}

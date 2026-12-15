@@ -1,0 +1,113 @@
+{
+  "id": 1101,
+  "slug": "koleda",
+  "nameKo": "콜레다",
+  "nameFullKo": "콜레다 벨로보그",
+  "sourcePage": "https://zzz.gachabase.net/agents/1101/koleda/release/3.4.0/21075041?lang=ko",
+  "assets": {
+    "portrait": "zzz/characters/1101-koleda/portrait.webp",
+    "splash": "zzz/characters/1101-koleda/splash.webp"
+  },
+  "skillTypes": [
+    {
+      "typeId": 0,
+      "typeKo": "일반 공격",
+      "moves": [
+        {
+          "nameKo": "일반 공격: 압착, 분쇄",
+          "id": 110100002
+        }
+      ],
+      "image": "zzz/characters/1101-koleda/skills/0.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 1,
+      "typeKo": "특수 스킬",
+      "moves": [
+        {
+          "nameKo": "특수 스킬: 폭파! 해머 타임",
+          "id": 110100004
+        },
+        {
+          "nameKo": "강화 특수 스킬: 끓는 용광로",
+          "id": 110100006
+        }
+      ],
+      "image": "zzz/characters/1101-koleda/skills/1.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 2,
+      "typeKo": "회피",
+      "moves": [
+        {
+          "nameKo": "회피: 두고 보자",
+          "id": 110100007
+        },
+        {
+          "nameKo": "대시 공격: 떨게 해주지",
+          "id": 110100009
+        },
+        {
+          "nameKo": "회피 반격: 무시하지 마",
+          "id": 110100011
+        }
+      ],
+      "image": "zzz/characters/1101-koleda/skills/2.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 3,
+      "typeKo": "콤보 스킬",
+      "moves": [
+        {
+          "nameKo": "콤보 스킬: 하늘이 무너지고 땅이 갈라진다",
+          "id": 110100012
+        },
+        {
+          "nameKo": "궁극기: 바닥에 처박아주마!",
+          "id": 110100014
+        }
+      ],
+      "image": "zzz/characters/1101-koleda/skills/3.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 6,
+      "typeKo": "지원 스킬",
+      "moves": [
+        {
+          "nameKo": "빠른 지원: 내가 할게",
+          "id": 110100017
+        },
+        {
+          "nameKo": "패링 지원: 호신용 망치",
+          "id": 110100018
+        },
+        {
+          "nameKo": "지원 돌격: 해머 벨",
+          "id": 110100020
+        }
+      ],
+      "image": "zzz/characters/1101-koleda/skills/6.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 5,
+      "typeKo": "핵심 스킬",
+      "moves": [
+        {
+          "nameKo": "핵심 패시브: 폭파 망치",
+          "id": null
+        },
+        {
+          "nameKo": "추가 능력: 벨로보그 경영학",
+          "id": null
+        }
+      ],
+      "image": "zzz/characters/1101-koleda/skills/5.webp",
+      "iconScope": "shared-skill-type"
+    }
+  ]
+}

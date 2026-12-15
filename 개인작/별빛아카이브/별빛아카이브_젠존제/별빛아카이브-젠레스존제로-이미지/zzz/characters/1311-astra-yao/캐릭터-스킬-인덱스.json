@@ -1,0 +1,129 @@
+{
+  "id": 1311,
+  "slug": "astra-yao",
+  "nameKo": "아스트라",
+  "nameFullKo": "아스트라 야오",
+  "sourcePage": "https://zzz.gachabase.net/agents/1311/astra-yao/release/3.4.0/21075041?lang=ko",
+  "assets": {
+    "portrait": "zzz/characters/1311-astra-yao/portrait.webp",
+    "splash": "zzz/characters/1311-astra-yao/splash.webp"
+  },
+  "skillTypes": [
+    {
+      "typeId": 0,
+      "typeKo": "일반 공격",
+      "moves": [
+        {
+          "nameKo": "일반 공격: 〈카프리치오〉",
+          "id": 131100001
+        },
+        {
+          "nameKo": "일반 공격: 간주",
+          "id": 131100002
+        },
+        {
+          "nameKo": "일반 공격: 코러스",
+          "id": 131100003
+        },
+        {
+          "nameKo": "일반 공격: 피날레",
+          "id": 131100004
+        }
+      ],
+      "image": "zzz/characters/1311-astra-yao/skills/0.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 1,
+      "typeKo": "특수 스킬",
+      "moves": [
+        {
+          "nameKo": "특수 스킬: 〈풍령과 오랜 약속〉",
+          "id": 131100005
+        },
+        {
+          "nameKo": "아이들릭 카덴차",
+          "id": 131100006
+        },
+        {
+          "nameKo": "화음",
+          "id": 131100007
+        }
+      ],
+      "image": "zzz/characters/1311-astra-yao/skills/1.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 2,
+      "typeKo": "회피",
+      "moves": [
+        {
+          "nameKo": "회피: 〈미니 왈츠〉",
+          "id": 131100008
+        },
+        {
+          "nameKo": "대시 공격: 〈이클립스 멜로디〉",
+          "id": 131100009
+        },
+        {
+          "nameKo": "회피 반격: 〈엄브렐라 왈츠〉",
+          "id": 131100010
+        }
+      ],
+      "image": "zzz/characters/1311-astra-yao/skills/2.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 3,
+      "typeKo": "콤보 스킬",
+      "moves": [
+        {
+          "nameKo": "콤보 스킬: 〈취중 협주곡〉",
+          "id": 131100011
+        },
+        {
+          "nameKo": "궁극기: 〈환상 소나타〉",
+          "id": 131100012
+        }
+      ],
+      "image": "zzz/characters/1311-astra-yao/skills/3.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 6,
+      "typeKo": "지원 스킬",
+      "moves": [
+        {
+          "nameKo": "빠른 지원: 〈하늘을 수놓은 불꽃〉",
+          "id": 131100014
+        },
+        {
+          "nameKo": "회피 지원: 〈두 사람의 마음〉",
+          "id": 131100015
+        },
+        {
+          "nameKo": "지원 돌격: 〈삼생을 거친 첫 만남〉",
+          "id": 131100016
+        }
+      ],
+      "image": "zzz/characters/1311-astra-yao/skills/6.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 5,
+      "typeKo": "핵심 스킬",
+      "moves": [
+        {
+          "nameKo": "핵심 패시브: 〈안단테 칸타빌레〉",
+          "id": null
+        },
+        {
+          "nameKo": "추가 능력: 〈달빛 아래 난무〉",
+          "id": null
+        }
+      ],
+      "image": "zzz/characters/1311-astra-yao/skills/5.webp",
+      "iconScope": "shared-skill-type"
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "id": 1251,
+  "slug": "qingyi",
+  "nameKo": "청의",
+  "nameFullKo": "청의",
+  "sourcePage": "https://zzz.gachabase.net/agents/1251/qingyi/release/3.4.0/21075041?lang=ko",
+  "assets": {
+    "portrait": "zzz/characters/1251-qingyi/portrait.webp",
+    "splash": "zzz/characters/1251-qingyi/splash.webp"
+  },
+  "skillTypes": [
+    {
+      "typeId": 0,
+      "typeKo": "일반 공격",
+      "moves": [
+        {
+          "nameKo": "일반 공격: 일살",
+          "id": 125100001
+        },
+        {
+          "nameKo": "일반 공격: 취화운",
+          "id": 125100002
+        },
+        {
+          "nameKo": "섬락",
+          "id": 125100003
+        },
+        {
+          "nameKo": "일반 공격: 취화월운전",
+          "id": 125100004
+        }
+      ],
+      "image": "zzz/characters/1251-qingyi/skills/0.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 1,
+      "typeKo": "특수 스킬",
+      "moves": [
+        {
+          "nameKo": "특수 스킬: 주금당",
+          "id": 125100005
+        },
+        {
+          "nameKo": "강화 특수 스킬: 달에 걸린 해당화",
+          "id": 125100006
+        }
+      ],
+      "image": "zzz/characters/1251-qingyi/skills/1.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 2,
+      "typeKo": "회피",
+      "moves": [
+        {
+          "nameKo": "회피: 기러기가 남긴 소리",
+          "id": 125100007
+        },
+        {
+          "nameKo": "대시 공격: 입파",
+          "id": 125100008
+        },
+        {
+          "nameKo": "회피 반격: 다하지 못한 뜻",
+          "id": 125100009
+        }
+      ],
+      "image": "zzz/characters/1251-qingyi/skills/2.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 3,
+      "typeKo": "콤보 스킬",
+      "moves": [
+        {
+          "nameKo": "콤보 스킬: 태평령",
+          "id": 125100010
+        },
+        {
+          "nameKo": "궁극기: 팔성감주",
+          "id": 125100011
+        }
+      ],
+      "image": "zzz/characters/1251-qingyi/skills/3.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 6,
+      "typeKo": "지원 스킬",
+      "moves": [
+        {
+          "nameKo": "빠른 지원: 바람에 스친 소나무",
+          "id": 125100013
+        },
+        {
+          "nameKo": "패링 지원: 비단 위의 꽃",
+          "id": 125100014
+        },
+        {
+          "nameKo": "지원 돌격: 맑은 강의 노래",
+          "id": 125100015
+        }
+      ],
+      "image": "zzz/characters/1251-qingyi/skills/6.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 5,
+      "typeKo": "핵심 스킬",
+      "moves": [
+        {
+          "nameKo": "핵심 패시브: 천추의 세월",
+          "id": null
+        },
+        {
+          "nameKo": "추가 능력: 양관삼첩",
+          "id": null
+        }
+      ],
+      "image": "zzz/characters/1251-qingyi/skills/5.webp",
+      "iconScope": "shared-skill-type"
+    }
+  ]
+}

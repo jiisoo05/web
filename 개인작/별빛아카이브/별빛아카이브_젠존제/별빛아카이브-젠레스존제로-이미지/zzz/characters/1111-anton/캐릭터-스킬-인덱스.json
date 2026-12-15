@@ -1,0 +1,129 @@
+{
+  "id": 1111,
+  "slug": "anton",
+  "nameKo": "앤톤",
+  "nameFullKo": "앤톤 이바노프",
+  "sourcePage": "https://zzz.gachabase.net/agents/1111/anton/release/3.4.0/21075041?lang=ko",
+  "assets": {
+    "portrait": "zzz/characters/1111-anton/portrait.webp",
+    "splash": "zzz/characters/1111-anton/splash.webp"
+  },
+  "skillTypes": [
+    {
+      "typeId": 0,
+      "typeKo": "일반 공격",
+      "moves": [
+        {
+          "nameKo": "일반 공격: 열정적인 근무 체조",
+          "id": 111100001
+        },
+        {
+          "nameKo": "일반 공격: 열정적인 근무 체조(폭발 상태)",
+          "id": 111100002
+        }
+      ],
+      "image": "zzz/characters/1111-anton/skills/0.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 1,
+      "typeKo": "특수 스킬",
+      "moves": [
+        {
+          "nameKo": "특수 스킬: 돌아보자고, 친구!",
+          "id": 111100003
+        },
+        {
+          "nameKo": "강화 특수 스킬: 하늘 높이 오르자고, 친구!",
+          "id": 111100004
+        },
+        {
+          "nameKo": "특수 스킬: 폭발 드릴(폭발 상태)",
+          "id": 111100005
+        }
+      ],
+      "image": "zzz/characters/1111-anton/skills/1.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 2,
+      "typeKo": "회피",
+      "moves": [
+        {
+          "nameKo": "회피: 움직이자고",
+          "id": 111100006
+        },
+        {
+          "nameKo": "대시 공격: 강경 대응",
+          "id": 111100007
+        },
+        {
+          "nameKo": "회피 반격: 답례 펀치",
+          "id": 111100008
+        },
+        {
+          "nameKo": "회피 반격: 과부하 드릴(폭발 상태)",
+          "id": 111100009
+        }
+      ],
+      "image": "zzz/characters/1111-anton/skills/2.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 3,
+      "typeKo": "콤보 스킬",
+      "moves": [
+        {
+          "nameKo": "콤보 스킬: 빙글빙글!",
+          "id": 111100010
+        },
+        {
+          "nameKo": "궁극기: 빙글빙글 돌아라!",
+          "id": 111100011
+        }
+      ],
+      "image": "zzz/characters/1111-anton/skills/3.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 6,
+      "typeKo": "지원 스킬",
+      "moves": [
+        {
+          "nameKo": "빠른 지원: 함께 싸우는 거야",
+          "id": 111100013
+        },
+        {
+          "nameKo": "빠른 지원: 지원 드릴(폭발 상태)",
+          "id": 111100014
+        },
+        {
+          "nameKo": "패링 지원: 강철 손목",
+          "id": 111100015
+        },
+        {
+          "nameKo": "지원 돌격: 극한 돌진",
+          "id": 111100016
+        }
+      ],
+      "image": "zzz/characters/1111-anton/skills/6.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 5,
+      "typeKo": "핵심 스킬",
+      "moves": [
+        {
+          "nameKo": "핵심 패시브: 형제 단합!",
+          "id": null
+        },
+        {
+          "nameKo": "추가 능력: 한마음 한뜻",
+          "id": null
+        }
+      ],
+      "image": "zzz/characters/1111-anton/skills/5.webp",
+      "iconScope": "shared-skill-type"
+    }
+  ]
+}

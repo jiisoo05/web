@@ -1,0 +1,117 @@
+{
+  "id": 1421,
+  "slug": "pan-yinhu",
+  "nameKo": "반인호",
+  "nameFullKo": "반인호",
+  "sourcePage": "https://zzz.gachabase.net/agents/1421/pan-yinhu/release/3.4.0/21075041?lang=ko",
+  "assets": {
+    "portrait": "zzz/characters/1421-pan-yinhu/portrait.webp",
+    "splash": "zzz/characters/1421-pan-yinhu/splash.webp"
+  },
+  "skillTypes": [
+    {
+      "typeId": 0,
+      "typeKo": "일반 공격",
+      "moves": [
+        {
+          "nameKo": "일반 공격: 궁극의 연타",
+          "id": 142100001
+        }
+      ],
+      "image": "zzz/characters/1421-pan-yinhu/skills/0.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 1,
+      "typeKo": "특수 스킬",
+      "moves": [
+        {
+          "nameKo": "특수 스킬: 폭음점혈지",
+          "id": 142100002
+        },
+        {
+          "nameKo": "특수 스킬: 단맥파혈수",
+          "id": 142100003
+        },
+        {
+          "nameKo": "강화 특수 스킬: 첩산진맥고",
+          "id": 142100004
+        }
+      ],
+      "image": "zzz/characters/1421-pan-yinhu/skills/1.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 2,
+      "typeKo": "회피",
+      "moves": [
+        {
+          "nameKo": "회피: 제비처럼 가벼운 몸짓",
+          "id": 142100005
+        },
+        {
+          "nameKo": "대시 공격: 부글부글 끓는 기름",
+          "id": 142100006
+        },
+        {
+          "nameKo": "회피 반격: 산과 바다를 뒤엎다",
+          "id": 142100007
+        }
+      ],
+      "image": "zzz/characters/1421-pan-yinhu/skills/2.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 3,
+      "typeKo": "콤보 스킬",
+      "moves": [
+        {
+          "nameKo": "콤보 스킬: 요리사의 기합",
+          "id": 142100008
+        },
+        {
+          "nameKo": "궁극기: 진수성찬!",
+          "id": 142100009
+        }
+      ],
+      "image": "zzz/characters/1421-pan-yinhu/skills/3.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 6,
+      "typeKo": "지원 스킬",
+      "moves": [
+        {
+          "nameKo": "빠른 지원: 고개를 들면 행운이 있을지니",
+          "id": 142100011
+        },
+        {
+          "nameKo": "패링 지원: 위협적인 존재감",
+          "id": 142100012
+        },
+        {
+          "nameKo": "지원 돌격: 기세를 몰아",
+          "id": 142100013
+        }
+      ],
+      "image": "zzz/characters/1421-pan-yinhu/skills/6.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 5,
+      "typeKo": "핵심 스킬",
+      "moves": [
+        {
+          "nameKo": "핵심 패시브: 기맥건곤",
+          "id": null
+        },
+        {
+          "nameKo": "추가 능력: 판다의 위장",
+          "id": null
+        }
+      ],
+      "image": "zzz/characters/1421-pan-yinhu/skills/5.webp",
+      "iconScope": "shared-skill-type"
+    }
+  ]
+}

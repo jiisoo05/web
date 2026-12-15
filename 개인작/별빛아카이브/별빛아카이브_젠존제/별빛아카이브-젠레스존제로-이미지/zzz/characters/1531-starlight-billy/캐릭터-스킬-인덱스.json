@@ -1,0 +1,137 @@
+{
+  "id": 1531,
+  "slug": "starlight-billy",
+  "nameKo": "스타라이트·빌리",
+  "nameFullKo": "스타라이트·빌리 키드",
+  "sourcePage": "https://zzz.gachabase.net/agents/1531/starlight-billy/release/3.4.0/21075041?lang=ko",
+  "assets": {
+    "portrait": "zzz/characters/1531-starlight-billy/portrait.webp",
+    "splash": "zzz/characters/1531-starlight-billy/splash.webp"
+  },
+  "skillTypes": [
+    {
+      "typeId": 0,
+      "typeKo": "일반 공격",
+      "moves": [
+        {
+          "nameKo": "일반 공격: 기사의 기예",
+          "id": 153100001
+        },
+        {
+          "nameKo": "일반 공격: 최고 마력 별빛",
+          "id": 153100002
+        }
+      ],
+      "image": "zzz/characters/1531-starlight-billy/skills/0.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 1,
+      "typeKo": "특수 스킬",
+      "moves": [
+        {
+          "nameKo": "특수 스킬: 동력 제어",
+          "id": 153100003
+        },
+        {
+          "nameKo": "특수 스킬: 벗어던진 고삐",
+          "id": 153100004
+        },
+        {
+          "nameKo": "강화 특수 스킬: 윌리 스턴트",
+          "id": 153100005
+        },
+        {
+          "nameKo": "강화 특수 스킬: 이게 「그립」이다!",
+          "id": 153100006
+        },
+        {
+          "nameKo": "강화 특수 스킬: 요동치는 발걸음",
+          "id": 153100007
+        }
+      ],
+      "image": "zzz/characters/1531-starlight-billy/skills/1.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 2,
+      "typeKo": "회피",
+      "moves": [
+        {
+          "nameKo": "회피: 아슬아슬했어!",
+          "id": 153100008
+        },
+        {
+          "nameKo": "회피: 은하 횡단",
+          "id": 153100009
+        },
+        {
+          "nameKo": "대시 공격: 별-빛-징-벌",
+          "id": 153100010
+        },
+        {
+          "nameKo": "회피 반격: 결투의 왕",
+          "id": 153100011
+        },
+        {
+          "nameKo": "회피 반격: 애프터파이어 스핀",
+          "id": 153100012
+        }
+      ],
+      "image": "zzz/characters/1531-starlight-billy/skills/2.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 3,
+      "typeKo": "콤보 스킬",
+      "moves": [
+        {
+          "nameKo": "콤보 스킬: 기사의 발걸음",
+          "id": 153100013
+        },
+        {
+          "nameKo": "궁극기: 기사의 플라잉킥",
+          "id": 153100014
+        }
+      ],
+      "image": "zzz/characters/1531-starlight-billy/skills/3.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 6,
+      "typeKo": "지원 스킬",
+      "moves": [
+        {
+          "nameKo": "빠른 지원: 스타라이트-인연의 힘",
+          "id": 153100015
+        },
+        {
+          "nameKo": "패링 지원: 영웅 출현",
+          "id": 153100016
+        },
+        {
+          "nameKo": "지원 돌격: 악당 퇴장",
+          "id": 153100017
+        }
+      ],
+      "image": "zzz/characters/1531-starlight-billy/skills/6.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 5,
+      "typeKo": "핵심 스킬",
+      "moves": [
+        {
+          "nameKo": "핵심 패시브: 기사의 결의",
+          "id": null
+        },
+        {
+          "nameKo": "추가 능력: 타오르는 별빛",
+          "id": null
+        }
+      ],
+      "image": "zzz/characters/1531-starlight-billy/skills/5.webp",
+      "iconScope": "shared-skill-type"
+    }
+  ]
+}

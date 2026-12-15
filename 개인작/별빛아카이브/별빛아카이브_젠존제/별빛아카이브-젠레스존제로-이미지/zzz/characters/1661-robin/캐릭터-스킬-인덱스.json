@@ -1,0 +1,129 @@
+{
+  "id": 1661,
+  "slug": "robin",
+  "nameKo": "로빈",
+  "nameFullKo": "로빈",
+  "sourcePage": "https://zzz.gachabase.net/agents/1661/robin/release/3.4.0/21075041?lang=ko",
+  "assets": {
+    "portrait": "zzz/characters/1661-robin/portrait.webp",
+    "splash": "zzz/characters/1661-robin/splash.webp"
+  },
+  "skillTypes": [
+    {
+      "typeId": 0,
+      "typeKo": "일반 공격",
+      "moves": [
+        {
+          "nameKo": "일반 공격: 가벼운 연음",
+          "id": 166100001
+        }
+      ],
+      "image": "zzz/characters/1661-robin/skills/0.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 1,
+      "typeKo": "특수 스킬",
+      "moves": [
+        {
+          "nameKo": "특수 스킬: 만물이 나와 노래하네",
+          "id": 166100002
+        },
+        {
+          "nameKo": "특수 스킬: 조화로운 노래",
+          "id": 166100003
+        },
+        {
+          "nameKo": "강화 특수 스킬: 음률의 공명",
+          "id": 166100004
+        }
+      ],
+      "image": "zzz/characters/1661-robin/skills/1.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 2,
+      "typeKo": "회피",
+      "moves": [
+        {
+          "nameKo": "회피: 살랑이는 춤사위",
+          "id": 166100005
+        },
+        {
+          "nameKo": "대시 공격: 흩날리는 스텝",
+          "id": 166100006
+        },
+        {
+          "nameKo": "회피 반격: 반짝이는 박자",
+          "id": 166100007
+        }
+      ],
+      "image": "zzz/characters/1661-robin/skills/2.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 3,
+      "typeKo": "콤보 스킬",
+      "moves": [
+        {
+          "nameKo": "콤보 스킬: 강렬한 비트",
+          "id": 166100008
+        },
+        {
+          "nameKo": "궁극기: 별의 협주곡",
+          "id": 166100009
+        }
+      ],
+      "image": "zzz/characters/1661-robin/skills/3.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 6,
+      "typeKo": "지원 스킬",
+      "moves": [
+        {
+          "nameKo": "등장 스킬: 별빛의 순간",
+          "id": 166100010
+        },
+        {
+          "nameKo": "빠른 지원: 임시 등장",
+          "id": 166100011
+        },
+        {
+          "nameKo": "패링 지원: 메아리치는 음파",
+          "id": 166100012
+        },
+        {
+          "nameKo": "지원 돌격: 반짝이는 응원",
+          "id": 166100013
+        },
+        {
+          "nameKo": "반격 지원: 끝나지 않는 화음",
+          "id": 166100014
+        },
+        {
+          "nameKo": "지원 돌격: 완벽한 박자",
+          "id": 166100015
+        }
+      ],
+      "image": "zzz/characters/1661-robin/skills/6.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 5,
+      "typeKo": "핵심 스킬",
+      "moves": [
+        {
+          "nameKo": "핵심 패시브: 폴리포닉 공명",
+          "id": null
+        },
+        {
+          "nameKo": "추가 능력: 강음 공진",
+          "id": null
+        }
+      ],
+      "image": "zzz/characters/1661-robin/skills/5.webp",
+      "iconScope": "shared-skill-type"
+    }
+  ]
+}

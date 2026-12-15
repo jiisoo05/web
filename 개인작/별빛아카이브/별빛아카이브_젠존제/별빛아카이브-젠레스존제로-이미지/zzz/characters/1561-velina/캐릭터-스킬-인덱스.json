@@ -1,0 +1,121 @@
+{
+  "id": 1561,
+  "slug": "velina",
+  "nameKo": "벨리나",
+  "nameFullKo": "벨리나 에어기드",
+  "sourcePage": "https://zzz.gachabase.net/agents/1561/velina/release/3.4.0/21075041?lang=ko",
+  "assets": {
+    "portrait": "zzz/characters/1561-velina/portrait.webp",
+    "splash": "zzz/characters/1561-velina/splash.webp"
+  },
+  "skillTypes": [
+    {
+      "typeId": 0,
+      "typeKo": "일반 공격",
+      "moves": [
+        {
+          "nameKo": "일반 공격: 부채춤",
+          "id": 156100001
+        }
+      ],
+      "image": "zzz/characters/1561-velina/skills/0.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 1,
+      "typeKo": "특수 스킬",
+      "moves": [
+        {
+          "nameKo": "특수 스킬: 윈드 시어·탁류",
+          "id": 156100002
+        },
+        {
+          "nameKo": "강화 특수 스킬: 윈드 시어·정화",
+          "id": 156100003
+        },
+        {
+          "nameKo": "강화 특수 스킬: 윈드 시어·삼중 절식",
+          "id": 156100004
+        },
+        {
+          "nameKo": "강화 특수 스킬: 윈드 시어·폭풍의 눈",
+          "id": 156100005
+        }
+      ],
+      "image": "zzz/characters/1561-velina/skills/1.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 2,
+      "typeKo": "회피",
+      "moves": [
+        {
+          "nameKo": "회피: 스치는 안개",
+          "id": 156100006
+        },
+        {
+          "nameKo": "대시 공격: 바람을 타고",
+          "id": 156100007
+        },
+        {
+          "nameKo": "회피 반격: 구름 가르기",
+          "id": 156100008
+        }
+      ],
+      "image": "zzz/characters/1561-velina/skills/2.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 3,
+      "typeKo": "콤보 스킬",
+      "moves": [
+        {
+          "nameKo": "콤보 스킬: 흩날리는 은유",
+          "id": 156100009
+        },
+        {
+          "nameKo": "궁극기: 바람의 포효",
+          "id": 156100010
+        }
+      ],
+      "image": "zzz/characters/1561-velina/skills/3.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 6,
+      "typeKo": "지원 스킬",
+      "moves": [
+        {
+          "nameKo": "빠른 지원: 긴급 대비책",
+          "id": 156100012
+        },
+        {
+          "nameKo": "패링 지원: 재량 개입",
+          "id": 156100013
+        },
+        {
+          "nameKo": "지원 돌격: 협상 기술",
+          "id": 156100014
+        }
+      ],
+      "image": "zzz/characters/1561-velina/skills/6.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 5,
+      "typeKo": "핵심 스킬",
+      "moves": [
+        {
+          "nameKo": "핵심 패시브: 우아한 소맷자락",
+          "id": null
+        },
+        {
+          "nameKo": "추가 능력: 다과회 예절",
+          "id": null
+        }
+      ],
+      "image": "zzz/characters/1561-velina/skills/5.webp",
+      "iconScope": "shared-skill-type"
+    }
+  ]
+}

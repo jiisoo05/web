@@ -1,0 +1,125 @@
+{
+  "id": 1571,
+  "slug": "norma",
+  "nameKo": "노르마",
+  "nameFullKo": "노르마 할로웰",
+  "sourcePage": "https://zzz.gachabase.net/agents/1571/norma/release/3.4.0/21075041?lang=ko",
+  "assets": {
+    "portrait": "zzz/characters/1571-norma/portrait.webp",
+    "splash": "zzz/characters/1571-norma/splash.webp"
+  },
+  "skillTypes": [
+    {
+      "typeId": 0,
+      "typeKo": "일반 공격",
+      "moves": [
+        {
+          "nameKo": "일반 공격: 공학적 안전장치",
+          "id": 157100001
+        },
+        {
+          "nameKo": "일반 공격: 모자 트릭",
+          "id": 157100002
+        }
+      ],
+      "image": "zzz/characters/1571-norma/skills/0.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 1,
+      "typeKo": "특수 스킬",
+      "moves": [
+        {
+          "nameKo": "특수 스킬: 고온 용단",
+          "id": 157100003
+        },
+        {
+          "nameKo": "강화 특수 스킬: 웅나 탄막",
+          "id": 157100004
+        },
+        {
+          "nameKo": "특수 스킬: 사격 연습",
+          "id": 157100005
+        },
+        {
+          "nameKo": "강화 특수 스킬: 화력 실험",
+          "id": 157100006
+        }
+      ],
+      "image": "zzz/characters/1571-norma/skills/1.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 2,
+      "typeKo": "회피",
+      "moves": [
+        {
+          "nameKo": "회피: 개발 규범",
+          "id": 157100007
+        },
+        {
+          "nameKo": "대시 공격: 데드라인 러시",
+          "id": 157100008
+        },
+        {
+          "nameKo": "회피 반격: 규정 준수 테스트",
+          "id": 157100009
+        }
+      ],
+      "image": "zzz/characters/1571-norma/skills/2.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 3,
+      "typeKo": "콤보 스킬",
+      "moves": [
+        {
+          "nameKo": "콤보 스킬: 맹렬한 드릴링",
+          "id": 157100010
+        },
+        {
+          "nameKo": "궁극기: 우세 화력 학설",
+          "id": 157100011
+        }
+      ],
+      "image": "zzz/characters/1571-norma/skills/3.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 6,
+      "typeKo": "지원 스킬",
+      "moves": [
+        {
+          "nameKo": "빠른 지원: 쿵쿵 엄호",
+          "id": 157100013
+        },
+        {
+          "nameKo": "패링 지원: 기술 장벽",
+          "id": 157100014
+        },
+        {
+          "nameKo": "지원 돌격: 기술 제압",
+          "id": 157100015
+        }
+      ],
+      "image": "zzz/characters/1571-norma/skills/6.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 5,
+      "typeKo": "핵심 스킬",
+      "moves": [
+        {
+          "nameKo": "핵심 패시브: 정밀 유도",
+          "id": null
+        },
+        {
+          "nameKo": "추가 능력: 다수의 이점",
+          "id": null
+        }
+      ],
+      "image": "zzz/characters/1571-norma/skills/5.webp",
+      "iconScope": "shared-skill-type"
+    }
+  ]
+}

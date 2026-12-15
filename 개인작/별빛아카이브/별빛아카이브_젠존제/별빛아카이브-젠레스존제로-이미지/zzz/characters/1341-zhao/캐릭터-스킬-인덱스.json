@@ -1,0 +1,121 @@
+{
+  "id": 1341,
+  "slug": "zhao",
+  "nameKo": "자오",
+  "nameFullKo": "자오",
+  "sourcePage": "https://zzz.gachabase.net/agents/1341/zhao/release/3.4.0/21075041?lang=ko",
+  "assets": {
+    "portrait": "zzz/characters/1341-zhao/portrait.webp",
+    "splash": "zzz/characters/1341-zhao/splash.webp"
+  },
+  "skillTypes": [
+    {
+      "typeId": 0,
+      "typeKo": "일반 공격",
+      "moves": [
+        {
+          "nameKo": "일반 공격: 냉엄한 심판",
+          "id": 134100001
+        },
+        {
+          "nameKo": "일반 공격: 최후의 심판",
+          "id": 134100002
+        }
+      ],
+      "image": "zzz/characters/1341-zhao/skills/0.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 1,
+      "typeKo": "특수 스킬",
+      "moves": [
+        {
+          "nameKo": "특수 스킬: 쇄빙의 한기",
+          "id": 134100003
+        },
+        {
+          "nameKo": "강화 특수 스킬: 얼어붙은 땅",
+          "id": 134100004
+        }
+      ],
+      "image": "zzz/characters/1341-zhao/skills/1.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 2,
+      "typeKo": "회피",
+      "moves": [
+        {
+          "nameKo": "회피: 날쌘 토끼 걸음",
+          "id": 134100005
+        },
+        {
+          "nameKo": "대시 공격: 깡총 대시",
+          "id": 134100006
+        },
+        {
+          "nameKo": "회피 반격: 찰나의 섬광",
+          "id": 134100007
+        }
+      ],
+      "image": "zzz/characters/1341-zhao/skills/2.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 3,
+      "typeKo": "콤보 스킬",
+      "moves": [
+        {
+          "nameKo": "콤보 스킬: 임시 협력",
+          "id": 134100008
+        },
+        {
+          "nameKo": "궁극기: 토끼 연참",
+          "id": 134100009
+        }
+      ],
+      "image": "zzz/characters/1341-zhao/skills/3.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 6,
+      "typeKo": "지원 스킬",
+      "moves": [
+        {
+          "nameKo": "등장 스킬: 서리 폭발",
+          "id": 134100011
+        },
+        {
+          "nameKo": "빠른 지원: 보완",
+          "id": 134100012
+        },
+        {
+          "nameKo": "패링 지원: 압도적인 서리달",
+          "id": 134100013
+        },
+        {
+          "nameKo": "지원 돌격: 차가운 빛의 반조",
+          "id": 134100014
+        }
+      ],
+      "image": "zzz/characters/1341-zhao/skills/6.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 5,
+      "typeKo": "핵심 스킬",
+      "moves": [
+        {
+          "nameKo": "핵심 패시브: 최고의 동료",
+          "id": null
+        },
+        {
+          "nameKo": "추가 능력: 응집력",
+          "id": null
+        }
+      ],
+      "image": "zzz/characters/1341-zhao/skills/5.webp",
+      "iconScope": "shared-skill-type"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "id": 1491,
+  "slug": "sunna",
+  "nameKo": "수나",
+  "nameFullKo": "수나",
+  "sourcePage": "https://zzz.gachabase.net/agents/1491/sunna/release/3.4.0/21075041?lang=ko",
+  "assets": {
+    "portrait": "zzz/characters/1491-sunna/portrait.webp",
+    "splash": "zzz/characters/1491-sunna/splash.webp"
+  },
+  "skillTypes": [
+    {
+      "typeId": 0,
+      "typeKo": "일반 공격",
+      "moves": [
+        {
+          "nameKo": "일반 공격: 장난스런 별망치",
+          "id": 149100001
+        },
+        {
+          "nameKo": "일반 공격: 짓궂은 고양이, 등장!",
+          "id": 149100002
+        }
+      ],
+      "image": "zzz/characters/1491-sunna/skills/0.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 1,
+      "typeKo": "특수 스킬",
+      "moves": [
+        {
+          "nameKo": "특수 스킬: 스타 슈터",
+          "id": 149100003
+        },
+        {
+          "nameKo": "강화 특수 스킬: 방울껌 폭격",
+          "id": 149100004
+        },
+        {
+          "nameKo": "강화 특수 스킬: 특별한 촬영 기법",
+          "id": 149100005
+        }
+      ],
+      "image": "zzz/characters/1491-sunna/skills/1.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 2,
+      "typeKo": "회피",
+      "moves": [
+        {
+          "nameKo": "회피: 안 맞지롱",
+          "id": 149100006
+        },
+        {
+          "nameKo": "대시 공격: 치솟는 망치",
+          "id": 149100007
+        },
+        {
+          "nameKo": "회피 반격: 망상의 삼진",
+          "id": 149100008
+        }
+      ],
+      "image": "zzz/characters/1491-sunna/skills/2.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 3,
+      "typeKo": "콤보 스킬",
+      "moves": [
+        {
+          "nameKo": "콤보 스킬: 고양이를 화나게 하지 마",
+          "id": 149100009
+        },
+        {
+          "nameKo": "궁극기: 전부 부숴버리겠어!",
+          "id": 149100010
+        }
+      ],
+      "image": "zzz/characters/1491-sunna/skills/3.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 6,
+      "typeKo": "지원 스킬",
+      "moves": [
+        {
+          "nameKo": "빠른 지원: 광음의 연타",
+          "id": 149100012
+        },
+        {
+          "nameKo": "패링 지원: 무대 공포증",
+          "id": 149100013
+        },
+        {
+          "nameKo": "지원 돌격: 점프 연습",
+          "id": 149100014
+        }
+      ],
+      "image": "zzz/characters/1491-sunna/skills/6.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 5,
+      "typeKo": "핵심 스킬",
+      "moves": [
+        {
+          "nameKo": "핵심 패시브: 귀여움이 곧 정의",
+          "id": null
+        },
+        {
+          "nameKo": "추가 능력: 백일몽 대립법",
+          "id": null
+        }
+      ],
+      "image": "zzz/characters/1491-sunna/skills/5.webp",
+      "iconScope": "shared-skill-type"
+    }
+  ]
+}

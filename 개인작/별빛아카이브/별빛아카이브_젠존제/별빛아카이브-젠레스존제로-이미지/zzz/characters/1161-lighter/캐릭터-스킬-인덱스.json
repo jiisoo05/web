@@ -1,0 +1,113 @@
+{
+  "id": 1161,
+  "slug": "lighter",
+  "nameKo": "라이터",
+  "nameFullKo": "라이터",
+  "sourcePage": "https://zzz.gachabase.net/agents/1161/lighter/release/3.4.0/21075041?lang=ko",
+  "assets": {
+    "portrait": "zzz/characters/1161-lighter/portrait.webp",
+    "splash": "zzz/characters/1161-lighter/splash.webp"
+  },
+  "skillTypes": [
+    {
+      "typeId": 0,
+      "typeKo": "일반 공격",
+      "moves": [
+        {
+          "nameKo": "일반 공격: L식 포효하는 주먹",
+          "id": 116100001
+        }
+      ],
+      "image": "zzz/characters/1161-lighter/skills/0.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 1,
+      "typeKo": "특수 스킬",
+      "moves": [
+        {
+          "nameKo": "특수 스킬: V식 태양 승권",
+          "id": 116100002
+        },
+        {
+          "nameKo": "강화 특수 스킬: V식 태양 승권-풀파워",
+          "id": 116100003
+        }
+      ],
+      "image": "zzz/characters/1161-lighter/skills/1.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 2,
+      "typeKo": "회피",
+      "moves": [
+        {
+          "nameKo": "회피: 쉐도우 스텝",
+          "id": 116100004
+        },
+        {
+          "nameKo": "대시 공격: 분쇄 주먹",
+          "id": 116100005
+        },
+        {
+          "nameKo": "회피 반격: 섬광",
+          "id": 116100006
+        }
+      ],
+      "image": "zzz/characters/1161-lighter/skills/2.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 3,
+      "typeKo": "콤보 스킬",
+      "moves": [
+        {
+          "nameKo": "콤보 스킬: V식 작열하는 태양",
+          "id": 116100007
+        },
+        {
+          "nameKo": "궁극기: W식 챔피언의 염화",
+          "id": 116100008
+        }
+      ],
+      "image": "zzz/characters/1161-lighter/skills/3.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 6,
+      "typeKo": "지원 스킬",
+      "moves": [
+        {
+          "nameKo": "빠른 지원: 섬광-수비",
+          "id": 116100010
+        },
+        {
+          "nameKo": "패링 지원: 순간 파괴",
+          "id": 116100011
+        },
+        {
+          "nameKo": "지원 돌격: 분쇄 주먹-찌르기",
+          "id": 116100012
+        }
+      ],
+      "image": "zzz/characters/1161-lighter/skills/6.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 5,
+      "typeKo": "핵심 스킬",
+      "moves": [
+        {
+          "nameKo": "핵심 패시브: 조연제",
+          "id": null
+        },
+        {
+          "nameKo": "추가 능력: 드높은 투지",
+          "id": null
+        }
+      ],
+      "image": "zzz/characters/1161-lighter/skills/5.webp",
+      "iconScope": "shared-skill-type"
+    }
+  ]
+}

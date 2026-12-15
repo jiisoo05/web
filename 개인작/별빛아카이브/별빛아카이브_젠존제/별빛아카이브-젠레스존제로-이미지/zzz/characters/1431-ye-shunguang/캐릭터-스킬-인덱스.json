@@ -1,0 +1,177 @@
+{
+  "id": 1431,
+  "slug": "ye-shunguang",
+  "nameKo": "엽빛나",
+  "nameFullKo": "엽빛나",
+  "sourcePage": "https://zzz.gachabase.net/agents/1431/ye-shunguang/release/3.4.0/21075041?lang=ko",
+  "assets": {
+    "portrait": "zzz/characters/1431-ye-shunguang/portrait.webp",
+    "splash": "zzz/characters/1431-ye-shunguang/splash.webp"
+  },
+  "skillTypes": [
+    {
+      "typeId": 0,
+      "typeKo": "일반 공격",
+      "moves": [
+        {
+          "nameKo": "일반 공격: 빠른 검",
+          "id": 143100001
+        },
+        {
+          "nameKo": "일반 공격: 구름의 검의",
+          "id": 143100002
+        },
+        {
+          "nameKo": "일반 공격: 명심경·갈라진 물줄기",
+          "id": 143100003
+        },
+        {
+          "nameKo": "일반 공격: 명심경·솟구치는 기세",
+          "id": 143100004
+        },
+        {
+          "nameKo": "일반 공격: 명심경·참광·극",
+          "id": 143100005
+        },
+        {
+          "nameKo": "일반 공격: 명심경·참광",
+          "id": 143100006
+        },
+        {
+          "nameKo": "일반 공격: 명심경·참광·멸",
+          "id": 143100007
+        },
+        {
+          "nameKo": "극치",
+          "id": 143100008
+        }
+      ],
+      "image": "zzz/characters/1431-ye-shunguang/skills/0.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 1,
+      "typeKo": "특수 스킬",
+      "moves": [
+        {
+          "nameKo": "특수 스킬: 파도를 인도하는 자",
+          "id": 143100009
+        },
+        {
+          "nameKo": "강화 특수 스킬: 파란 평정",
+          "id": 143100010
+        },
+        {
+          "nameKo": "특수 스킬: 명심경·옷자락을 털고",
+          "id": 143100011
+        },
+        {
+          "nameKo": "강화 특수 스킬: 명심경·섬광",
+          "id": 143100012
+        },
+        {
+          "nameKo": "강화 특수 스킬: 명심경·귀결",
+          "id": 143100013
+        }
+      ],
+      "image": "zzz/characters/1431-ye-shunguang/skills/1.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 2,
+      "typeKo": "회피",
+      "moves": [
+        {
+          "nameKo": "회피: 흔적 없는 걸음",
+          "id": 143100014
+        },
+        {
+          "nameKo": "회피: 구름의 종적",
+          "id": 143100015
+        },
+        {
+          "nameKo": "대시 공격: 그림자 같은 질주",
+          "id": 143100016
+        },
+        {
+          "nameKo": "회피 반격: 제비 같은 민첩함",
+          "id": 143100017
+        }
+      ],
+      "image": "zzz/characters/1431-ye-shunguang/skills/2.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 3,
+      "typeKo": "콤보 스킬",
+      "moves": [
+        {
+          "nameKo": "콤보 스킬: 악을 베어내리",
+          "id": 143100018
+        },
+        {
+          "nameKo": "궁극기: 운무를 흐리는 전격",
+          "id": 143100019
+        },
+        {
+          "nameKo": "콤보 스킬: 명심경·거친 우레",
+          "id": 143100020
+        },
+        {
+          "nameKo": "궁극기: 망념을 베고 하늘을 열리",
+          "id": 143100021
+        }
+      ],
+      "image": "zzz/characters/1431-ye-shunguang/skills/3.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 6,
+      "typeKo": "지원 스킬",
+      "moves": [
+        {
+          "nameKo": "등장 스킬: 비춰진 그림자",
+          "id": 143100023
+        },
+        {
+          "nameKo": "빠른 지원: 수비 지원",
+          "id": 143100024
+        },
+        {
+          "nameKo": "지원 돌격: 다툼 종결",
+          "id": 143100025
+        },
+        {
+          "nameKo": "패링 지원: 돌아갈 때",
+          "id": 143100026
+        },
+        {
+          "nameKo": "빠른 지원: 명심경·응전",
+          "id": 143100027
+        },
+        {
+          "nameKo": "지원 돌격: 명심경·통합",
+          "id": 143100028
+        }
+      ],
+      "image": "zzz/characters/1431-ye-shunguang/skills/6.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 5,
+      "typeKo": "핵심 스킬",
+      "moves": [
+        {
+          "nameKo": "핵심 패시브: 무명 타파",
+          "id": null
+        },
+        {
+          "nameKo": "추가 능력: 거스르는 빛",
+          "id": null
+        }
+      ],
+      "image": "zzz/characters/1431-ye-shunguang/skills/5.webp",
+      "iconScope": "shared-skill-type"
+    }
+  ]
+}

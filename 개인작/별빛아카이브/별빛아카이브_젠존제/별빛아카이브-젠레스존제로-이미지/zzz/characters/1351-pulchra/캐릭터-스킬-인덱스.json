@@ -1,0 +1,121 @@
+{
+  "id": 1351,
+  "slug": "pulchra",
+  "nameKo": "펄크라",
+  "nameFullKo": "펄크라 페리니",
+  "sourcePage": "https://zzz.gachabase.net/agents/1351/pulchra/release/3.4.0/21075041?lang=ko",
+  "assets": {
+    "portrait": "zzz/characters/1351-pulchra/portrait.webp",
+    "splash": "zzz/characters/1351-pulchra/splash.webp"
+  },
+  "skillTypes": [
+    {
+      "typeId": 0,
+      "typeKo": "일반 공격",
+      "moves": [
+        {
+          "nameKo": "일반 공격: 민첩한 타격",
+          "id": 135100001
+        },
+        {
+          "nameKo": "일반 공격: 도약 타격",
+          "id": 135100002
+        }
+      ],
+      "image": "zzz/characters/1351-pulchra/skills/0.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 1,
+      "typeKo": "특수 스킬",
+      "moves": [
+        {
+          "nameKo": "특수 스킬: 포식의 발톱",
+          "id": 135100003
+        },
+        {
+          "nameKo": "특수 스킬: 포식의 발톱·악몽의 엄습",
+          "id": 135100004
+        },
+        {
+          "nameKo": "강화 특수 스킬: 포식의 발톱·발놀림",
+          "id": 135100005
+        }
+      ],
+      "image": "zzz/characters/1351-pulchra/skills/1.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 2,
+      "typeKo": "회피",
+      "moves": [
+        {
+          "nameKo": "회피: 직립 반사",
+          "id": 135100006
+        },
+        {
+          "nameKo": "대시 공격: 선제공격의 이점",
+          "id": 135100007
+        },
+        {
+          "nameKo": "회피 반격: 철저한 보복",
+          "id": 135100008
+        }
+      ],
+      "image": "zzz/characters/1351-pulchra/skills/2.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 3,
+      "typeKo": "콤보 스킬",
+      "moves": [
+        {
+          "nameKo": "콤보 스킬: 안녕, 이건 몰랐지?",
+          "id": 135100009
+        },
+        {
+          "nameKo": "궁극기: 자, 놀아 볼까",
+          "id": 135100010
+        }
+      ],
+      "image": "zzz/characters/1351-pulchra/skills/3.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 6,
+      "typeKo": "지원 스킬",
+      "moves": [
+        {
+          "nameKo": "빠른 지원: 고용계약·경호",
+          "id": 135100012
+        },
+        {
+          "nameKo": "회피 지원: 고용계약·외주",
+          "id": 135100013
+        },
+        {
+          "nameKo": "지원 돌격: 별도 요금",
+          "id": 135100014
+        }
+      ],
+      "image": "zzz/characters/1351-pulchra/skills/6.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 5,
+      "typeKo": "핵심 스킬",
+      "moves": [
+        {
+          "nameKo": "핵심 패시브: 사냥꾼의 본능",
+          "id": null
+        },
+        {
+          "nameKo": "추가 능력: 비즈니스 파트너",
+          "id": null
+        }
+      ],
+      "image": "zzz/characters/1351-pulchra/skills/5.webp",
+      "iconScope": "shared-skill-type"
+    }
+  ]
+}

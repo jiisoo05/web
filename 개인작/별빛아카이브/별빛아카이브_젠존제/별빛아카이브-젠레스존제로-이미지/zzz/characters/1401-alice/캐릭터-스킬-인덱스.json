@@ -1,0 +1,121 @@
+{
+  "id": 1401,
+  "slug": "alice",
+  "nameKo": "앨리스",
+  "nameFullKo": "앨리스 타임필드",
+  "sourcePage": "https://zzz.gachabase.net/agents/1401/alice/release/3.4.0/21075041?lang=ko",
+  "assets": {
+    "portrait": "zzz/characters/1401-alice/portrait.webp",
+    "splash": "zzz/characters/1401-alice/splash.webp"
+  },
+  "skillTypes": [
+    {
+      "typeId": 0,
+      "typeKo": "일반 공격",
+      "moves": [
+        {
+          "nameKo": "일반 공격: 별의 서곡",
+          "id": 140100001
+        },
+        {
+          "nameKo": "일반 공격: 별빛 원무곡",
+          "id": 140100002
+        }
+      ],
+      "image": "zzz/characters/1401-alice/skills/0.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 1,
+      "typeKo": "특수 스킬",
+      "moves": [
+        {
+          "nameKo": "특수 스킬: 여명 찌르기",
+          "id": 140100003
+        },
+        {
+          "nameKo": "강화 특수 스킬: 오로라 찌르기·북십자성",
+          "id": 140100004
+        },
+        {
+          "nameKo": "강화 특수 스킬: 오로라 찌르기·남십자성",
+          "id": 140100005
+        }
+      ],
+      "image": "zzz/characters/1401-alice/skills/1.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 2,
+      "typeKo": "회피",
+      "moves": [
+        {
+          "nameKo": "회피: 깡총대는 토끼",
+          "id": 140100006
+        },
+        {
+          "nameKo": "대시 공격: 검무의 바람",
+          "id": 140100007
+        },
+        {
+          "nameKo": "회피 반격: 검빛 의례",
+          "id": 140100008
+        }
+      ],
+      "image": "zzz/characters/1401-alice/skills/2.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 3,
+      "typeKo": "콤보 스킬",
+      "moves": [
+        {
+          "nameKo": "콤보 스킬: 별의 중간장",
+          "id": 140100009
+        },
+        {
+          "nameKo": "궁극기: 별빛 피날레",
+          "id": 140100010
+        }
+      ],
+      "image": "zzz/characters/1401-alice/skills/3.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 6,
+      "typeKo": "지원 스킬",
+      "moves": [
+        {
+          "nameKo": "빠른 지원: 얼터네이트 스탭",
+          "id": 140100012
+        },
+        {
+          "nameKo": "패링 지원: 패리 가드",
+          "id": 140100013
+        },
+        {
+          "nameKo": "지원 돌격: 크로스 리포스트",
+          "id": 140100014
+        }
+      ],
+      "image": "zzz/characters/1401-alice/skills/6.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 5,
+      "typeKo": "핵심 스킬",
+      "moves": [
+        {
+          "nameKo": "핵심 패시브: 쌍둥이 무지개의 검심",
+          "id": null
+        },
+        {
+          "nameKo": "추가 능력: 기묘한 곳을 찾아서",
+          "id": null
+        }
+      ],
+      "image": "zzz/characters/1401-alice/skills/5.webp",
+      "iconScope": "shared-skill-type"
+    }
+  ]
+}

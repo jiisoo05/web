@@ -1,0 +1,129 @@
+{
+  "id": 1631,
+  "slug": "severian",
+  "nameKo": "세베리안",
+  "nameFullKo": "세베리안 로웰",
+  "sourcePage": "https://zzz.gachabase.net/agents/1631/severian/release/3.4.0/21075041?lang=ko",
+  "assets": {
+    "portrait": "zzz/characters/1631-severian/portrait.webp",
+    "splash": "zzz/characters/1631-severian/splash.webp"
+  },
+  "skillTypes": [
+    {
+      "typeId": 0,
+      "typeKo": "일반 공격",
+      "moves": [
+        {
+          "nameKo": "일반 공격: 질풍의 칼날",
+          "id": 163100001
+        },
+        {
+          "nameKo": "일반 공격: 맹렬한 선풍",
+          "id": 163100002
+        },
+        {
+          "nameKo": "일반 공격: 창풍, 그림자 사냥",
+          "id": 163100003
+        }
+      ],
+      "image": "zzz/characters/1631-severian/skills/0.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 1,
+      "typeKo": "특수 스킬",
+      "moves": [
+        {
+          "nameKo": "특수 스킬: 돌풍 가르기",
+          "id": 163100004
+        },
+        {
+          "nameKo": "강화 특수 스킬: 파열의 돌풍",
+          "id": 163100005
+        }
+      ],
+      "image": "zzz/characters/1631-severian/skills/1.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 2,
+      "typeKo": "회피",
+      "moves": [
+        {
+          "nameKo": "회피: 바람의 변화",
+          "id": 163100006
+        },
+        {
+          "nameKo": "대시 공격: 서늘한 습격",
+          "id": 163100007
+        },
+        {
+          "nameKo": "회피 반격: 격살",
+          "id": 163100008
+        },
+        {
+          "nameKo": "회피: 자발적",
+          "id": 163100009
+        }
+      ],
+      "image": "zzz/characters/1631-severian/skills/2.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 3,
+      "typeKo": "콤보 스킬",
+      "moves": [
+        {
+          "nameKo": "콤보 스킬: 차가운 칼날의 수확",
+          "id": 163100010
+        },
+        {
+          "nameKo": "궁극기: 섬멸의 풍재",
+          "id": 163100011
+        }
+      ],
+      "image": "zzz/characters/1631-severian/skills/3.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 6,
+      "typeKo": "지원 스킬",
+      "moves": [
+        {
+          "nameKo": "빠른 지원: 전장 명령",
+          "id": 163100012
+        },
+        {
+          "nameKo": "패링 지원: 도발 금지",
+          "id": 163100013
+        },
+        {
+          "nameKo": "지원 돌격: 힘은 힘으로 다스린다",
+          "id": 163100014
+        },
+        {
+          "nameKo": "등장 스킬: 소탕의 시간",
+          "id": 163100015
+        }
+      ],
+      "image": "zzz/characters/1631-severian/skills/6.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 5,
+      "typeKo": "핵심 스킬",
+      "moves": [
+        {
+          "nameKo": "핵심 패시브: 끝없이 도는 바람",
+          "id": null
+        },
+        {
+          "nameKo": "추가 능력: 최적 편성",
+          "id": null
+        }
+      ],
+      "image": "zzz/characters/1631-severian/skills/5.webp",
+      "iconScope": "shared-skill-type"
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "id": 1171,
+  "slug": "burnice",
+  "nameKo": "버니스",
+  "nameFullKo": "버니스 화이트",
+  "sourcePage": "https://zzz.gachabase.net/agents/1171/burnice/release/3.4.0/21075041?lang=ko",
+  "assets": {
+    "portrait": "zzz/characters/1171-burnice/portrait.webp",
+    "splash": "zzz/characters/1171-burnice/splash.webp"
+  },
+  "skillTypes": [
+    {
+      "typeId": 0,
+      "typeKo": "일반 공격",
+      "moves": [
+        {
+          "nameKo": "일반 공격: 활활 빌딩",
+          "id": 117100001
+        },
+        {
+          "nameKo": "일반 공격: 활활 스티어링",
+          "id": 117100003
+        }
+      ],
+      "image": "zzz/characters/1171-burnice/skills/0.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 1,
+      "typeKo": "특수 스킬",
+      "moves": [
+        {
+          "nameKo": "특수 스킬: 이글이글 에이징",
+          "id": 117100004
+        },
+        {
+          "nameKo": "강화 특수 스킬: 이글이글 쉐이킹",
+          "id": 117100006
+        },
+        {
+          "nameKo": "강화 특수 스킬: 이글이글 쉐이킹·더블",
+          "id": 117100008
+        },
+        {
+          "nameKo": "강화 특수 스킬: 이글이글 저글링",
+          "id": 117100009
+        }
+      ],
+      "image": "zzz/characters/1171-burnice/skills/1.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 2,
+      "typeKo": "회피",
+      "moves": [
+        {
+          "nameKo": "회피: 불타는 그림자",
+          "id": 117100010
+        },
+        {
+          "nameKo": "대시 공격: 위험한 발효",
+          "id": 117100011
+        },
+        {
+          "nameKo": "회피 반격: 흔들흔들 스텝",
+          "id": 117100012
+        }
+      ],
+      "image": "zzz/characters/1171-burnice/skills/2.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 3,
+      "typeKo": "콤보 스킬",
+      "moves": [
+        {
+          "nameKo": "콤보 스킬: 연료를 태우는 불꽃",
+          "id": 117100013
+        },
+        {
+          "nameKo": "궁극기: 타오르는 불꽃을 느껴봐",
+          "id": 117100014
+        }
+      ],
+      "image": "zzz/characters/1171-burnice/skills/3.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 6,
+      "typeKo": "지원 스킬",
+      "moves": [
+        {
+          "nameKo": "빠른 지원: 특제 에너지 음료",
+          "id": 117100018
+        },
+        {
+          "nameKo": "패링 지원: 스모키 퓨엘",
+          "id": 117100019
+        },
+        {
+          "nameKo": "지원 돌격: 후끈한 감로",
+          "id": 117100020
+        }
+      ],
+      "image": "zzz/characters/1171-burnice/skills/6.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 5,
+      "typeKo": "핵심 스킬",
+      "moves": [
+        {
+          "nameKo": "핵심 패시브: 특제 연료",
+          "id": null
+        },
+        {
+          "nameKo": "추가 능력: 요원의 불길",
+          "id": null
+        }
+      ],
+      "image": "zzz/characters/1171-burnice/skills/5.webp",
+      "iconScope": "shared-skill-type"
+    }
+  ]
+}

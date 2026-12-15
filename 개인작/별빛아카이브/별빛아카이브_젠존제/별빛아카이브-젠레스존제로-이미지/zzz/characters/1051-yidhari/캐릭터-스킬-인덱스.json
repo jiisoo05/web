@@ -1,0 +1,133 @@
+{
+  "id": 1051,
+  "slug": "yidhari",
+  "nameKo": "이드하리",
+  "nameFullKo": "이드하리 머피",
+  "sourcePage": "https://zzz.gachabase.net/agents/1051/yidhari/release/3.4.0/21075041?lang=ko",
+  "assets": {
+    "portrait": "zzz/characters/1051-yidhari/portrait.webp",
+    "splash": "zzz/characters/1051-yidhari/splash.webp"
+  },
+  "skillTypes": [
+    {
+      "typeId": 0,
+      "typeKo": "일반 공격",
+      "moves": [
+        {
+          "nameKo": "일반 공격: 망연함을 깨부수는 침격",
+          "id": 105100001
+        },
+        {
+          "nameKo": "일반 공격: 서릿발의 포옹",
+          "id": 105100002
+        },
+        {
+          "nameKo": "짓누르는 서리",
+          "id": 105100003
+        }
+      ],
+      "image": "zzz/characters/1051-yidhari/skills/0.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 1,
+      "typeKo": "특수 스킬",
+      "moves": [
+        {
+          "nameKo": "특수 스킬: 단상",
+          "id": 105100004
+        },
+        {
+          "nameKo": "강화 특수 스킬: 서리감기",
+          "id": 105100005
+        },
+        {
+          "nameKo": "특수 스킬: 추격하는 한기",
+          "id": 105100006
+        },
+        {
+          "nameKo": "강화 특수 스킬: 극한의 중압",
+          "id": 105100007
+        }
+      ],
+      "image": "zzz/characters/1051-yidhari/skills/1.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 2,
+      "typeKo": "회피",
+      "moves": [
+        {
+          "nameKo": "회피: 움직이는 꿈",
+          "id": 105100008
+        },
+        {
+          "nameKo": "대시 공격: 요동치는 서릿발",
+          "id": 105100009
+        },
+        {
+          "nameKo": "회피 반격: 얼음의 잔향",
+          "id": 105100010
+        }
+      ],
+      "image": "zzz/characters/1051-yidhari/skills/2.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 3,
+      "typeKo": "콤보 스킬",
+      "moves": [
+        {
+          "nameKo": "콤보 스킬: 한랭의 맹세",
+          "id": 105100011
+        },
+        {
+          "nameKo": "에테르 장막·용천",
+          "id": 105100012
+        },
+        {
+          "nameKo": "궁극기: 종막·망연한 꿈을 건너",
+          "id": 105100013
+        }
+      ],
+      "image": "zzz/characters/1051-yidhari/skills/3.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 6,
+      "typeKo": "지원 스킬",
+      "moves": [
+        {
+          "nameKo": "빠른 지원: 서리를 뒤흔드는 돌격",
+          "id": 105100015
+        },
+        {
+          "nameKo": "패링 지원: 벼락 같은 방어",
+          "id": 105100016
+        },
+        {
+          "nameKo": "지원 돌격: 한기 서린 통격",
+          "id": 105100017
+        }
+      ],
+      "image": "zzz/characters/1051-yidhari/skills/6.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 5,
+      "typeKo": "핵심 스킬",
+      "moves": [
+        {
+          "nameKo": "핵심 패시브: 꿈을 줍는 공상",
+          "id": null
+        },
+        {
+          "nameKo": "추가 능력: 완성형 서사",
+          "id": null
+        }
+      ],
+      "image": "zzz/characters/1051-yidhari/skills/5.webp",
+      "iconScope": "shared-skill-type"
+    }
+  ]
+}

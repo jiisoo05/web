@@ -1,0 +1,117 @@
+{
+  "id": 1511,
+  "slug": "nangong-yu",
+  "nameKo": "남궁우",
+  "nameFullKo": "남궁우",
+  "sourcePage": "https://zzz.gachabase.net/agents/1511/nangong-yu/release/3.4.0/21075041?lang=ko",
+  "assets": {
+    "portrait": "zzz/characters/1511-nangong-yu/portrait.webp",
+    "splash": "zzz/characters/1511-nangong-yu/splash.webp"
+  },
+  "skillTypes": [
+    {
+      "typeId": 0,
+      "typeKo": "일반 공격",
+      "moves": [
+        {
+          "nameKo": "일반 공격: 유성 스텝",
+          "id": 151100001
+        },
+        {
+          "nameKo": "일반 공격: 날아라, 귀여운 지뢰",
+          "id": 151100002
+        }
+      ],
+      "image": "zzz/characters/1511-nangong-yu/skills/0.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 1,
+      "typeKo": "특수 스킬",
+      "moves": [
+        {
+          "nameKo": "특수 스킬: 조금 무거운 애정",
+          "id": 151100003
+        },
+        {
+          "nameKo": "강화 특수 스킬: 상당히 무거운 애정",
+          "id": 151100004
+        }
+      ],
+      "image": "zzz/characters/1511-nangong-yu/skills/1.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 2,
+      "typeKo": "회피",
+      "moves": [
+        {
+          "nameKo": "회피: 타고난 댄서",
+          "id": 151100005
+        },
+        {
+          "nameKo": "대시 공격: 회전하는 유성",
+          "id": 151100006
+        },
+        {
+          "nameKo": "회피 반격: 유성 왈츠",
+          "id": 151100007
+        }
+      ],
+      "image": "zzz/characters/1511-nangong-yu/skills/2.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 3,
+      "typeKo": "콤보 스킬",
+      "moves": [
+        {
+          "nameKo": "콤보 스킬: 혜성 인력",
+          "id": 151100008
+        },
+        {
+          "nameKo": "궁극기: 쏟아지는 별무리",
+          "id": 151100009
+        }
+      ],
+      "image": "zzz/characters/1511-nangong-yu/skills/3.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 6,
+      "typeKo": "지원 스킬",
+      "moves": [
+        {
+          "nameKo": "빠른 지원: 구원의 기술",
+          "id": 151100011
+        },
+        {
+          "nameKo": "패링 지원: 완벽한 춤",
+          "id": 151100012
+        },
+        {
+          "nameKo": "지원 돌격: 즉흥 공연",
+          "id": 151100013
+        }
+      ],
+      "image": "zzz/characters/1511-nangong-yu/skills/6.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 5,
+      "typeKo": "핵심 스킬",
+      "moves": [
+        {
+          "nameKo": "핵심 패시브: 천재 아이돌",
+          "id": null
+        },
+        {
+          "nameKo": "추가 능력: 천사 리더",
+          "id": null
+        }
+      ],
+      "image": "zzz/characters/1511-nangong-yu/skills/5.webp",
+      "iconScope": "shared-skill-type"
+    }
+  ]
+}
