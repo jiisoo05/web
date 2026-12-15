@@ -9,17 +9,37 @@ if (menu && menuButton && typeof menu.showModal === 'function') {
   menuButton.addEventListener('click', () => {
     if (menu.open) return;
     menuButton.setAttribute('aria-expanded', 'true');
+    if (window.innerWidth > document.documentElement.clientWidth) {
+      document.documentElement.style.setProperty('--menu-gutter', 'stable');
+    }
     menu.showModal();
+    // 시작 위치를 확정한 뒤 열어야 도중에 닫아도 현재 위치에서 이어집니다.
+    menu.getBoundingClientRect();
+    menu.classList.add('is-visible');
     closeButton.focus();
   });
 
-  closeButton.addEventListener('click', () => menu.close());
+  async function closeMenu(anchor = null) {
+    if (!menu.open || !menu.classList.contains('is-visible')) return;
+    destination = anchor;
+    menu.classList.remove('is-visible');
+    // 배경까지 사라진 다음 대화상자를 닫고 포커스와 스크롤을 돌려줍니다.
+    const transitions = menu.getAnimations().filter(animation => animation.transitionProperty);
+    await Promise.allSettled(transitions.map(animation => animation.finished));
+    menu.close();
+  }
+
+  closeButton.addEventListener('click', () => closeMenu());
+  menu.addEventListener('cancel', (event) => {
+    event.preventDefault();
+    closeMenu();
+  });
   menu.addEventListener('click', (event) => {
     if (event.target !== menu) return;
     const area = menu.getBoundingClientRect();
     const outside = event.clientX < area.left || event.clientX > area.right
       || event.clientY < area.top || event.clientY > area.bottom;
-    if (outside) menu.close();
+    if (outside) closeMenu();
   });
 
   for (const link of menu.querySelectorAll('a[href^="#"]')) {
@@ -28,12 +48,12 @@ if (menu && menuButton && typeof menu.showModal === 'function') {
       const anchor = document.getElementById(link.hash.slice(1));
       if (!anchor) return;
       event.preventDefault();
-      destination = anchor;
-      menu.close();
+      closeMenu(anchor);
     });
   }
 
   menu.addEventListener('close', () => {
+    document.documentElement.style.removeProperty('--menu-gutter');
     menuButton.setAttribute('aria-expanded', 'false');
     if (!destination) {
       menuButton.focus({preventScroll: true});
