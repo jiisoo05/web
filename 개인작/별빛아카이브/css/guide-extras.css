@@ -1,0 +1,32 @@
+.ex-guide {min-width:0;grid-column:1/-1;overflow-wrap:anywhere;word-break:keep-all}
+.ex-guide .ex-row {display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
+.ex-guide .ex-unit {display:inline-flex;gap:10px;align-items:center;max-width:100%;border:0;background:transparent;color:var(--text);font:inherit;cursor:pointer;text-align:left;padding:0}
+.ex-guide .ex-unit:hover strong {color:var(--ink);text-decoration:underline}
+.ex-row .ex-unit {background:var(--blue-pale);padding:8px 14px 8px 8px;border-radius:12px}
+.ex-guide .ex-img {width:46px;height:46px;object-fit:contain;flex:none;border-radius:10px;background:var(--card-soft)}
+.ex-guide .ex-entry>.ex-img {background:#435d7b;padding:4px}
+.ex-guide p,.ex-guide .ex-material {font-size:15px;line-height:1.8;margin:6px 0;color:var(--text)}
+.ex-guide small {display:block;font-size:13px;color:var(--text-sub);line-height:1.7;margin:4px 0}
+.ex-guide details {border-top:1px solid var(--border);margin-top:14px}
+.ex-guide summary {cursor:pointer;color:var(--ink);padding:14px 0 6px;font-size:16px;font-weight:700}
+.ex-guide b,.ex-guide h4,.ex-material strong {color:var(--ink)}
+.ex-guide h4 {font-size:15px;margin:0 0 12px}
+.ex-slot,.ex-alt {margin:12px 0 0;padding:18px;background:var(--blue-pale);border:1px solid var(--border);border-radius:14px}
+.ex-alt {background:var(--card-soft)}
+.ex-mate+.ex-mate {border-top:1px solid var(--border);margin-top:12px;padding-top:12px}
+.ex-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:10px;margin-top:12px;align-items:start}
+.ex-guide .ex-material,.ex-entry {display:flex;align-items:flex-start;gap:12px;min-width:0;padding:14px;background:var(--blue-pale);border-radius:12px;margin:0}
+.ex-entry {margin-top:10px}
+.ex-material strong {display:block;font-variant-numeric:tabular-nums}
+.ex-material details {margin:4px 0 0;border:0}
+.ex-material summary {font-size:13px;padding:0}
+.ex-material details p {font-size:13px}
+.ex-guide .build-sources {display:flex;flex-wrap:wrap;gap:12px}
+@media(max-width:600px){
+ .ex-guide .ex-img {width:38px;height:38px}
+ .ex-slot,.ex-alt,.ex-entry {padding:12px}
+ .ex-guide summary {font-size:15px}
+ .ex-guide p {font-size:14px}
+ .ex-guide .ex-row {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));font-size:13px}
+ .ex-row .ex-unit {padding:6px;gap:6px}
+}

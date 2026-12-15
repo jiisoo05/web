@@ -8,6 +8,7 @@
      <link rel="stylesheet" href="./css/starlight.css">
      <link rel="stylesheet" href="./css/rail-guide.css">
      <link rel="stylesheet" href="./css/game-guide.css">
+     <link rel="stylesheet" href="./css/guide-extras.css">
      <script>
           try { document.documentElement.dataset.theme = localStorage.getItem("starlight-theme") === "dark" ? "dark" : "light"; }
           catch (error) { document.documentElement.dataset.theme = "light"; }
@@ -225,20 +226,12 @@
      <script src="./data/wuwa-guides.js"></script>
      <script src="./data/zzz-guides.js"></script>
      <script src="./catalog.js"></script>
-     <script src="./game-guide.js"></script>
-     <script src="./data/rail-details.js"></script>
-     <script src="./rail-copy.js"></script>
-     <script src="./rail-view.js"></script>
-     <script src="./data/rankings.js"></script>
-     <script src="./data/genshin-guides.js"></script>
-     <script src="./data/wuwa-guides.js"></script>
-     <script src="./data/zzz-guides.js"></script>
-     <script src="./catalog.js"></script>
      <script src="./data/game-help.js"></script>
      <script src="./game-guide.js"></script>
      <script src="./data/rail-details.js"></script>
      <script src="./rail-copy.js"></script>
      <script src="./rail-view.js"></script>
+     <script src="./guide-extras.js"></script>
      <script>
           /* =========================
              1. 캐릭터 데이터
@@ -1045,6 +1038,7 @@ const gameCharacters = {
                `;
                detailPage.scrollTo({ top: 0, behavior: "instant" });
                const conesCard = detailPage.querySelector(".detail-cones-card");
+               addGuideExtras(detailPage, character).catch(console.error);
                const relicCard = detailPage.querySelector(".detail-recommendations > .detail-info-card:nth-child(2)");
                if (conesCard && relicCard) {
                     const syncHeight = () => {
