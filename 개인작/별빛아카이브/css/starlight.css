@@ -123,17 +123,6 @@
                color: var(--blue-dark);
           }
 
-          .login-button {
-               padding: 10px 17px;
-               border: 1px solid #cfe5fa;
-               border-radius: 10px;
-               color: var(--blue-dark);
-               background: var(--blue-light);
-               font-size: 13px;
-               font-weight: 750;
-               white-space: nowrap;
-          }
-
           /* =========================
                  3. 메인 소개 영역
           ========================= */
@@ -582,11 +571,6 @@
 
                .nav a:nth-child(2) {
                     display: none;
-               }
-
-               .login-button {
-                    padding: 8px 10px;
-                    font-size: 11px;
                }
 
                .hero {
@@ -1233,7 +1217,7 @@ body, .header, .hero-box, .tier-card, .full-tier-panel,
   background: var(--blue-light); border-color: var(--hover-border); color: var(--blue-dark);
 }
 .character-avatar { border-color: var(--accent-border); background: var(--blue-light); }
-.view-all-button, .login-button, .detail-back-button {
+.view-all-button, .detail-back-button {
   background: var(--blue-light); border-color: var(--accent-border); color: var(--blue-dark);
 }
 .view-all-button:hover, .detail-back-button:hover { background: var(--card-soft); }
@@ -1270,12 +1254,10 @@ body, .header, .hero-box, .tier-card, .full-tier-panel,
   .detail-info-card, .detail-topbar, .character-detail-page { transition: none; }
 }
 
-/* 테마 아이콘과 로그인 버튼을 10px 간격으로 나란히 배치 */
-.header-actions { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
+.header-actions { display: flex; align-items: center; flex-shrink: 0; }
 .theme-toggle { width: 39px; height: 39px; padding: 0; flex-shrink: 0; }
 .theme-icon { display: inline-block; font-size: 19px; }
 @media (max-width: 700px) {
-  .header-actions { gap: 10px; }
   .theme-toggle { width: 36px; height: 36px; padding: 0; }
 }
 
