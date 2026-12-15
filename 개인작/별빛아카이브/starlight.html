@@ -225,6 +225,7 @@
      <script src="./data/wuwa-guides.js"></script>
      <script src="./data/zzz-guides.js"></script>
      <script src="./catalog.js"></script>
+     <script src="./data/game-help.js"></script>
      <script src="./game-guide.js"></script>
      <script src="./data/rail-details.js"></script>
      <script src="./rail-copy.js"></script>
@@ -1009,6 +1010,7 @@ const gameCharacters = {
                          <section class="detail-profile">
                               <div class="detail-avatar">${avatar}</div>
                               <div class="detail-tags">
+                                   ${guide && aboutAgent(character) ? '<span class="detail-tag">'+escapeHTML(guide.role)+'</span>' : ""}
                                    <span class="detail-tag">${character.tier === "미정" ? "순위 보류" : "티어 " + character.tier}</span>
                                    <span class="detail-tag">${safePath}</span>
                                    ${safeElement ? `<span class="detail-tag">${safeElement}</span>` : ""}
@@ -1016,7 +1018,7 @@ const gameCharacters = {
                                    ${character.build && character.build.status !== "기존 출시" ? `<span class="detail-tag">${escapeHTML(detail?.status?.includes("4.8") ? "출시 전 참고 · "+detail.status : character.build.status)}</span>` : ""}
                               </div>
                               <h1>${safeName}</h1>
-                              <p class="detail-description">${guide ? escapeHTML(guide.role) : safeDescription}</p>
+                              <p class="detail-description">${guide ? escapeHTML(aboutAgent(character) || guide.role) : safeDescription}</p>
                          </section>
                          ${detail ? detailedTargets(detail,character.build) : character.build ? buildTargets(character.build) : ""}
                          ${preview ? renderGameGuide(character,guide) : detail && !character.guide ? railGuide(detail, character.build) : character.build && !character.guide ? renderBuild(character) : `

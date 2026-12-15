@@ -42,3 +42,24 @@
 .book-card .guide-rarity[data-stars="4"] {color:#6936a9;background:#efe5ff}
 [data-theme="dark"] .book-card .guide-rarity[data-stars="5"] {color:#ffdb90;background:#503e22}
 [data-theme="dark"] .book-card .guide-rarity[data-stars="4"] {color:#e4c7ff;background:#493362}
+
+/* Skill effects and conditions */
+.kit-list { display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0;align-items:start }
+.kit-card { background:var(--blue-pale);border:1px solid var(--border);padding:18px;border-radius:14px;min-width:0 }
+.kit-card .kit-heading { display:flex;justify-content:flex-start;text-align:left;align-items:center;gap:14px;margin-bottom:12px }
+.kit-card .kit-heading div {min-width:0}
+.kit-card .kit-heading .growth-skill-icon { margin:0;flex:none;width:48px;height:48px;padding:6px;object-fit:contain;background:#435d7b;border-radius:12px }
+.kit-card .kit-heading small {display:block;font-weight:650;font-size:13px;color:var(--ink)}
+.kit-card .kit-heading strong {font-size:17px;color:var(--text)}
+.kit-card h4 {font-size:14px;margin:12px 0 4px;color:var(--ink)}
+.rail-section .kit-card p {font-size:14px;line-height:1.8;margin:6px 0 0;word-break:keep-all;overflow-wrap:anywhere}
+.kit-card details {margin-top:12px;padding-top:6px;border-top:1px solid var(--accent-border)}
+.kit-card summary {font-size:14px}
+.kit-list:has(details[open]) {align-items:start}
+@media(max-width:820px){
+  .kit-list {grid-template-columns:minmax(0,1fr)}
+  .kit-card {padding:14px}
+  .kit-card .kit-heading strong {font-size:16px}
+  .kit-card .kit-heading .growth-skill-icon {width:40px;height:40px}
+}
+
