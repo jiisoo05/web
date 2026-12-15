@@ -1132,10 +1132,10 @@ body.detail-page-open { overflow: hidden; }
 .detail-content > * { min-width: 0; }
 .detail-profile { grid-area: profile; }
 .detail-info-card { margin-top: 0; padding: 24px; }
-.detail-info-card:nth-child(2) { grid-area: cone; }
-.detail-info-card:nth-child(3) { grid-area: relic; }
-.detail-info-card:nth-child(4) { grid-area: party; }
-.detail-info-card:nth-child(5) { grid-area: growth; }
+.detail-content > .detail-info-card:nth-child(2) { grid-area: cone; }
+.detail-content > .detail-info-card:nth-child(3) { grid-area: relic; }
+.detail-content > .detail-info-card:nth-child(4) { grid-area: party; }
+.detail-content > .detail-info-card:nth-child(5) { grid-area: growth; }
 .detail-profile {
     display: grid;
     grid-template-columns: 100px minmax(0, 1fr);
