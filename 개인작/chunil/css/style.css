@@ -184,62 +184,78 @@ button {
 /* 전체 메뉴 */
 .site-menu {
   position: fixed;
-  inset: 0 0 auto auto;
-  width: min(100%, 480px);
-  max-width: none;
-  max-height: 100dvh;
+  inset: 16px max(16px, calc((100% - 1440px) / 2), var(--site-gutter)) auto auto;
   margin: 0;
-  padding: clamp(18px, 2vw, 32px);
-  border: 0;
-  background: var(--dark);
-  color: #fff;
+  width: min(380px, calc(100% - 32px));
+  max-width: none;
+  max-height: calc(100dvh - 32px);
   overflow: auto;
+  border: 0;
+  border-radius: 16px;
+  background: #fffef9;
+  color: #24231e;
+  box-shadow: 0 22px 65px rgb(0 0 0 / 24%);
 }
 
-.site-menu::backdrop { background: rgb(0 0 0 / 45%); }
+.site-menu::backdrop { background: rgb(15 21 26 / 34%); }
 .site-menu[open] { animation: menu-in .46s cubic-bezier(.22, 1, .36, 1) both; }
 @keyframes menu-in {
-  from { transform: translateY(-100%); }
+  from { transform: translateY(calc(-100% - 16px)); }
   to { transform: translateY(0); }
 }
 
 .site-menu-head {
   display: flex;
-  align-items: center;
   justify-content: space-between;
-  margin-bottom: clamp(14px, 2vw, 30px);
-  font-size: clamp(20px, 1.4vw, 24px);
-  font-weight: 700;
+  align-items: flex-start;
+  min-height: 120px;
+  padding: 15px 14px 0 24px;
+  color: white;
+  background: linear-gradient(100deg, #102537a8, transparent 80%), url('../img/figma/hero.webp') 68% 64% / cover;
+  border-bottom: 3px solid var(--brand);
 }
 
-.menu-close { font-size: 38px; line-height: 1; }
-
-.site-menu nav {
-  display: grid;
-  gap: clamp(4px, .45vw, 8px);
+.site-menu-head p { font: 38px/44px 'East Sea Dokdo', cursive; }
+.menu-close {
+  position: relative;
+  min-width: 44px;
+  min-height: 44px;
+  border-radius: 50%;
+  background: rgb(0 0 0 / 36%);
 }
-
+.menu-close::before, .menu-close::after {
+  content: '';
+  grid-area: 1 / 1;
+  width: 19px;
+  height: 2px;
+  background: white;
+  transform: rotate(45deg);
+}
+.menu-close::after { transform: rotate(-45deg); }
+.menu-close:hover { background: #111; }
+.site-menu nav { padding: 8px 24px 14px; }
 .site-menu nav a {
-  display: grid;
-  grid-template-columns: clamp(34px, 3vw, 52px) 1fr auto;
-  min-height: clamp(48px, 3.8vw, 64px);
-  align-items: start;
-  padding-block: 10px;
-  font-size: clamp(18px, 1.35vw, 23px);
-  font-weight: 700;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: clamp(47px, 6.7dvh, 58px);
+  padding: 0 6px;
   color: inherit;
   text-decoration: none;
-}
-
-.site-menu nav a > span:first-child {
-  padding-top: .3em;
-  color: var(--brand);
-  font-size: clamp(14px, .9vw, 16px);
+  font-size: 17px;
   font-weight: 500;
 }
-
-.site-menu nav a > span:last-child { font-weight: 500; }
-.site-menu nav a:hover, .site-menu nav a:focus-visible { color: var(--brand); }
+.site-menu nav a + a { border-top: 1px solid #e8e5db; }
+.site-menu nav a span { color: #756f60; font-size: 20px; }
+.site-menu nav a:is(:hover, :focus-visible) {
+  box-shadow: inset 0 -3px var(--brand);
+  color: #15130f;
+}
+.site-menu nav a:is(:hover, :focus-visible) span { color: #956900; }
+@media (max-width: 540px) {
+  .site-menu { right: 16px; }
+  .site-menu-head { min-height: 102px; }
+}
 
 /* 고객편의 서비스 */
 .quick-menu {
@@ -897,42 +913,59 @@ button {
 
 .recruitment h2 { font-size: clamp(34px, 2.708vw, 52px); }
 
-.recruit-subtitle {
-  margin-top: clamp(3px, .52vw, 10px);
-  font-size: clamp(17px, 1.46vw, 28px);
-  font-weight: 700;
-  line-height: 1.55;
-  letter-spacing: -.03em;
-}
-
 .recruit-post {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: clamp(16px, 2.083vw, 40px);
-  min-height: clamp(148px, 10.833vw, 208px);
-  margin-top: clamp(22px, 1.35vw, 26px);
-  padding: clamp(20px, 2.083vw, 40px) clamp(24px, 2.865vw, 55px) clamp(20px, 2.083vw, 40px) clamp(20px, 2.083vw, 40px);
-  border: 1px solid #737882;
+  margin-top: clamp(20px, 2vw, 36px);
+  border-block: 1px solid #b8b8b8;
   border-top: 4px solid var(--brand);
+  color: var(--dark);
   word-break: keep-all;
 }
-
-.recruit-post h3 {
-  font-size: clamp(20px, 1.77vw, 34px);
-  line-height: 1.55;
-  letter-spacing: -.03em;
+.recruit-lead {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 22px;
+  padding: clamp(22px, 2.4vw, 44px);
+  background: #fbf9f2;
 }
-
-.recruit-post p {
-  margin-top: clamp(12px, 1.98vw, 38px);
-  font-size: clamp(14px, 1.303vw, 25px);
-  font-weight: 500;
-  line-height: 1.55;
-  color: var(--dark);
+.recruit-lead h3 { font-size: clamp(20px, 1.77vw, 34px); line-height: 1.45; }
+.recruit-lead p {
+  margin-top: 10px;
+  color: #514e46;
+  font-size: clamp(14px, 1.16vw, 21px);
 }
-
 .recruit-post time { white-space: nowrap; }
+.recruit-guide {
+  padding: clamp(26px, 3vw, 56px) clamp(0px, 3vw - 17px, 40px);
+  font-size: clamp(15px, 1.05vw, 19px);
+  line-height: 1.8;
+}
+.recruit-guide h4 { font-size: clamp(21px, 1.55vw, 29px); }
+.recruit-guide p { color: #5a5953; }
+.recruit-guide dl { margin: 22px 0; }
+.recruit-guide dl > div {
+  display: grid;
+  grid-template-columns: minmax(105px, 17%) 1fr;
+  padding-block: 18px;
+  border-top: 1px solid #e5e3dc;
+}
+.recruit-guide dt { font-weight: 700; }
+.recruit-guide dd { color: #45443e; }
+.recruit-steps { list-style: none; display: flex; flex-wrap: wrap; row-gap: 6px; }
+.recruit-steps li:not(:last-child)::after { content: '›'; color: #947619; margin: 0 14px; }
+.guide-link {
+  display: inline-flex;
+  gap: 14px;
+  color: inherit;
+  font-weight: 700;
+  text-decoration: none;
+  border-bottom: 2px solid var(--brand);
+}
+@media (max-width: 760px) {
+  .recruit-lead { flex-direction: column; align-items: stretch; }
+  .recruit-guide dl > div { grid-template-columns: 1fr; gap: 4px; }
+  .recruit-steps li:not(:last-child)::after { margin: 0 7px; }
+}
 
 .recruit-action {
   display: flex;
@@ -1062,6 +1095,8 @@ button {
 }
 
 /* 사업소개에서 공식 안내로 이어지는 링크 */
+.service-list article { position: relative; }
+.service-detail::after { content: ""; position: absolute; inset: 0; z-index: 1; }
 .service-more, .service-detail { color: inherit; text-decoration: none; }
 .service-more:hover, .service-detail:hover { text-decoration: underline; text-underline-offset: .22em; }
 
@@ -1106,8 +1141,6 @@ button {
   .history-arrow { top: clamp(96px, 29vw, 172px); }
   .history-prev { left: -13px; }
   .history-next { right: -13px; }
-  .recruit-post { flex-direction: column; align-items: stretch; }
-  .recruit-action { align-self: flex-start; }
   .footer-top, .footer-end { flex-direction: column; align-items: flex-start; }
 }
 
@@ -1142,8 +1175,14 @@ button {
     animation: rise .8s calc(var(--wait, 0s) + .18s) ease-out backwards;
   }
   .site-footer.in-view { animation: fade 1s ease-out backwards; }
-  .recruit-action span { transition: transform .35s ease; }
-  .recruit-action:is(:hover, :focus-visible) span { transform: translate(5px, -5px); }
+  .link-arrow { display: inline-block; transition: transform .35s ease; }
+  a:is(:hover, :focus-visible) .link-arrow,
+  .service-list article:is(:hover, :focus-within) .service-arrow {
+    transform: translate(5px, -5px);
+  }
+  .history-arrow img:last-child { transition: translate .35s ease; }
+  .history-prev:is(:hover, :focus-visible) img:last-child { translate: -4px 0; }
+  .history-next:is(:hover, :focus-visible) img:last-child { translate: 4px 0; }
 
   .slide-in .history-photo img { animation: drift var(--slide-time) var(--slide-ease); }
   .slide-out .history-photo img { animation: drift var(--slide-time) var(--slide-ease) reverse; }
