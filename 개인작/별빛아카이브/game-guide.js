@@ -30,7 +30,7 @@ function showRankNote(){
 }
 function guideProse(value){
   if(!value)return '';
-  const text=Array.isArray(value)?value.join(' · '):String(value);
+  const text=localizeBuild(Array.isArray(value)?value.join(' · '):String(value));
   return railText(text.replaceAll('낫다.', '낫습니다.').replaceAll('적다.', '적습니다.').replaceAll('교대다.', '교대입니다.').replaceAll('빌드다.', '빌드입니다.').replaceAll('비례야.', '비례합니다.').replaceAll('어렵다.', '어렵습니다.').replaceAll('우선순위다.', '우선순위입니다.').replaceAll('전용 선택.', '전용 선택지입니다.').replace(/이야\./g,'입니다.').replace(/아니야\./g,'아닙니다.')
     .replace(/(먼저|예외|사례)야\./g,'$1입니다.').replace(/(있|않|적|맞|좋|높|잡|넘|같|많|없|낮|괜찮|받|좁|넓)[어아]\./g,'$1습니다.')
     .replace(/(해|써|줘|돼|봐|춰|겨|려|져|워|켜|꿔|가|커|라|어|아)\./g,'$1요.')
@@ -63,9 +63,9 @@ function renderGameGuide(c,d){
   const intro=card('먼저 올릴 스탯',badges([scale,d.buildName,d.status,zz?d.rank+'급':null])+
     line('육성 방향',gi?d.notes:ww?d.scaling.guide:d.nextUpgrade)+targets+
     '<div class="book-version">'+e(currentGame)+' '+e(meta.version||meta.patch)+' · 2026. 12. 15 수록'+(version?' · 빌드 자료 '+e(version):'')+
-    (src.reviewVersion?' · 검토 버전 '+e(src.reviewVersion):'')+(d.recommendationsUpdated?' · 추천 기준일 '+e(d.recommendationsUpdated):'')+'</div>');
+    (src.reviewVersion?' · 검토 버전 '+e(src.reviewVersion):'')+(d.recommendationsUpdated?' · 추천 기준일 '+e(new Date(d.recommendationsUpdated).toLocaleDateString('ko-KR')):'')+'</div>');
   function equipment(x,pool,tags,desc,extra=''){
-    const item=pool.find(i=>x.id&&i.code&&Number(x.id)===Number(i.code))||pool.find(i=>i.name===x.name);
+    const item=pool.find(i=>x.id&&i.code&&Number(x.id)===Number(i.code))||pool.find(i=>i.name===x.name)||(gi&&pool===g.sets?artifactPieces(x,pool)[0]:null);
     return '<article class="guide-cone'+(item?'':' book-text')+'">'+icon(item,'guide-image')+'<div><div class="guide-cone-meta"><strong>'+e(x.name)+'</strong></div>'+badges(tags)+(desc?'<p>'+prose(desc)+'</p>':'')+extra+'</div></article>';
   }
   const weapons=list=>rows(list,x=>equipment(x,g.weapons,[
@@ -78,7 +78,7 @@ function renderGameGuide(c,d){
     return weapons(featured)+fold('다른 후보 '+rest.length+'개',weapons(rest));
   }
   const setItem=(x,n)=>equipment(x,g.sets,[(n||x.pieces)?(n||x.pieces)+'세트':'',...(x.triggers||[])],x.why||x.reason,
-    gi?'<div class="book-parts">'+rows(g.sets.filter(i=>i.name===x.name),v=>'<div>'+icon(v)+'<small>'+e(v.path)+'</small></div>')+'</div>':'');
+    gi?'<div class="book-parts">'+rows(artifactPieces(x,g.sets),v=>'<div>'+icon(v)+'<small>'+e(v.path)+'</small></div>')+'</div>':'');
   function gearPanel(gear){
     if(ww)return rows(gear.builds,(b,i)=>fold(b.category||'세팅 '+(i+1),
       line('발동 조건',b.conditions)+rows(b.sets,x=>setItem(x))+
@@ -116,9 +116,56 @@ function renderGameGuide(c,d){
   const materials=(title,items)=>'<div class="rg-materials"><h3>'+e(title)+'</h3><table><tbody>'+rows(items,x=>'<tr><th scope="row">'+e(x.name)+'</th><td>'+Number(x.count).toLocaleString('ko-KR')+'</td></tr>')+'</tbody></table></div>';
   const moves=zz?fold('스킬 유형별 기술명',rows(d.skillIcons,x=>line(x.typeKo,x.moves.map(m=>m.nameKo)))):'';
   const growth=card('스킬과 육성',skillOrder+line('투자 기준',d.skillPriorityDetail)+
-    '<div class="preview-skills">'+rows(c.skills,x=>'<article class="growth-skill"><div class="growth-skill-heading">'+icon(x,'growth-skill-icon')+'<div><small>'+e(x.path)+'</small><strong>'+e(x.name)+'</strong></div></div></article>')+'</div>'+
+    (zz?'<div class="preview-skills">'+rows(c.skills,x=>'<article class="growth-skill"><div class="growth-skill-heading">'+icon(x,'growth-skill-icon')+'<div><small>'+e(x.path)+'</small><strong>'+e(x.name)+'</strong></div></div></article>')+'</div>':skillDescriptions(c))+
     moves+icons(g.bonus,c.bonus)+icons('스킬 트리',c.tree)+
     (d.growth?fold('육성 재료',pair(materials('90레벨 돌파',d.growth.ascensionTo90),materials('특성 1개 · 10레벨',d.growth.talentOneTo10))+line('집계 기준',d.growth.note)):'')+
     (c.art||c.card?fold('캐릭터 일러스트 보기',icon({image:c.card},'preview-artwork')+icon({image:c.art},'preview-artwork')):''));
-  return intro+loadout+teams+growth+'<footer class="build-sources">장비와 파티에 따라 목표 수치는 달라질 수 있습니다.<div>'+guideLinks([...d.sources,...d.teams.map(t=>t.source).filter(Boolean)])+'</div></footer>';
+  return intro+loadout+teams+growth+'<footer class="build-sources">장비와 파티에 따라 목표 수치는 달라질 수 있습니다.<div>'+guideLinks([...kitSources(c,d),...d.sources,...d.teams.map(t=>t.source).filter(Boolean)])+'</div></footer>';
+}
+
+// Existing artifact files are keyed by Korean set name. Newer sets use their numeric game IDs.
+function artifactPieces(set,pool){
+  const extra=[15036,15037,15040,15042,15043,15044,15046,15047].includes(+set.id);
+  return ['생명의 꽃','죽음의 깃털','시간의 모래','공간의 성배','이성의 왕관'].map((slot,i)=>{
+    const local=pool.find(x=>x.name===set.name && x.path===slot);
+    if(local)return local;
+    if(extra)return {name:set.name,path:slot,image:'./images/artifacts/UI_RelicIcon_'+Number(set.id)+'_'+[4,2,5,1,3][i]+'.png'};
+  }).filter(Boolean);
+}
+function localizeBuild(s){
+  return s.replace(/\(until ([\d.]+%?)(?: (in statscreen|in combat|공격력))?\)/gi,(_,n,scope)=>{
+    const amount=n.endsWith('%')?n:Number(n).toLocaleString('ko-KR');
+    const where=scope==='in statscreen'?'능력치 화면 기준 ':scope==='in combat'?'전투 중 ':'';
+    return '('+where+(n.endsWith('%')?'':'공격력 ')+amount+'까지)';
+  });
+}
+function aboutAgent(c){
+  const help=gameHelp[currentGame][c.name];
+  return currentGame==='젠레스 존 제로'?help:'';
+}
+function skillDescriptions(c){
+  const data=gameHelp[currentGame][c.name];
+  if(!data?.skills)return '';
+  const e=escapeHTML;
+  const normalize=x=>x.replace(/\?$/,'_');
+  return '<div class="kit-list">'+c.skills.map((x,i)=>{
+    const entry=data.skills[i];
+    if(!entry || normalize(entry[0])!==normalize(x.name))return '';
+    const name=x.name.match(/^스킬 \d+$/)?'요리의 달인':x.name==='동굴 속 선인_'?'동굴 속 선인?':x.name;
+    const body=entry[1].split('\n').filter(Boolean);
+    const format=lines=>lines.map(line=>line.length<26&&!/[.!?:]$/.test(line)&&!line.startsWith('·')?'<h4>'+e(line)+'</h4>':'<p>'+e(line)+'</p>').join('');
+    let cut=body.findIndex(line=>line.length>=26||/[.!?]$/.test(line))+1;
+    if(!cut||cut>=body.length-1&&entry[1].length<270)cut=body.length;
+    const more=body.slice(cut);
+    const duplicate=c.skills.some((other,j)=>j!==i&&other.name===x.name);
+    const label=duplicate?' · '+(c.skills.slice(0,i).some(y=>y.name===x.name)?'두 번째 형태':'첫 번째 형태'):'';
+    return '<article class="kit-card"><div class="kit-heading">'+guideImage(x.image,'','growth-skill-icon')+'<div><small>'+e(x.path+label)+'</small><strong>'+e(name)+'</strong></div></div>'+
+      format(body.slice(0,cut))+(more.length?'<details><summary>세부 효과 보기</summary>'+format(more)+'</details>':'')+'</article>';
+  }).join('')+'</div>';
+}
+function kitSources(c,d){
+  const id=gameHelp[currentGame][c.name]?.source;
+  if(!id)return [];
+  if(currentGame==='원신')return [{label:'한국어 특성 자료 · genshin-db',url:'https://github.com/theBowja/genshin-db/blob/main/src/data/Korean/talents/'+id.replaceAll('-','')+'.json'},{label:'성유물 이미지 · Genshin Optimizer',url:'https://github.com/frzyc/genshin-optimizer/tree/main/libs/gi/assets/src/gen/artifacts'}];
+  return id==='prydwen'?[{label:'스킬 운용 · Prydwen',url:'https://www.prydwen.gg/wuthering-waves/characters/'+d.slug}]:[{label:'한국어 스킬 자료 · WuwaMetric / Encore',url:'https://github.com/WuwaMetric/WuwaMetric-Data/blob/main/ko-kr/character/'+id+'.json'}];
 }
