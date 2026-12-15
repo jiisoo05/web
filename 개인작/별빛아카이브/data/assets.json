@@ -92,7 +92,10 @@
     "설의": "./images/characters/설의.webp",
     "에바네시아": "./images/characters/에바네시아.webp",
     "달리아": "./images/characters/달리아.webp",
-    "스파키": "./images/characters/스파키.webp"
+    "스파키": "./images/characters/스파키.webp",
+    "아스트라 야오": "./images/characters/아스트라 야오.webp",
+    "아하": "./images/characters/아하.webp",
+    "엘렌": "./images/characters/엘렌.webp"
   },
   "lightcones": {
     "내일을위한여정": "./images/lightcones/내일을위한여정.webp",
@@ -264,7 +267,12 @@
     "미래엔우리가함께할거야": "./images/lightcones/미래엔우리가함께할거야.webp",
     "앰버": "./images/lightcones/앰버.webp",
     "대체할수없는것": "./images/lightcones/대체할수없는것.webp",
-    "무엇이진실인가": "./images/lightcones/무엇이진실인가.webp"
+    "무엇이진실인가": "./images/lightcones/무엇이진실인가.webp",
+    "「아하」가 처음 울리는 순간": "./images/lightcones/「아하」가 처음 울리는 순간.webp",
+    "넘치는 환락의 축복": "./images/lightcones/넘치는 환락의 축복.webp",
+    "밝게 빛나는 그녀처럼": "./images/lightcones/밝게 빛나는 그녀처럼.webp",
+    "비 오는 날엔 근무 배정 금지": "./images/lightcones/비 오는 날엔 근무 배정 금지.webp",
+    "세상 끝에서 만나자!": "./images/lightcones/세상 끝에서 만나자!.png"
   },
   "relics": {
     "회전을 멈춘 살소토 세트": "./images/relics/회전을 멈춘 살소토 세트.webp",
@@ -520,7 +528,13 @@
     "꿈을 조작하는 시계공 팔": "./images/relics/꿈을 조작하는 시계공 팔.webp",
     "우주 생명과학연구원 세트": "./images/relics/우주 생명과학연구원 세트.webp",
     "빛나는 공훈의 마법 소녀 다리": "./images/relics/빛나는 공훈의 마법 소녀 다리.webp",
-    "추락한 별의 출항지 차원구체": "./images/relics/추락한 별의 출항지 차원구체.webp"
+    "추락한 별의 출항지 차원구체": "./images/relics/추락한 별의 출항지 차원구체.webp",
+    "신의 순간의 환락 세트": "./images/relics/신의 순간의 환락 세트.webp",
+    "신의 순간의 환락 연결매듭": "./images/relics/신의 순간의 환락 연결매듭.webp",
+    "신의 순간의 환락 차원구체": "./images/relics/신의 순간의 환락 차원구체.webp",
+    "아공간 이상 사물 수용소 세트": "./images/relics/아공간 이상 사물 수용소 세트.webp",
+    "아공간 이상 사물 수용소 연결매듭": "./images/relics/아공간 이상 사물 수용소 연결매듭.webp",
+    "아공간 이상 사물 수용소 차원구체": "./images/relics/아공간 이상 사물 수용소 차원구체.webp"
   },
   "stats": {
     "화염속성피해증가 아이콘": "./images/stats/화염속성피해증가 아이콘.webp",
@@ -541,7 +555,8 @@
     "성유물 차원구체 아이콘": "./images/stats/성유물 차원구체 아이콘.webp",
     "양자속성피해증가 아이콘": "./images/stats/양자속성피해증가 아이콘.webp",
     "얼음속성피해증가 아이콘": "./images/stats/얼음속성피해증가 아이콘.webp",
-    "성유물 머리 아이콘": "./images/stats/성유물 머리 아이콘.webp"
+    "성유물 머리 아이콘": "./images/stats/성유물 머리 아이콘.webp",
+    "방어력 아이콘": "./images/stats/방어력 아이콘.webp"
   },
   "games": {
     "환락 아이콘": "./images/games/환락 아이콘.webp",

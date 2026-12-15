@@ -1005,7 +1005,7 @@ const starRailGuides = {
       "기억은 영원히 막을 내리지 않는다 (★5, 헤르타 상점)",
       "찰나에 결정되는 승리 (★4, 헤르타 상점)"
     ],
-    "relic": "Sacerdos' Relived Ordeal + Messenger Traversing Hackerspace",
+    "relic": "고행의 길에 다시 오른 사제 + 가상공간을 누비는 메신저",
     "options": [
       "HP% > 치명타 피해",
       "속도",
@@ -2562,7 +2562,7 @@ const starRailGuides = {
       "땀방울처럼 빛나는 결심 (★4, 전용)",
       "사냥감의 시선 (★4)"
     ],
-    "relic": "Messenger Traversing Hackerspace + Pioneer Diver of Dead Waters",
+    "relic": "가상공간을 누비는 메신저 + 사수에 잠수한 선구자",
     "options": [
       "효과 명중",
       "속도",
@@ -2863,7 +2863,7 @@ const starRailGuides = {
       "휴일의 목욕탕 대모험 (★4)",
       "끝없는 춤 (★4)"
     ],
-    "relic": "Warrior Goddess of Sun and Thunder + Messenger Traversing Hackerspace",
+    "relic": "태양과 번개의 여전사 + 가상공간을 누비는 메신저",
     "options": [
       "치명타 피해 > 효과 명중",
       "속도",
@@ -2979,7 +2979,7 @@ const starRailGuides = {
       "초보자 임무 시작 전 (★4)",
       "고독의 치유 (★5)"
     ],
-    "relic": "Thief of Shooting Meteor + Iron Cavalry Against the Scourge",
+    "relic": "유성을 쫓는 괴도 + 곤충 재앙을 잠재우는 철기군",
     "options": [
       "효과 명중",
       "속도",
@@ -3772,7 +3772,7 @@ const starRailGuides = {
       "기억의 소재 (★5, 헤르타 상점)",
       "랜도의 선택 (★4)"
     ],
-    "relic": "Longevous Disciple + Guard of Wuthering Snow",
+    "relic": "장수를 원하는 제자 + 눈보라에 맞서는 철위대",
     "options": [
       "HP% / 방어력%",
       "속도 > HP%",
@@ -3834,7 +3834,7 @@ const starRailGuides = {
       "무엇이 진실인가 (★4)",
       "수술 후의 대화 (★4)"
     ],
-    "relic": "Passerby of Wandering Cloud + Messenger Traversing Hackerspace",
+    "relic": "흔적을 남기지 않은 과객 + 가상공간을 누비는 메신저",
     "options": [
       "치유량 보너스",
       "속도",
