@@ -66,9 +66,12 @@ async function addGuideExtras(page, character) {
     para(party.summary)+conditions(team)+para(party.notes)+groups(party.groups)+
     fold('다른 팀 편성 · '+party.separateLineups.length,options);
   const section = (name,body) => '<section class="detail-info-card build-card rail-section ex-guide"><h2>'+e(name)+'</h2>'+body+'</section>';
-  const partySection = [...content.querySelectorAll('h2')].find(h=>h.textContent.trim()==='추천 파티 조합')?.parentElement;
-  (partySection||content).insertAdjacentHTML(partySection?'afterend':'beforeend',
-    section(preview?'사전 공개 · 파티원과 대체 후보':'파티원과 대체 후보',teamBody));
+  // 은랑 LV.999는 전용 파티 편성 안내를 사용합니다.
+  if (!(key === 'hsr' && String(info.id) === '1506')) {
+    const partySection = [...content.querySelectorAll('h2')].find(h=>h.textContent.trim()==='추천 파티 조합')?.parentElement;
+    (partySection||content).insertAdjacentHTML(partySection?'afterend':'beforeend',
+      section(preview?'사전 공개 · 파티원과 대체 후보':'파티원과 대체 후보',teamBody));
+  }
   const materials = m => '<div class="ex-costs">'+para(m.note)+'<div class="ex-grid">'+rows(m.rows,x=>{
     const count = x.count==null||x.count===''?'':'<strong>× '+e(Number(x.count).toLocaleString('ko-KR'))+'</strong>';
     return '<div class="ex-material">'+pic(x.icon)+'<div>'+e(x.name)+count+fold('용도 및 획득 정보',para(x.note))+'</div></div>';
