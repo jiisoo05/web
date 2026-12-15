@@ -58,25 +58,41 @@ if (historySection) {
     {
       year: '1949',
       title: '여정의 시작',
-      description: '1949년 9월 30일, 천일여객자동차㈜ 설립.',
-      image: 'img/history02.png',
-      alt: '천일고속의 옛 단체 사진',
-      caption: '오늘의 길에서 돌아보는 처음의 마음'
+      description: '1949년 9월 30일, 천일여객자동차㈜가 문을 열었습니다. 사람과 사람을 잇는 천일의 여정이 시작됐습니다.',
+      image: 'img/history01.png',
+      alt: '옛 거리에 서 있는 버스',
+      caption: '천일의 첫걸음, 거리 위의 버스'
     },
     {
       year: '1970',
-      title: '고속버스가 잇는 길',
-      description: '도시와 도시를 잇고, 새로운 여정을 열어갔습니다.',
+      title: '도시와 도시를 잇다',
+      description: '천일이 고속버스 운행을 시작했습니다. 고향으로 돌아가는 길에도, 낯선 도시로 떠나는 길에도 천일이 함께했습니다.',
       image: 'img/history03.png',
-      alt: '지난 시절 천일고속 차량',
-      caption: '사람과 도시를 잇던 지난날의 모습'
+      alt: '터미널에 정차한 옛 고속버스',
+      caption: '다음 출발을 기다리는 고속버스'
+    },
+    {
+      year: '1977',
+      title: '더 큰 신뢰를 향해',
+      description: '1977년 6월 23일, 한국증권거래소에 주식을 상장했습니다. 승객과 함께 걸어온 길에 주주들도 동행하게 됐습니다.',
+      image: 'img/history02.png',
+      alt: '한자리에 모인 사람들의 옛 단체 사진',
+      caption: '천일의 역사를 함께 써 온 사람들'
+    },
+    {
+      year: '2021',
+      title: '이동에 편리함을 더하다',
+      description: '차량 내 무료 와이파이 서비스를 안내했습니다. 이동 중에도 안부를 전하고, 도착지에서 갈 곳을 찾아볼 수 있도록 했습니다.',
+      image: 'img/history04.png',
+      alt: '도로 위를 달리는 흰색과 노란색 버스',
+      caption: '차 안에서도 이어지는 일상'
     },
     {
       year: '오늘',
-      title: '정성과 신뢰의 여정',
-      description: '안전한 이동을 위해 오늘도 기본에 충실합니다.',
+      title: '변함없는 마음으로',
+      description: '출발 전 차량을 살피고, 한 분 한 분을 맞이합니다. 오늘도 천일고속은 안전하고 편안한 여정을 준비합니다.',
       image: 'img/figma/hero.webp',
-      alt: '도로 위를 달리는 현재의 천일고속 차량',
+      alt: '푸른 하늘 아래 도로를 달리는 고속버스',
       caption: '사람과 사람을 잇는 길, 천일고속'
     }
   ];
@@ -89,7 +105,9 @@ if (historySection) {
   viewport.className = 'history-window';
   panel.before(viewport);
 
-  // 세 장을 미리 배치해 이미지 로딩과 설명 길이에 따른 높이 변화를 줄입니다.
+  historySection.style.setProperty('--story-steps', stories.length - 1);
+
+  // 모든 슬라이드를 미리 배치해 이미지 로딩과 설명 길이에 따른 높이 변화를 줄입니다.
   const slides = stories.map((story, index) => {
     const slide = index === 0 ? panel : panel.cloneNode(true);
     if (index) slide.querySelectorAll('[id]').forEach(node => node.removeAttribute('id'));
@@ -115,6 +133,7 @@ if (historySection) {
     if (index === current) return;
 
     for (const slide of slides) slide.classList.remove('slide-in', 'slide-out');
+    viewport.style.setProperty('--drift', next > current ? '-8%' : '8%');
     viewport.style.setProperty('--from', next > current ? '100%' : '-100%');
     slides[current].classList.add('slide-out');
     slides[current].setAttribute('aria-hidden', 'true');
@@ -154,4 +173,24 @@ if (historySection) {
     touchStart = null;
     if (Math.abs(x) > 48 && Math.abs(x) > Math.abs(y) * 1.4) showStory(current + (x < 0 ? 1 : -1));
   }, {passive:true});
+}
+
+/* 요소가 처음 화면에 들어올 때만 연출합니다. */
+if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const observer = new IntersectionObserver((entries) => {
+    for (const entry of entries) {
+      if (!entry.isIntersecting) continue;
+      entry.target.classList.add('in-view');
+      observer.unobserve(entry.target);
+    }
+  }, { rootMargin: '0px 0px -5% 0px' });
+
+  const targets = [
+    '.quick-item', '.news h2', '.news-list li', '.history-title',
+    '.service-photo', '.service-values li', '.site-footer'
+  ];
+  for (const element of document.querySelectorAll(targets.join(', '))) {
+    element.classList.add('reveal');
+    observer.observe(element);
+  }
 }
