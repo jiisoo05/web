@@ -221,6 +221,21 @@
      <script src="./data/starrail-guides.js"></script>
      <script src="./data/game-images.js"></script>
      <script src="./catalog.js"></script>
+     <script src="./data/rail-details.js"></script>
+     <script src="./rail-view.js"></script>
+     <style>
+       .rail-guide .rail-fold { margin-top:16px; padding-top:12px; border-top:1px solid var(--accent-border); }
+       .rail-fold summary { color:var(--blue-dark); cursor:pointer; font-weight:700; padding:6px 0; }
+       .rail-fold .build-line, .rail-members { margin-top:10px; }
+       .rail-section .build-gear > div { min-width:0; }
+       .rail-section .build-gear small { font-weight:600; opacity:.85; }
+       .rail-guide .rail-section .build-gear { align-items:flex-start; }
+       .rail-guide .rail-section .build-slots .build-gear { align-items:center; }
+       .rail-guide .rail-section .build-icon { background:#516886; border-radius:12px; }
+       .rail-guide .rail-section .build-line strong { font-size:15px; }
+       .rail-extra > summary { padding:16px; cursor:pointer; font-weight:700; color:var(--blue-dark); }
+       .rail-extra > * + * { margin-top:18px; }
+     </style>
      <script>
           /* =========================
              1. 캐릭터 데이터
@@ -980,10 +995,11 @@ const gameCharacters = {
                if (!character) return;
 
                const preview = previewGames[currentGame];
+               const detail = currentGame === "스타레일" && typeof railDetails !== "undefined" && railDetails[character.name];
                const safeName = escapeHTML(character.name);
                const safePath = escapeHTML(character.path);
                const safeElement = escapeHTML(character.element);
-               const safeDescription = escapeHTML(character.description || "");
+               const safeDescription = escapeHTML(detail?.summary || character.description || "");
                const safeLightCone = escapeHTML(character.lightCone || "");
                const safeRelic = escapeHTML(character.relic || "");
                const safeTeam = escapeHTML(character.team || "");
@@ -1014,13 +1030,13 @@ const gameCharacters = {
                                    <span class="detail-tag">${safePath}</span>
                                    ${safeElement ? `<span class="detail-tag">${safeElement}</span>` : ""}
                                    ${character.build ? `<span class="detail-tag">★${character.rarity} · ${escapeHTML(character.build.role)}</span>` : ""}
-                                   ${character.build && character.build.status !== "기존 출시" ? `<span class="detail-tag">${escapeHTML(character.build.status)}</span>` : ""}
+                                   ${character.build && character.build.status !== "기존 출시" ? `<span class="detail-tag">${escapeHTML(detail?.status?.includes("4.8") ? "출시 전 참고 · "+detail.status : character.build.status)}</span>` : ""}
                               </div>
                               <h1>${safeName}</h1>
                               <p class="detail-description">${preview ? "장비와 파티, 스탯은 화면 배치를 확인하기 위한 예시예요. 스킬 이미지는 캐릭터별 자료를 사용했어요." : safeDescription}</p>
                          </section>
-                         ${character.build ? buildTargets(character.build) : ""}
-                         ${preview ? previewDetail(character) : character.build && !character.guide ? renderBuild(character) : `
+                         ${detail ? detailedTargets(detail,character.build) : character.build ? buildTargets(character.build) : ""}
+                         ${preview ? previewDetail(character) : detail && !character.guide ? railGuide(detail, character.build) : character.build && !character.guide ? renderBuild(character) : `
                          ${character.guide?.stats?.length ? `<section class="detail-info-card detail-stats-full"><h2>부위별 추천 주옵션</h2>${renderGuideStats(character.guide.stats)}</section>` : ""}
                          ${renderLocalSkillImages(character)}
                          <div class="detail-recommendations">
@@ -1029,7 +1045,8 @@ const gameCharacters = {
                          </div>
                          <section class="detail-info-card detail-party-full"><h2>추천 파티 조합</h2>${character.guide ? renderGuideParty(character.guide.party) : `<p>${safeTeam}</p>`}</section>
                          <section class="detail-info-card detail-growth"><h2>육성 정보</h2>${renderGrowth(character)}</section>`}
-                         ${character.build ? buildSources(character.build) : ""}
+                         ${detail && character.guide ? '<details class="rail-extra"><summary>상세 공략 더 보기 · 장비, 파티, 육성 및 스킬</summary>'+railGuide(detail,character.build)+'</details>' : ""}
+                         ${character.build ? buildSources(detail ? {sources:detail.sources} : character.build) : ""}
                     </div>
                `;
                detailPage.scrollTop = 0;
