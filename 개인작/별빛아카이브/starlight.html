@@ -432,7 +432,7 @@ const gameCharacters = {
                document.body.classList.remove("detail-page-open");
                detailIsOpen = false;
                document.title = "별빛 아카이브 | 서브컬쳐 가이드";
-               window.scrollTo(0, detailPreviousScroll);
+               window.scrollTo({ top: detailPreviousScroll, behavior: "instant" });
           }
 
           function returnToTierList() {
@@ -1030,7 +1030,6 @@ const gameCharacters = {
                          ${character.build ? buildSources(detail ? {sources:detail.sources} : character.build) : ""}
                     </div>
                `;
-               detailPage.scrollTo({ top: 0, behavior: "instant" });
                const conesCard = detailPage.querySelector(".detail-cones-card");
                addGuideExtras(detailPage, character).catch(console.error);
                const relicCard = detailPage.querySelector(".detail-recommendations > .detail-info-card:nth-child(2)");
@@ -1058,13 +1057,15 @@ const gameCharacters = {
 
                if (!detailIsOpen) {
                     detailPreviousScroll = window.scrollY;
+                    // 티어표 이동 중에 눌러도 그 위치에서 배경 스크롤을 멈춥니다.
+                    window.scrollTo({ top: detailPreviousScroll, behavior: "instant" });
                     history.pushState({ starlightDetail: true }, "", window.location.href);
                }
                detailIsOpen = true;
                detailPage.classList.remove("hidden");
                document.body.classList.add("detail-page-open");
                document.title = character.name + " | 별빛 아카이브";
-               window.scrollTo(0, 0);
+               detailPage.scrollTop = 0;
           }
 
 
