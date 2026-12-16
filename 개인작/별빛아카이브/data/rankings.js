@@ -14,28 +14,34 @@ const rankings = {
     "얼음"
    ],
    [
-    "자백",
-    0,
-    "한손검",
-    "바위"
-   ],
-   [
     "마비카",
     0,
     "양손검",
     "불"
    ],
    [
-    "베스나",
-    0,
-    "한손검",
-    "바람"
-   ],
-   [
     "산드로네",
     0,
     "양손검",
     "얼음"
+   ],
+   [
+    "니콜",
+    0,
+    "법구",
+    "불"
+   ],
+   [
+    "자백",
+    0.5,
+    "한손검",
+    "바위"
+   ],
+   [
+    "베스나",
+    0.5,
+    "한손검",
+    "바람"
    ],
    [
     "린네아",
@@ -48,12 +54,6 @@ const rankings = {
     0.5,
     "장병기",
     "번개"
-   ],
-   [
-    "니콜",
-    0.5,
-    "법구",
-    "불"
    ],
    [
     "시틀라리",
@@ -129,7 +129,7 @@ const rankings = {
    ],
    [
     "베넷",
-    1,
+    0.5,
     "한손검",
     "불"
    ],
@@ -255,15 +255,21 @@ const rankings = {
    ],
    [
     "설탕",
-    2,
+    1,
     "법구",
     "바람"
    ],
    [
     "피슬",
-    2,
+    1,
     "활",
     "번개"
+   ],
+   [
+    "슈브르즈",
+    1,
+    "장병기",
+    "불"
    ],
    [
     "파루잔",
@@ -311,12 +317,6 @@ const rankings = {
     "가명",
     2,
     "양손검",
-    "불"
-   ],
-   [
-    "슈브르즈",
-    2,
-    "장병기",
     "불"
    ],
    [
@@ -374,6 +374,12 @@ const rankings = {
     "번개"
    ],
    [
+    "쿠키 시노부",
+    2,
+    "한손검",
+    "번개"
+   ],
+   [
     "디오나",
     3,
     "활",
@@ -407,12 +413,6 @@ const rankings = {
     "라이덴 쇼군",
     3,
     "장병기",
-    "번개"
-   ],
-   [
-    "쿠키 시노부",
-    3,
-    "한손검",
     "번개"
    ],
    [
@@ -560,6 +560,12 @@ const rankings = {
     "번개"
    ],
    [
+    "중운",
+    3,
+    "양손검",
+    "얼음"
+   ],
+   [
     "노엘",
     4,
     "양손검",
@@ -593,12 +599,6 @@ const rankings = {
     "로자리아",
     4,
     "장병기",
-    "얼음"
-   ],
-   [
-    "중운",
-    4,
-    "양손검",
     "얼음"
    ],
    [
@@ -818,39 +818,52 @@ const rankings = {
     "얼음"
    ]
   ],
+  "conditions": {
+   "콜롬비나": "달반응 중심",
+   "오데트": "별초전도/별확산 편성",
+   "마비카": "나타·융해 등 편성 조건",
+   "산드로네": "별초전도 조합 · 연월 상·하반 상성 차",
+   "자백": "달결정 완성 파티 최상위 후보",
+   "베스나": "별확산 완성 파티 최상위 후보",
+   "슈브르즈": "불·번개 과부하 전제",
+   "쿠키 시노부": "만개 편성",
+   "중운": "2돌 · 스커크 쿨감 편성에 한정"
+  },
   "links": [
-   "https://newbpot.com/game/genshin-impact/tier/",
-   "https://sports.dodoco.gg/d/%ED%8B%B0%EC%96%B4%ED%91%9C/7.2",
-   "https://genshin.build/ko/tier-list/",
-   "https://astravoy.net/genshin/endgame-meta?context=abyss-2026-11-16-all&direction=desc&sort=usage&view=rankings",
-   "https://genshin.hoyoverse.com/en/news/detail/167187"
-  ]
+   {
+    "label": "공식 | 원신 7.3 업데이트",
+    "url": "https://genshin.hoyoverse.com/en/news/detail/168359"
+   },
+   {
+    "label": "실전 | AstraVoy 나선 12층",
+    "url": "https://astravoy.net/genshin/endgame-meta?context=abyss-2026-11-16-all&view=rankings"
+   },
+   {
+    "label": "실전 | AstraVoy 지맥 제압전 9회차",
+    "url": "https://astravoy.net/genshin/endgame-meta?context=stygian-9-all&view=rankings"
+   },
+   {
+    "label": "편집 | Project Dodoco 7.2",
+    "url": "https://traveler.dodoco.gg/d/%ED%8B%B0%EC%96%B4%ED%91%9C/7.2"
+   },
+   {
+    "label": "편집 | GAMES.GG 7.2 역할표",
+    "url": "https://games.gg/genshin-impact/guides/genshin-tier-list-best-genshin-impact-characters-by-role/"
+   },
+   {
+    "label": "계산 | gcsim",
+    "url": "https://docs.gcsim.app/"
+   }
+  ],
+  "hold": "아나스타샤·다니카 (7.3 출시 첫날)"
  },
  "명조": {
   "rows": [
-   [
-    "경연",
-    0,
-    "대검",
-    "용융"
-   ],
-   [
-    "린네",
-    0,
-    "권총",
-    "회절"
-   ],
    [
     "릴리",
     0,
     "권총",
     "회절"
-   ],
-   [
-    "모니에",
-    0,
-    "대검",
-    "용융"
    ],
    [
     "수수",
@@ -859,22 +872,10 @@ const rankings = {
     "응결"
    ],
    [
-    "양양 · 현령",
-    0,
-    "직검",
-    "인멸"
-   ],
-   [
     "여우의 별자리",
     0,
     "증폭기",
     "전도"
-   ],
-   [
-    "청초",
-    0,
-    "직검",
-    "기류"
    ],
    [
     "파수인",
@@ -895,16 +896,46 @@ const rankings = {
     "전도"
    ],
    [
-    "유노",
-    0,
-    "권갑",
-    "기류"
-   ],
-   [
     "치사",
     0,
     "대검",
     "인멸"
+   ],
+   [
+    "경연",
+    0.5,
+    "대검",
+    "용융"
+   ],
+   [
+    "린네",
+    0.5,
+    "권총",
+    "회절"
+   ],
+   [
+    "모니에",
+    0.5,
+    "대검",
+    "용융"
+   ],
+   [
+    "양양 · 현령",
+    0.5,
+    "직검",
+    "인멸"
+   ],
+   [
+    "청초",
+    0.5,
+    "직검",
+    "기류"
+   ],
+   [
+    "유노",
+    0.5,
+    "권갑",
+    "기류"
    ],
    [
     "에이메스",
@@ -917,6 +948,18 @@ const rankings = {
     0.5,
     "권갑",
     "기류"
+   ],
+   [
+    "루실라",
+    0.5,
+    "증폭기",
+    "응결"
+   ],
+   [
+    "벨리나",
+    0.5,
+    "증폭기",
+    "회절"
    ],
    [
     "데니아",
@@ -937,12 +980,6 @@ const rankings = {
     "전도"
    ],
    [
-    "루실라",
-    1,
-    "증폭기",
-    "응결"
-   ],
-   [
     "루크 · 헤르센",
     1,
     "권갑",
@@ -953,12 +990,6 @@ const rankings = {
     1,
     "대검",
     "용융"
-   ],
-   [
-    "벨리나",
-    1,
-    "증폭기",
-    "회절"
    ],
    [
     "카르티시아",
@@ -1195,14 +1226,40 @@ const rankings = {
     "인멸"
    ]
   ],
+  "conditions": {
+   "쇄명": "서브딜 기준 0. 메인딜 등급 아님",
+   "경연": "탑·매트릭스 최상위 후보",
+   "린네": "탑·매트릭스 서브딜 강세",
+   "모니에": "용융 조합 · 탑·매트릭스 강세",
+   "양양 · 현령": "탑·매트릭스 최상위 후보",
+   "청초": "탑·매트릭스 강세",
+   "유노": "탑·매트릭스 서브딜 강세",
+   "시그리카": "바닷속 폐허 최상위 후보",
+   "루실라": "바닷속 폐허 최상위 후보",
+   "데니아": "전무 포함 편집 평가가 더 높음 · 명함 비전무와 구분",
+   "플로로": "전무 포함 폐허 평가가 더 높음 · 명함 비전무와 구분"
+  },
   "links": [
-   "https://wutheringwaves.gamearchive.fyi/tiers",
-   "https://wuwabase.com/tier-list/",
-   "https://www.prydwen.gg/wuthering-waves/tier-list",
-   "https://www.prydwen.gg/wuthering-waves/characters/yangyang-xuanling",
-   "https://wuwawiki.com/ko/tier-list/",
-   "https://wutheringwaves.kurogames.com/kr/main/news/detail/5784",
-   "https://wutheringwaves.kurogames.com/en/main/news/detail/5830"
+   {
+    "label": "공식 | 쿠로 3.8 공지",
+    "url": "https://wutheringwaves.kurogames.com/kr/main/news/detail/5784"
+   },
+   {
+    "label": "계산 | 명조 아카이브 역할별 명함 계산",
+    "url": "https://wutheringwaves.gamearchive.fyi/tiers"
+   },
+   {
+    "label": "편집 | WUWABASE 3.8",
+    "url": "https://wuwabase.com/tier-list/"
+   },
+   {
+    "label": "편집 | WuWa Wiki 3.8",
+    "url": "https://wuwawiki.com/ko/tier-list/"
+   },
+   {
+    "label": "실전 | 가게더 공개 전투 기록",
+    "url": "https://gagether.wiki/ko/games/wuwa/combat?view=stats"
+   }
   ]
  },
  "젠레스 존 제로": {
@@ -1256,12 +1313,6 @@ const rankings = {
     "에테르"
    ],
    [
-    "로빈",
-    0,
-    "방어",
-    "에테르"
-   ],
-   [
     "록시",
     0,
     "격파",
@@ -1280,22 +1331,28 @@ const rankings = {
     "물리"
    ],
    [
-    "클라렛",
-    0,
-    "단조",
-    "전기"
-   ],
-   [
     "세베리안",
-    0.5,
+    0,
     "강공",
     "바람"
    ],
    [
     "시그리드",
-    0.5,
+    0,
     "강공",
     "얼음"
+   ],
+   [
+    "로빈",
+    0.5,
+    "방어",
+    "에테르"
+   ],
+   [
+    "클라렛",
+    0.5,
+    "단조",
+    "전기"
    ],
    [
     "귤복복",
@@ -1592,14 +1649,44 @@ const rankings = {
     "전기"
    ]
   ],
+  "conditions": {
+   "태양을 가져온 자": "단조 편성 · 로빈 시너지",
+   "로빈": "단조 파티 최상위 후보",
+   "클라렛": "단조 파티 최상위 후보",
+   "귤복복": "일부 외부 평가 잠재력 6 전제",
+   "리나": "일부 외부 평가 잠재력 6 전제",
+   "비비안": "일부 외부 평가 잠재력 6 전제",
+   "니콜": "일부 외부 평가 시네마 6 전제",
+   "피로이스": "일부 외부 평가 시네마 2 전제",
+   "리카온": "일부 외부 평가 잠재력 6 전제",
+   "버니스": "일부 외부 평가 잠재력 6 전제",
+   "제인": "일부 외부 평가 잠재력 6 전제",
+   "네코마타": "일부 외부 평가 잠재력 6 전제",
+   "0호·엔비": "일부 외부 평가 잠재력 6 전제",
+   "「11호」": "일부 외부 평가 잠재력 6 + 노르마 전제",
+   "그레이스": "일부 외부 평가 잠재력 6 전제",
+   "하루마사": "일부 외부 평가 잠재력 6 전제",
+   "소우카쿠": "일부 외부 평가 시네마 6 + 미야비 전제",
+   "콜레다": "일부 외부 평가 잠재력 6 전제",
+   "엘렌": "일부 외부 평가 잠재력 6 전제"
+  },
   "links": [
-   "https://www.prydwen.gg/zenless/tier-list",
-   "https://www.icy-veins.com/zenless-zone-zero/tier-list",
-   "https://www.gamsgo.com/ko/blog/zenless-zone-zero-tier-list",
-   "https://www.laqoos.com/ko-KR/zzz",
-   "https://m.inven.co.kr/board/webzine/1288/25612",
-   "https://zenless.hoyoverse.com/ko-kr/news/167559",
-   "https://zenless.hoyoverse.com/ko-kr/news/167400"
+   {
+    "label": "공식 | HoYoverse 3.4 공지",
+    "url": "https://zenless.hoyoverse.com/ko-kr/news/167559"
+   },
+   {
+    "label": "편집 | Prydwen",
+    "url": "https://www.prydwen.gg/zenless/tier-list"
+   },
+   {
+    "label": "편집 | Icy Veins",
+    "url": "https://www.icy-veins.com/zenless-zone-zero/tier-list"
+   },
+   {
+    "label": "실전 | LaQoos",
+    "url": "https://www.laqoos.com/en-US/zzz/characters/1361/active"
+   }
   ]
  },
  "스타레일": {
@@ -1629,12 +1716,6 @@ const rankings = {
     "바람"
    ],
    [
-    "토오사카린",
-    0,
-    "지식",
-    "양자"
-   ],
-   [
     "애쉬베일",
     0,
     "수렵",
@@ -1647,22 +1728,52 @@ const rankings = {
     "화염"
    ],
    [
-    "달리아",
+    "에이언즈★아하",
     0,
+    "환락",
+    "양자"
+   ],
+   [
+    "아케론",
+    0,
+    "공허",
+    "번개"
+   ],
+   [
+    "어벤츄린 • 웨이브",
+    0,
+    "환락",
+    "양자"
+   ],
+   [
+    "에바네시아",
+    0,
+    "환락",
+    "물리"
+   ],
+   [
+    "히메코 • 노바",
+    0,
+    "지식",
+    "화염"
+   ],
+   [
+    "토오사카린",
+    0.5,
+    "지식",
+    "양자"
+   ],
+   [
+    "달리아",
+    0.5,
     "공허",
     "화염"
    ],
    [
     "곽향",
-    0,
+    0.5,
     "풍요",
     "바람"
-   ],
-   [
-    "에이언즈★아하",
-    0,
-    "환락",
-    "양자"
    ],
    [
     "카스토리스",
@@ -1684,12 +1795,6 @@ const rankings = {
    ],
    [
     "카프카",
-    0.5,
-    "공허",
-    "번개"
-   ],
-   [
-    "아케론",
     0.5,
     "공허",
     "번개"
@@ -1717,18 +1822,6 @@ const rankings = {
     0.5,
     "환락",
     "허수"
-   ],
-   [
-    "어벤츄린 • 웨이브",
-    0.5,
-    "환락",
-    "양자"
-   ],
-   [
-    "에바네시아",
-    0.5,
-    "환락",
-    "물리"
    ],
    [
     "에버나이트",
@@ -1773,40 +1866,34 @@ const rankings = {
     "허수"
    ],
    [
-    "히메코 • 노바",
-    0.5,
-    "지식",
-    "화염"
-   ],
-   [
     "개척자 • 기억",
     0.5,
     "기억",
     "얼음"
    ],
    [
-    "아낙사",
+    "웰트",
     0.5,
+    "공허",
+    "허수"
+   ],
+   [
+    "아낙사",
+    1,
     "지식",
     "바람"
    ],
    [
     "블랙스완",
-    0.5,
+    1,
     "공허",
     "바람"
    ],
    [
     "사이퍼",
-    0.5,
+    1,
     "공허",
     "양자"
-   ],
-   [
-    "웰트",
-    0.5,
-    "공허",
-    "허수"
    ],
    [
     "히실렌스",
@@ -2169,13 +2256,41 @@ const rankings = {
     "물리"
    ]
   ],
+  "conditions": {
+   "에이언즈★아하": "환락 팀 기준 · 신캐 판단은 제한적",
+   "아케론": "공허 편성 조건",
+   "달리아": "격파 파티 최상위 · 허구 낮음",
+   "곽향": "종말 강세",
+   "은랑LV.999": "환락 조합 최상위 후보 · 장비/편성 의존과 출처 이견",
+   "반디": "격파 파티 기준",
+   "아낙사": "종말 강세"
+  },
   "links": [
-   "https://newbpot.com/game/honkai-star-rail/tier/",
-   "https://dayoonsiru.tistory.com/1013",
-   "https://kaption.one/tier-list/honkai-star-rail/",
-   "https://www.prydwen.gg/star-rail/tier-list",
-   "https://www.hoyolab.com/article/47394097?lang=ko-kr",
-   "https://www.youtube.com/watch?v=eYPJqHbbYZM"
-  ]
+   {
+    "label": "공식 | 4.7 업데이트와 순환 모드",
+    "url": "https://www.hoyolab.com/article/47394097"
+   },
+   {
+    "label": "편집 | Prydwen 모드별 편집표",
+    "url": "https://www.prydwen.gg/star-rail/tier-list"
+   },
+   {
+    "label": "편집 | Kaption 4.7",
+    "url": "https://kaption.one/tier-list/honkai-star-rail/"
+   },
+   {
+    "label": "편집 | 뉴비연구소 4.7 역할표",
+    "url": "https://newbpot.com/game/honkai-star-rail/tier/"
+   },
+   {
+    "label": "실전 | Prydwen 혼돈 / 허구 / 종말",
+    "url": "https://www.prydwen.gg/star-rail/memory-of-chaos"
+   },
+   {
+    "label": "실전+편집 | 달리아 캐릭터 페이지",
+    "url": "https://www.prydwen.gg/star-rail/characters/the-dahlia"
+   }
+  ],
+  "hold": "엘렌·아스트라 야오 (4.8 출시 전)"
  }
 };

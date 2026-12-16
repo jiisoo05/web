@@ -1,8 +1,8 @@
 const gameBooks = {'원신':genshinBook,'명조':wuwaBook,'젠레스 존 제로':zzzBook};
 const rankBasis = {
   '스타레일':'4.7 · 혼돈의 기억, 허구 이야기, 종말의 환영',
-  '원신':'7.2 · 나선 비경 12층의 역할별 기여도와 편성 편의성',
-  '명조':'3.8 · 역경의 탑 고난도, 역할별 기여도',
+  '원신':'7.2 · 나선 비경 12층과 지맥 제압전 등 7.2 기록 기준',
+  '명조':'3.8 후반 · 역경의 탑, 매트릭스, 바닷속 폐허',
   '젠레스 존 제로':'3.4 전반 · 시유 방어전 격변 구간과 위험한 강습전 일반 시련'
 };
 function applyGameRankings(){
@@ -26,7 +26,15 @@ function guideLinks(rows){
   }).join('');
 }
 function showRankNote(){
-  document.querySelector('#rankNote').innerHTML='<strong>'+rankBasis[currentGame]+'</strong> · 2026. 12. 15 기준<br>여러 공략과 실전 자료를 종합한 참고용 티어입니다. 같은 티어 안의 순서는 성능 차이를 의미하지 않습니다.<details class="book-links"><summary>티어표 출처</summary>'+guideLinks(rankings[currentGame].links)+'</details>';
+  const {conditions,hold,links}=rankings[currentGame];
+  const notes=Object.entries(conditions).map(([name,note])=>
+    '<li><strong>'+escapeHTML(name)+'</strong> · '+escapeHTML(note)+'</li>').join('');
+  document.querySelector('#rankNote').innerHTML=
+    '<strong>'+escapeHTML(rankBasis[currentGame])+'</strong> · 2026. 12. 16 기준<br>'+
+    '역할과 추천 파티에서의 기여도를 종합한 참고용 티어입니다. 같은 티어 안의 순서는 성능 차이를 의미하지 않습니다.'+
+    '<details class="book-links"><summary>캐릭터별 평가 조건</summary><ul>'+notes+'</ul>'+
+    (hold?'<p>정규 순위 보류 · '+escapeHTML(hold)+'</p>':'')+'</details>'+
+    '<details class="book-links"><summary>티어표 출처</summary>'+guideLinks(links)+'</details>';
 }
 function guideProse(value){
   if(!value)return '';
