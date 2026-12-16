@@ -855,7 +855,7 @@ const rankings = {
     "url": "https://docs.gcsim.app/"
    }
   ],
-  "hold": "아나스타샤·다니카 (7.3 출시 첫날)"
+  "hold": "아나스타샤·다니카 (7.3 출시 후 실전 자료 집계 중)"
  },
  "명조": {
   "rows": [

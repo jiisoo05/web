@@ -70,7 +70,7 @@ function renderGameGuide(c,d){
   const version=gi?d.sourceBuildVersion:ww?src.buildVersion:null;
   const intro=card('먼저 올릴 스탯',badges([scale,d.buildName,d.status,zz?d.rank+'급':null])+
     line('육성 방향',gi?d.notes:ww?d.scaling.guide:d.nextUpgrade)+targets+
-    '<div class="book-version">'+e(currentGame)+' '+e(meta.version||meta.patch)+' · 2026. 12. 15 수록'+(version?' · 빌드 자료 '+e(version):'')+
+    '<div class="book-version">'+e(currentGame)+' '+e(d.release||meta.version||meta.patch)+' · '+e(d.checkedAt||"2026. 12. 15")+' 수록'+(version?' · 빌드 자료 '+e(version):'')+
     (src.reviewVersion?' · 검토 버전 '+e(src.reviewVersion):'')+(d.recommendationsUpdated?' · 추천 기준일 '+e(new Date(d.recommendationsUpdated).toLocaleDateString('ko-KR')):'')+'</div>');
   function equipment(x,pool,tags,desc,extra=''){
     const item=pool.find(i=>x.id&&i.code&&Number(x.id)===Number(i.code))||pool.find(i=>i.name===x.name)||(gi&&pool===g.sets?artifactPieces(x,pool)[0]:null);
@@ -118,14 +118,15 @@ function renderGameGuide(c,d){
   }));
   const icons=(title,arr)=>arr?.length?'<h3>'+e(title)+'</h3><div class="preview-icons">'+rows(arr,x=>'<div>'+icon(x,'growth-skill-icon')+'<span>'+e(x.name)+'</span></div>')+'</div>':'';
   const skillOrder=trainingTable(c,d);
-  const materials=(title,items)=>'<div class="rg-materials"><h3>'+e(title)+'</h3><table><tbody>'+rows(items,x=>'<tr><th scope="row">'+e(x.name)+'</th><td>'+Number(x.count).toLocaleString('ko-KR')+'</td></tr>')+'</tbody></table></div>';
+  const materials=(title,items)=>'<div class="rg-materials"><h3>'+e(title)+'</h3><table><tbody>'+rows(items,x=>'<tr><th scope="row">'+(x.image?guideImage(x.image,'','rg-mini')+' ':'')+e(x.name)+'</th><td>'+Number(x.count).toLocaleString('ko-KR')+'</td></tr>')+'</tbody></table></div>';
   const moves=zz?fold('스킬 유형별 기술명',rows(d.skillIcons,x=>line(x.typeKo,x.moves.map(m=>m.nameKo)))):'';
   const growth=card('스킬과 육성',skillOrder+line('투자 기준',d.skillPriorityDetail)+
     (zz?'<div class="preview-skills">'+rows(c.skills,x=>'<article class="growth-skill"><div class="growth-skill-heading">'+icon(x,'growth-skill-icon')+'<div><small>'+e(x.path)+'</small><strong>'+e(x.name)+'</strong></div></div></article>')+'</div>':skillDescriptions(c))+
     moves+icons(g.bonus,c.bonus)+icons('스킬 트리',c.tree)+
     (d.growth?fold('육성 재료',pair(materials('90레벨 돌파',d.growth.ascensionTo90),materials('특성 1개 · 10레벨',d.growth.talentOneTo10))+line('집계 기준',d.growth.note)):'')+
     (c.art||c.card?fold('캐릭터 일러스트 보기',icon({image:c.card},'preview-artwork')+icon({image:c.art},'preview-artwork')):''));
-  return intro+loadout+teams+growth+'<footer class="build-sources">장비와 파티에 따라 목표 수치는 달라질 수 있습니다.<div>'+guideLinks([...kitSources(c,d),...d.sources,...d.teams.map(t=>t.source).filter(Boolean)])+'</div></footer>';
+  const patch=d.releaseGear?fold('7.3 신규 장비 더 보기',weapons([d.releaseGear[0]])+setItem(d.releaseGear[1])):'';
+  return intro+loadout+teams+growth+patch+'<footer class="build-sources">장비와 파티에 따라 목표 수치는 달라질 수 있습니다.<div>'+guideLinks([...kitSources(c,d),...d.sources,...d.teams.map(t=>t.source).filter(Boolean)])+'</div></footer>';
 }
 
 // Existing artifact files are keyed by Korean set name. Newer sets use their numeric game IDs.
@@ -165,7 +166,7 @@ function skillDescriptions(c){
     const duplicate=c.skills.some((other,j)=>j!==i&&other.name===x.name);
     const label=duplicate?' · '+(c.skills.slice(0,i).some(y=>y.name===x.name)?'두 번째 형태':'첫 번째 형태'):'';
     return '<article class="kit-card"><div class="kit-heading">'+guideImage(x.image,'','growth-skill-icon')+'<div><small>'+e(x.path+label)+'</small><strong>'+e(name)+'</strong></div></div>'+
-      format(body.slice(0,cut))+(more.length?'<details><summary>세부 효과 보기</summary>'+format(more)+'</details>':'')+'</article>';
+      format(body.slice(0,cut))+(more.length?'<details><summary>세부 효과 보기</summary>'+format(more)+'</details>':'')+(x.levels?levelTable(x.levels,false,'genshin'):'')+'</article>';
   }).join('')+'</div>';
 }
 function kitSources(c,d){
