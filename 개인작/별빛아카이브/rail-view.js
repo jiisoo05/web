@@ -55,7 +55,7 @@ function railGuide(d, b) {
   const equipment=pair(card('추천 광추',cones),card('추천 유물 및 장신구','<h3>터널 유물</h3>'+sets(d.relics,false)+
     '<h3>차원 장신구</h3>'+sets(d.planars,true)+line('세팅 팁',b.note)));
   const teams=card('추천 파티 조합',d.teams.map((t,i)=>{
-    const body='<div class="rg-party">'+t.members.map(m=>'<div>'+img(m.image || characters.find(c=>c.name===m.name)?.image,'rg-face')+'<strong>'+e(m.name)+'</strong><small>'+e(m.role)+'</small></div>').join('')+
+    const body='<div class="rg-party">'+t.members.map(m=>'<div>'+img(m.image || characters.find(c=>c.name===m.name)?.image,'rg-face')+memberCategory(characters.find(c=>c.name===m.name))+'<strong>'+e(m.name)+'</strong><small>'+e(m.role)+'</small></div>').join('')+
       '</div>'+pair(line('조합 특징',t.description),line('운용 순서',t.rotation))+
       '<dl class="rg-roles">'+t.members.map(m=>'<div><dt>'+e(m.name)+'</dt><dd>'+e(railText(m.description))+'</dd></div>').join('')+'</dl>'+line('편성 조건',t.condition);
     return d.teams.length===1?body:fold(t.name||'조합 '+(i+1),body,!i);
@@ -70,7 +70,7 @@ function railGuide(d, b) {
     '<table><thead><tr><th scope="col">재료</th><th scope="col">필요 수량</th></tr></thead><tbody>'+
     items.map(x=>'<tr><th scope="row">'+e(x.name)+'</th><td>'+Number(x.count).toLocaleString('ko-KR')+'</td></tr>').join('')+
     '</tbody></table>':'출시 전 미확정')+'</div>';
-  const growth=card('육성 정보',pair(line('행적 우선순위',g.priority),line('추가 능력 개방',g.traceOrder))+line('투자 순서',g.howToInvest)+
+  const growth=card('육성 정보',trainingTable(d)+line('육성 기준',g.priority)+line('추가 능력 개방',g.traceOrder)+line('투자 순서',g.howToInvest)+
     pair(mats('돌파 재료 합계',g.ascensionTotals),mats('행적 재료 합계',g.traceTotals))+line('집계 기준',g.scope)+
     (g.ascensionStages?.length?fold('단계별 돌파 재료','<div class="build-pair">'+g.ascensionStages.map(x=>mats(x.stage+'단계 · Lv. '+x.levelBefore+' → '+x.levelAfter,x.materials)).join('')+'</div>'):line('단계별 돌파 재료','출시 전 미확정'))+
     fold('먼저 모을 재료와 획득처',g.farmingFirst.map(x=>line(x.name,x.where.join(' · '))).join('')));

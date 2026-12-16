@@ -225,6 +225,7 @@
      <script src="./data/rail-details.js"></script>
      <script src="./rail-copy.js"></script>
      <script src="./rail-view.js"></script>
+     <script src="./data/training.js"></script>
      <script src="./guide-extras.js"></script>
      <script>
           /* =========================
@@ -1026,7 +1027,6 @@ const gameCharacters = {
                          </div>
                          <section class="detail-info-card detail-party-full"><h2>추천 파티 조합</h2>${character.guide ? renderGuideParty(character.guide.party) : `<p>${safeTeam}</p>`}</section>
                          <section class="detail-info-card detail-growth"><h2>육성 정보</h2>${renderGrowth(character)}</section>`}
-                         ${detail && character.guide ? '<details class="rail-extra"><summary>상세 공략 더 보기 · 장비, 파티, 육성 및 스킬</summary>'+railGuide(detail,character.build)+'</details>' : ""}
                          ${character.build ? buildSources(detail ? {sources:detail.sources} : character.build) : ""}
                     </div>
                `;

@@ -99,16 +99,16 @@ function renderGameGuide(c,d){
     const slots=ww?t.slots:gi?t.members.map(name=>[{name}]):t.members.map(m=>[m]);
     const members=rows(slots,slot=>{
       const m=slot[0],unit=characters.find(x=>x.name===m.name);
-      return '<button type="button" class="guide-party-member" data-character="'+e(m.name)+'">'+icon(unit,'rg-face')+'<strong>'+e(m.name)+'</strong><small>'+e(m.role||book.characters[m.name]?.role)+'</small></button>';
+      return '<button type="button" class="guide-party-member" data-character="'+e(m.name)+'">'+icon(unit,'rg-face')+memberCategory(unit)+'<strong>'+e(m.name)+'</strong><small>'+e(m.role||book.characters[m.name]?.role)+'</small></button>';
     });
     const alternatives=ww?rows(slots,slot=>line(slot[0].name,slot[0].why)+
-      (slot.length>1?fold(slot[0].name+' 자리 대체 후보',rows(slot.slice(1),m=>line(m.name,m.why||m.role))):'')):'';
+      (slot.length>1?fold(slot[0].name+' 자리 대체 후보',groupedChoices(slot.slice(1),m=>line(m.name,m.why||m.role),m=>characters.find(x=>x.name===m.name))):'')):'';
     const boo=t.bangboo?equipment(t.bangboo,g.extra.find(v=>v[0]==='방부')[1],['방부'],''):'';
     return fold((i+1)+' · '+(t.label||t.name||'파티 예시'),badges([t.basis,t.type,t.status])+
       '<div class="book-team" style="--cols:'+slots.length+'">'+members+'</div>'+line('운용 방법',t.reason)+alternatives+boo+line('편성 조건',t.condition||t.conditions),i===0);
   }));
   const icons=(title,arr)=>arr?.length?'<h3>'+e(title)+'</h3><div class="preview-icons">'+rows(arr,x=>'<div>'+icon(x,'growth-skill-icon')+'<span>'+e(x.name)+'</span></div>')+'</div>':'';
-  const skillOrder=ww?rows(d.skillPriority,x=>line(x.context,x.order.join(' → '))):line('육성 우선순위',gi?d.skillPriority:d.skillPriority.join(' → '));
+  const skillOrder=trainingTable(c,d);
   const materials=(title,items)=>'<div class="rg-materials"><h3>'+e(title)+'</h3><table><tbody>'+rows(items,x=>'<tr><th scope="row">'+e(x.name)+'</th><td>'+Number(x.count).toLocaleString('ko-KR')+'</td></tr>')+'</tbody></table></div>';
   const moves=zz?fold('스킬 유형별 기술명',rows(d.skillIcons,x=>line(x.typeKo,x.moves.map(m=>m.nameKo)))):'';
   const growth=card('스킬과 육성',skillOrder+line('투자 기준',d.skillPriorityDetail)+
@@ -192,6 +192,7 @@ function optionGlyph(kind) {
   return '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="'+optionGlyphs[kind]+'"/></svg>';
 }
 function optionSymbol(label) {
+  if(previewGames[currentGame])return guideImage(suppliedIcon(label), "", "supplied");
   const game=previewGames[currentGame];
   const element=game?.extra.find(([name])=>name==='분류 아이콘')?.[1].find(x=>{
     const key=x.name.replace(/ 속성$/,'');
@@ -219,11 +220,12 @@ function optionGroups(value) {
 function optionBoard(slots,priority,legend='',portrait='') {
   const e=escapeHTML;
   const option=v=>'<span class="os-option">'+optionSymbol(v)+'<span>'+e(v)+'</span></span>';
-  const parts=s=>s.split(/(\s+(?:[=≥\/]|>{1,3})\s+|\/(?=방어력|고정 공격력|HP))/).map((v,i)=>i%2?'<span class="os-sign">'+e(v.trim())+'</span>':option(v)).join('');
+  const parts=s=>previewGames[currentGame]?splitOptions(s.replace('강공격 피해% 공격력','강공격 피해% · 공격력')).map(p=>p.separator?'<span class="os-sign">'+e(p.separator)+'</span>':option(p.label)).join(''):s.split(/(\s+(?:[=≥\/]|>{1,3})\s+|\/(?=방어력|고정 공격력|HP))/).map((v,i)=>i%2?'<span class="os-sign">'+e(v.trim())+'</span>':option(v)).join('');
   const columns=slots.map(x=>{
-    const image=x.image?guideImage(x.image,'','os-art'):optionGlyph(x.glyph||'star');
+    const provided=suppliedIcon(x.slot,true);
+    const image=provided?guideImage(provided,'','supplied'):x.image?guideImage(x.image,'','os-art'):optionGlyph(x.glyph||'star');
     return '<div class="os-cell"><strong>'+e(x.slot)+'</strong><div class="os-picture">'+image+
-      (x.badge?'<b>'+e(x.badge)+'</b>':'')+'</div><div class="os-options">'+
+      (!provided&&x.badge?'<b>'+e(x.badge)+'</b>':'')+'</div><div class="os-options">'+
       optionGroups(x.value).map(v=>'<div>'+parts(v)+'</div>').join('')+'</div></div>';
   }).join('');
   const ranks=optionGroups(priority).flatMap(s=>s.split(/\s+>{1,3}\s+/)).map((v,i)=>
@@ -250,7 +252,7 @@ function gameOptionBoard(gear,g) {
     const image=g.sets.find(t=>t.name===first.name)?.image;
     return optionBoard(['HP 고정','공격력 고정','방어력 고정',...Object.values(gear.mainStats)].map((value,i)=>({
       slot:(i+1)+'번 디스크',value,image,badge:String(i+1)
-    })),priority,'드라이브 디스크 · '+first.name+' 이미지 기준');
+    })),priority,'드라이브 디스크 · '+first.name+'');
   }
   const labels=['생명의 꽃','죽음의 깃털','시간의 모래','공간의 성배','이성의 왕관'];
   const pieces=first.components?[]:artifactPieces(first,g.sets);

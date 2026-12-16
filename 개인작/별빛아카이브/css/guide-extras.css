@@ -30,3 +30,53 @@
  .ex-guide .ex-row {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));font-size:13px}
  .ex-row .ex-unit {padding:6px;gap:6px}
 }
+
+.detail-content .rail-section {--ink:var(--blue-dark);--tint:var(--blue-light);background:var(--white);border-color:var(--border);min-width:0}
+.detail-content .rail-section :is(.rg-item,.rg-party>div,.rg-set,.rg-goals>div,.ex-slot,.ex-entry,.kit-card,.growth-skill,.guide-cone,.guide-party-member,.ex-material,.os-picture,.os-chip,.os-cell>strong,.rg-materials,.book-team>button) {background:var(--blue-pale);border-color:var(--border)}
+.detail-content .rail-section :is(.rg-item,.kit-card,.growth-skill,.guide-cone,.ex-guide,.ex-slot,.guide-party-note) p,.detail-content .rail-section .rg-roles dd {color:var(--text-sub);font-size:14px;line-height:1.85}
+.detail-content .rail-section :is(.growth-skill-icon,.rg-skill,.guide-path-icon,.os-picture,.rg-tag.primary,.guide-image,.ex-entry>.ex-img){background:var(--blue-light)}
+.detail-content .rail-section :is(.growth-skill-icon,.rg-skill,.guide-path-icon){padding:3px;border-radius:9px;object-fit:contain}
+.detail-content .rail-section .training .growth-skill-icon {width:40px;height:40px;margin:0 auto 7px}
+.detail-content .training {table-layout:auto;font-size:14px}
+.detail-content .training th,.detail-content .training td {padding:14px 12px}
+.detail-content .growth-table-wrap {margin:12px 0 20px;overflow:auto;overscroll-behavior-inline:contain;max-width:100%;min-width:0}
+.detail-content .growth-table :is(td,th) {white-space:nowrap}
+.detail-content .growth-table tr>:first-child {position:sticky;left:0;background:var(--blue-pale);z-index:1}
+.detail-content .growth-table thead th {background:var(--blue-pale)}
+.detail-content .scale-table {width:100%;min-width:0;max-width:100%;border-top:1px solid var(--border);margin-top:14px}
+.detail-content .scale-table summary {font-size:14px;padding:12px 0;color:var(--blue-dark);cursor:pointer}
+.detail-content .scale-table a {color:var(--blue-dark);font-size:12px;overflow-wrap:anywhere}
+.detail-content .scale-table td {font-variant-numeric:tabular-nums}
+.detail-content .scale-table td,.detail-content .scale-table th {padding:10px 14px;font-size:13px}
+.detail-content .rg-item>div,.detail-content .preview-skills,.detail-content .growth-skill {min-width:0}
+.detail-content .book-card .preview-skills {display:grid;grid-template-columns:minmax(0,1fr);gap:14px;text-align:left}
+.detail-content .book-card .preview-skills .growth-skill {display:block;text-align:left}
+.detail-content .member-kind {display:inline-flex;align-items:center;gap:6px;color:var(--blue-dark);font-size:14px;font-weight:700;vertical-align:middle}
+.detail-content .member-kind img {width:26px;height:26px;object-fit:contain;background:#314763;border-radius:7px;padding:3px}
+.detail-content .ex-guide .guide-party-group {margin:12px 0;gap:6px}
+.detail-content .ex-guide .ex-mate>.member-kind {margin-right:10px}
+.detail-content .ex-guide .ex-alt {padding:12px 0}
+.detail-content .os-picture .supplied {width:40px;height:40px;object-fit:contain}
+.detail-content .os-picture:has(.supplied) {background:#30455e}
+.detail-content .os-option .supplied {width:18px;height:18px}
+:root:not([data-theme="dark"]) .detail-content .os-option .supplied {border-radius:5px;padding:2px;background:#314763}
+@media(max-width:640px){
+.detail-content .training th,.detail-content .training td {padding:10px 8px;font-size:12px}
+.detail-content .rail-section .rg-item:has(.scale-table) {display:block}
+.detail-content .rail-section .rg-item:has(.scale-table)>.rg-skill {margin-bottom:8px}
+.detail-content .os-picture .supplied {width:34px;height:34px}
+}
+
+.detail-content .rail-section .os-picture:has(.supplied),.detail-content .rail-section .member-kind .guide-path-icon {background:#30455e}
+.detail-content .rail-section .os-chip .os-option {max-width:100%;white-space:normal}
+.detail-content .rail-section .os-chip .os-option span {overflow-wrap:break-word}
+.detail-content .growth-table-wrap {isolation:isolate}
+:root:not([data-theme="dark"]) .detail-content .training .growth-skill-icon {background:#405978}
+.detail-content .rail-section .growth-table tbody td {background:var(--white)}
+.detail-content .ex-guide .ex-alt {padding:16px;background:var(--white)}
+.detail-content .ex-guide .ex-unit,.detail-content .ex-guide .member-kind {vertical-align:middle}
+.detail-content .ex-guide .ex-unit {margin-block:4px}
+.detail-content .ex-guide .ex-alt b {margin-right:6px}
+.detail-content .ex-guide .guide-party-group {gap:3px}
+.detail-content .rail-section .guide-party-group h4 {margin:0}
+@media(max-width:640px){.detail-content .ex-guide .ex-alt {padding:12px}}
