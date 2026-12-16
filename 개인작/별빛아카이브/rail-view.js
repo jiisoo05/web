@@ -38,9 +38,10 @@ function railGuide(d, b) {
   const stats=card('부위별 추천 주옵션',choices.map((set,i)=>optionBoard(i?[]:slots,set.replace(/^\[|\]$/g,''),i?'또는':'')).join(''));
   const cones=renderGuideCones(d.lightCones);
   const sets=(items,planar)=>items.map(x=>{
-    if(x.name==='공격력·속도 2+2')return '<article class="rg-relic"><div class="rg-set">'+img(statOptionIcons['공격력'])+img(statOptionIcons['속도'])+'<strong>'+e(x.name)+'</strong></div><p>'+e(railText(x.description))+'</p></article>';
-    const names=x.name.split(' + ');
+    const sample=x.name==='공격력·속도 2+2';
+    const names=sample?['들이삭과 동행하는 거너','가상공간을 누비는 메신저']:x.name.split(' + ');
     const parts=planar?['차원구체','연결매듭']:['머리','팔','몸통','다리'];
+    const mix=names.length>1?mixBoard(names.map(name=>({name,pieces:2,image:relicIndex.get(gearKey(name+' 세트'))})),sample?'2 + 2 조합 예시':'2 + 2 추천 조합'):'';
     const figures=names.map(name=>{
       const icon=relicIndex.get(gearKey(name+' 세트'))||x.image;
       const pieces=parts.map(slot=>{
@@ -50,7 +51,7 @@ function railGuide(d, b) {
       return '<div class="rg-set">'+img(icon)+'<strong>'+e(name)+'</strong>'+(names.length>1?tag('2세트'):'')+'</div>'+
         (pieces?'<div class="rg-pieces">'+pieces+'</div>':'');
     }).join('');
-    return '<article class="rg-relic">'+figures+'<p>'+e(railText(x.description))+'</p></article>';
+    return '<article class="rg-relic">'+mix+(mix?fold('두 세트의 부위별 이미지',figures):figures)+'<p>'+e(railText(x.description))+'</p></article>';
   }).join('');
   const equipment=pair(card('추천 광추',cones),card('추천 유물 및 장신구','<h3>터널 유물</h3>'+sets(d.relics,false)+
     '<h3>차원 장신구</h3>'+sets(d.planars,true)+line('세팅 팁',b.note)));

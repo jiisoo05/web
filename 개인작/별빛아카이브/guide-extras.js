@@ -84,7 +84,12 @@ async function addGuideExtras(page, character) {
   })+'</div></div>';
   const costs = rows(info.materials,(x,i)=>fold(x.title,materials(x),i===0&&!preview))+
     fold('단계별 필요 재료',rows(info.stages,x=>fold(x.title,materials(x))));
-  const entries = list => rows(list,x=>'<article class="ex-entry">'+pic(x.icon)+'<div>'+
+  const artifactMixes=new Map();
+  if(key==='genshin'){
+    const d=gameBooks[game].characters[character.name];
+    for(const build of [d,...(d.buildVariants||[])])for(const x of build.gear.sets)if(x.components?.length)artifactMixes.set(x.name,x);
+  }
+  const entries = list => rows(list,x=>x.type?.startsWith('성유물')&&artifactMixes.has(x.name)?artifactDetail(artifactMixes.get(x.name),previewGames[game])+para(x.text):'<article class="ex-entry">'+pic(x.icon)+'<div>'+
     sub(x.type?.startsWith('성유물') && x.name.includes(' 2 + ') ? '성유물 · 2세트 조합' : x.type)+'<strong>'+e(x.name)+'</strong>'+para(x.text,x.effect)+para(x.reason,'추천 이유')+sub(x.note)+
     (x.parts?.length?'<div class="ex-grid">'+rows(x.parts,t=>'<div class="ex-material">'+pic(t.icon)+'<div>'+sub(t.type)+e(t.name)+'</div></div>')+'</div>':'')+'</div></article>');
   const gear = {hsr:'광추',zzz:'W-엔진',genshin:'무기와 성유물',wuwa:'무기'}[key];
