@@ -1,7 +1,7 @@
 const gameBooks = {'원신':genshinBook,'명조':wuwaBook,'젠레스 존 제로':zzzBook};
 const rankBasis = {
   '스타레일':'4.7 · 혼돈의 기억, 허구 이야기, 종말의 환영',
-  '원신':'7.2 · 나선 비경 12층과 지맥 제압전 등 7.2 기록 기준',
+  '원신':'원신 7.3 · 기존 캐릭터는 7.2 실전 기록 참고 · 7.3 신규 2명은 집계 중',
   '명조':'3.8 후반 · 역경의 탑, 매트릭스, 바닷속 폐허',
   '젠레스 존 제로':'3.4 전반 · 시유 방어전 격변 구간과 위험한 강습전 일반 시련'
 };
@@ -156,13 +156,20 @@ function renderGameGuide(c,d){
   const skillOrder=trainingTable(c,d);
   const materials=(title,items)=>'<div class="rg-materials"><h3>'+e(title)+'</h3><table><tbody>'+rows(items,x=>'<tr><th scope="row">'+(x.image?guideImage(x.image,'','rg-mini')+' ':'')+e(x.name)+'</th><td>'+Number(x.count).toLocaleString('ko-KR')+'</td></tr>')+'</tbody></table></div>';
   const moves=zz?fold('스킬 유형별 기술명',rows(d.skillIcons,x=>line(x.typeKo,x.moves.map(m=>m.nameKo)))):'';
+  const pd=d.patchDetails;
+  const effectRows=(items, numbered)=>rows(items,(x,i)=>'<div class="rg-mini-row">'+(x.image?guideImage(x.image,'','rg-mini'):'')+line((numbered?(''+(i+1)+'돌 · '):'')+x.name,x.summary)+'</div>');
+  const stageRows=(items,title,allItems)=>rows(items,x=>fold(title(x),materials('필요 재료',x.items.map(it=>({...it,image:allItems.find(z=>z.name===it.name)?.image})).concat({name:'모라',count:x.mora,image:'./images/gi73/mora.png'}))));
+  const newGrowth=pd?fold('돌파 특성과 탐사 효과',effectRows(pd.passives,false))+fold('운명의 자리',effectRows(pd.constellations,true))+
+    fold('돌파 단계별 재료',stageRows(pd.ascensionStages,x=>'상한 '+x.cap+'레벨',d.growth.ascensionTo90))+
+    fold('특성 단계별 재료',stageRows(pd.talentStages,x=>'특성 '+x.level+'레벨',d.growth.talentOneTo10))+
+    line('돌파 재료 지원',d.patchMaterialsNotice):'';
   const growth=card('스킬과 육성',skillOrder+line('투자 기준',d.skillPriorityDetail)+
     (zz?'<div class="preview-skills">'+rows(c.skills,x=>'<article class="growth-skill"><div class="growth-skill-heading">'+icon(x,'growth-skill-icon')+'<div><small>'+e(x.path)+'</small><strong>'+e(x.name)+'</strong></div></div></article>')+'</div>':skillDescriptions(c))+
-    moves+icons(g.bonus,c.bonus)+icons('스킬 트리',c.tree)+
+    newGrowth+moves+icons(g.bonus,c.bonus)+icons('스킬 트리',c.tree)+
     (d.growth?fold('육성 재료',pair(materials('90레벨 돌파',d.growth.ascensionTo90),materials('특성 1개 · 10레벨',d.growth.talentOneTo10))+line('집계 기준',d.growth.note)):'')+
     (c.art||c.card?fold('캐릭터 일러스트 보기',icon({image:c.card},'preview-artwork')+icon({image:c.art},'preview-artwork')):''));
   const patch=d.releaseGear?fold('7.3 신규 장비 더 보기',weapons([d.releaseGear[0]])+setItem(d.releaseGear[1])):'';
-  return intro+loadout+teams+growth+patch+'<footer class="build-sources">장비와 파티에 따라 목표 수치는 달라질 수 있습니다.<div>'+guideLinks([...kitSources(c,d),...d.sources,...d.teams.map(t=>t.source).filter(Boolean)])+'</div></footer>';
+  return intro+loadout+teams+(pd?card('파티원 및 대체 후보',rows(pd.partners,x=>line(x[0],x[1]))):'')+growth+patch+'<footer class="build-sources">장비와 파티에 따라 목표 수치는 달라질 수 있습니다.<div>'+guideLinks([...kitSources(c,d),...d.sources,...d.teams.map(t=>t.source).filter(Boolean)])+'</div></footer>';
 }
 
 // Existing artifact files are keyed by Korean set name. Newer sets use their numeric game IDs.
