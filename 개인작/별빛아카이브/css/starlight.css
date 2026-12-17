@@ -9,11 +9,11 @@
                --blue: #78b9f5;
                --blue-dark: #347fca;
                --blue-light: #eaf5ff;
-               --blue-pale: #f5faff;
+               --blue-pale: #eef1f5;
                --white: #ffffff;
                --text: #27394d;
-               --text-sub: #8293a6;
-               --border: #e5edf5;
+               --text-sub: #58697b;
+               --border: #bbc6d2;
                --shadow: 0 8px 30px rgba(65, 123, 180, 0.07);
           }
 
@@ -1168,33 +1168,33 @@ body.detail-page-open { overflow: hidden; }
 :root {
   color-scheme: light;
   --header-bg: rgba(255,255,255,.94);
-  --card-soft: #f8fbff;
-  --field-bg: #fbfdff;
+  --card-soft: #ffffff;
+  --field-bg: #ffffff;
   --notice-bg: #f0f7ff;
-  --notice-color: #627d98;
-  --accent-border: #cfe5fa;
-  --hover-border: #91c8f7;
+  --notice-color: #506781;
+  --accent-border: #98b9da;
+  --hover-border: #5596d4;
   --hero-star: #eaf5ff;
 }
 :root[data-theme="dark"] {
   color-scheme: dark;
   --blue: #8dbdff;
   --blue-dark: #a2caff;
-  --blue-light: #293e59;
-  --blue-pale: #111a28;
-  --white: #1b293b;
-  --text: #eaf2ff;
-  --text-sub: #a6b6cb;
-  --border: #34465d;
+  --blue-light: #34383e;
+  --blue-pale: #161616;
+  --white: #222222;
+  --text: #f3f3f3;
+  --text-sub: #bcbcbc;
+  --border: #474747;
   --shadow: 0 8px 30px rgba(0,0,0,.19);
-  --header-bg: rgba(22,33,49,.96);
-  --card-soft: #24354a;
-  --field-bg: #202f43;
-  --notice-bg: #22364c;
-  --notice-color: #b6c8de;
-  --accent-border: #456382;
+  --header-bg: rgba(28,28,28,.96);
+  --card-soft: #2c2c2c;
+  --field-bg: #292929;
+  --notice-bg: #303030;
+  --notice-color: #cecece;
+  --accent-border: #56595e;
   --hover-border: #719dcd;
-  --hero-star: #293f58;
+  --hero-star: #303030;
 }
 body, .header, .hero-box, .tier-card, .full-tier-panel,
 .character-card, .mini-character, .game-tab, .detail-profile,
@@ -1216,6 +1216,7 @@ body, .header, .hero-box, .tier-card, .full-tier-panel,
   background: var(--blue-light); border-color: var(--accent-border); color: var(--blue-dark);
 }
 .view-all-button:hover, .detail-back-button:hover { background: var(--card-soft); }
+:root[data-theme="light"] :where(.search-input, .filter-select, .setup-form input):not(:focus) { border-color: #929faf; }
 .search-input, .filter-select { background: var(--field-bg); color: var(--text); }
 .search-input::placeholder { color: var(--text-sub); }
 .notice { background: var(--notice-bg); border-color: var(--border); color: var(--notice-color); }
