@@ -129,3 +129,21 @@
  .mix-row:has(.mix-unit:nth-child(5)) .mix-count{grid-area:1/3}
  .mix-row:has(.mix-unit:nth-child(5)) small{grid-area:2/2/3/4}
 }
+
+#prereleaseTierPanel[hidden] {display:none}
+.prerelease-tiers {margin:22px 0 8px;padding:clamp(15px,3vw,24px);background:var(--card-soft);border:1px dashed var(--blue-dark);border-radius:18px}
+.prerelease-tiers h3,.prerelease-tiers h4 {margin:0;color:var(--ink)}
+.prerelease-tiers p {margin:7px 0 10px;line-height:1.55}
+.prerelease-note,.prerelease-meta {color:var(--text-sub);font-size:14px}
+.prerelease-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:12px;margin-top:14px}
+.prerelease-card {min-width:0;padding:14px 16px;color:var(--text);background:var(--blue-pale);border:1px solid var(--accent-border);border-radius:13px;overflow-wrap:anywhere}
+.prerelease-card-head {display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px;justify-content:space-between}
+.prerelease-badge {padding:3px 9px;border:1px solid currentColor;color:var(--blue-dark);font-size:13px;font-weight:750;border-radius:999px}
+.prerelease-card details {font-size:14px}
+
+.prerelease-portrait {display:block;width:100%;height:auto;max-height:194px;aspect-ratio:16/9;object-fit:cover;object-position:center;margin:0 0 12px;border:1px solid var(--accent-border);border-radius:10px;background:#233248}
+@media(max-width:420px){.prerelease-portrait{max-height:155px}}
+.prerelease-portrait {object-position:center 28%}
+.prerelease-card:only-child {max-width:620px}
+
+.prerelease-portrait.rail-preview {object-fit:contain;object-position:center;background:var(--card-soft)}

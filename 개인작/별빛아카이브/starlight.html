@@ -7,7 +7,7 @@
      <title>별빛 아카이브 | 서브컬쳐 가이드</title>
      <link rel="stylesheet" href="./css/starlight.css">
      <link rel="stylesheet" href="./css/rail-guide.css">
-     <link rel="stylesheet" href="./css/game-guide.css">
+     <link rel="stylesheet" href="./css/game-guide.css?v=20261217-forecast">
      <link rel="stylesheet" href="./css/guide-extras.css">
      <script>
           try { document.documentElement.dataset.theme = localStorage.getItem("starlight-theme") === "dark" ? "dark" : "light"; }
@@ -134,6 +134,7 @@
 
                     </div>
 
+                    <div id="prereleaseTierPanel" hidden></div>
                     <div class="view-all-wrap">
                          <button class="view-all-button" id="viewAllButton" aria-controls="full-tier-section" aria-expanded="false">
                               전체 티어표 자세히 보기
@@ -219,9 +220,10 @@
      <script src="./data/genshin-guides.js"></script>
      <script src="./data/wuwa-guides.js"></script>
      <script src="./data/zzz-guides.js"></script>
-     <script src="./catalog.js"></script>
+     <script src="./catalog.js?v=20261217-forecast"></script>
      <script src="./data/game-help.js"></script>
-     <script src="./game-guide.js"></script>
+     <script src="./data/preview-tiers.js?v=20261217-forecast"></script>
+     <script src="./game-guide.js?v=20261217-forecast"></script>
      <script src="./data/rail-details.js"></script>
      <script src="./rail-copy.js"></script>
      <script src="./rail-view.js"></script>
@@ -1019,7 +1021,8 @@ const gameCharacters = {
                               <p class="detail-description">${guide ? escapeHTML(aboutAgent(character) || guide.role) : safeDescription}</p>
                          </section>
                          ${detail ? detailedTargets(detail,character.build) : character.build ? buildTargets(character.build) : ""}
-                         ${preview ? renderGameGuide(character,guide) : detail && !character.guide ? railGuide(detail, character.build) : character.build && !character.guide ? renderBuild(character) : `
+                         ${character.forecast ? forecastCard(character,true) : ""}
+                         ${preview && character.forecast && !guide ? "" : preview ? renderGameGuide(character,guide) : detail && !character.guide ? railGuide(detail, character.build) : character.build && !character.guide ? renderBuild(character) : `
                          ${character.guide?.stats?.length ? `<section class="detail-info-card detail-stats-full"><h2>부위별 추천 주옵션</h2>${renderGuideStats(character.guide.stats)}</section>` : ""}
                          ${renderLocalSkillImages(character)}
                          <div class="detail-recommendations">
@@ -1032,7 +1035,7 @@ const gameCharacters = {
                     </div>
                `;
                const conesCard = detailPage.querySelector(".detail-cones-card");
-               addGuideExtras(detailPage, character).catch(console.error);
+               if (!character.forecast || guide || detail) addGuideExtras(detailPage, character).catch(console.error);
                const relicCard = detailPage.querySelector(".detail-recommendations > .detail-info-card:nth-child(2)");
                if (conesCard && relicCard) {
                     const syncHeight = () => {
@@ -1095,6 +1098,7 @@ const gameCharacters = {
                     }
                ];
 
+               if (characters.some(c => c.forecast)) tiersToShow.push({tier:"미정", title:"출시 예정", description:currentGame + " · 정식 평가 전"});
                overview.innerHTML = tiersToShow.map(group => {
                     const tierCharacters = characters.filter(
                          character => character.tier === group.tier
@@ -1342,6 +1346,7 @@ const gameCharacters = {
           });
 
           applyGameRankings();
+          registerPreviews();
           configureCatalog();
      </script>
 

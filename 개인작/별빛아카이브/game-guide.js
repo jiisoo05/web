@@ -25,6 +25,42 @@ function guideLinks(rows){
     return '<a target="_blank" rel="noopener noreferrer" href="'+escapeHTML(url)+'">'+escapeHTML(s.label||new URL(url).hostname.replace(/^www\./,''))+' ↗</a>';
   }).join('');
 }
+function registerPreviews(){
+  for(const [game,entries] of Object.entries(prereleaseTiers)){
+    const roster=gameCharacters[game];
+    for(const entry of entries){
+      let character=roster.find(c=>c.name===entry.name);
+      if(character && character.tier!=='미정') continue;
+      if(!character){
+        character={name:entry.name,tier:'미정',image:entry.portrait.src,path:entry.path,element:entry.element};
+        roster.push(character);
+      }
+      character.forecast=entry;
+      characterRoles[game][entry.name]=entry.roles;
+    }
+  }
+}
+function forecastCard(character,detail=false){
+  const e=escapeHTML, x=character.forecast;
+  const image=detail?'':'<img class="prerelease-portrait'+(x.portrait?'':' rail-preview')+'" src="'+e(character.image)+'" alt="'+e(x.name)+'" loading="lazy">';
+  return '<article class="prerelease-card">'+image+
+    '<div class="prerelease-card-head"><h4>'+e(detail?'출시 전 전망':x.name)+'</h4>'+
+    '<span class="prerelease-badge">예상 '+e(x.tier)+'티어</span></div>'+
+    '<p class="prerelease-meta">'+e(x.meta)+'</p><strong>'+e(x.role)+'</strong><p>'+e(x.why)+'</p>'+
+    '<details class="book-links"><summary>평가 근거와 비교 조건</summary><p>'+e(x.evidence)+'</p>'+
+    '<p><strong>출시 후 확인할 내용</strong> · '+e(x.revisit)+'</p>'+guideLinks(x.portrait?[...x.links,{label:'이미지 출처 · '+x.portrait.credit,url:x.portrait.url}]:x.links)+'</details></article>';
+}
+function showPrereleaseTiers(){
+  const panel=document.getElementById('prereleaseTierPanel');
+  const entries=gameCharacters[currentGame].filter(c=>c.forecast && c.tier==='미정');
+  panel.hidden=!entries.length;
+  panel.innerHTML=!entries.length?'':(
+    '<section class="prerelease-tiers" aria-labelledby="prerelease-tier-title">'+
+    '<h3 id="prerelease-tier-title">출시 전 예상 티어</h3>'+
+    '<p class="prerelease-note">2026. 12. 17 기준 · 공식 소개와 공개 체험 자료를 바탕으로 별빛 아카이브가 추천 조합에서의 성능을 예상했습니다. 정식 티어는 출시 후 실전 기록을 확인해 결정합니다.</p>'+
+    '<div class="prerelease-grid">'+entries.map(c=>forecastCard(c)).join('')+'</div></section>'
+  );
+}
 function showRankNote(){
   const {conditions,hold,links}=rankings[currentGame];
   const notes=Object.entries(conditions).map(([name,note])=>

@@ -74,6 +74,7 @@ function buildCharacterRoles() {
 // 게임 전환 시 티어 요약부터 표시하고 이전 게임의 필터를 초기화합니다.
 function configureCatalog() {
     showRankNote();
+    showPrereleaseTiers();
     const section = document.getElementById("full-tier-section");
     const roles = document.getElementById("roleTabs");
     section.classList.add("hidden");
