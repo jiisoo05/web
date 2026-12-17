@@ -1,3 +1,24 @@
+// 공고의 접수 시작일과 마감일을 한국 시간 기준으로 모두 포함합니다.
+const recruitShortcut = document.querySelector('.recruit-shortcut');
+if (recruitShortcut) {
+  const label = recruitShortcut.querySelector('.recruit-label');
+  const periods = [...document.querySelectorAll('#recruit .recruit-lead')]
+    .map(lead => [...lead.querySelectorAll('time[datetime]')].map(time => time.dateTime));
+  const koreaDate = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Asia/Seoul' });
+
+  function refreshRecruitShortcut() {
+    const today = koreaDate.format(new Date());
+    const hiring = periods.some(([start, end]) => start <= today && today <= end);
+    recruitShortcut.classList.toggle('is-hiring', hiring);
+    label.textContent = hiring ? '채용중' : '채용안내';
+  }
+
+  refreshRecruitShortcut();
+  window.addEventListener('pageshow', refreshRecruitShortcut);
+  document.addEventListener('visibilitychange', refreshRecruitShortcut);
+  window.setInterval(refreshRecruitShortcut, 60000);
+}
+
 /* 전체 메뉴: 네이티브 대화상자로 키보드 포커스를 관리합니다. */
 const menu = document.querySelector('#site-menu');
 const menuButton = document.querySelector('.menu-btn');
