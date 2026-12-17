@@ -154,9 +154,35 @@ function renderGameGuide(c,d){
   }));
   const icons=(title,arr)=>arr?.length?'<h3>'+e(title)+'</h3><div class="preview-icons">'+rows(arr,x=>'<div>'+icon(x,'growth-skill-icon')+'<span>'+e(x.name)+'</span></div>')+'</div>':'';
   const skillOrder=trainingTable(c,d);
-  const materials=(title,items)=>'<div class="rg-materials"><h3>'+e(title)+'</h3><table><tbody>'+rows(items,x=>'<tr><th scope="row">'+(x.image?guideImage(x.image,'','rg-mini')+' ':'')+e(x.name)+'</th><td>'+Number(x.count).toLocaleString('ko-KR')+'</td></tr>')+'</tbody></table></div>';
+  const materials=(title,items)=>'<div class="rg-materials"><h3>'+e(title)+'</h3><table><tbody>'+rows(items,x=>'<tr><th scope="row">'+(x.image?guideImage(x.image,'','rg-mini')+' ':'')+e(x.name)+'</th><td>'+(x.approximate?'약 ':'')+Number(x.count).toLocaleString('ko-KR')+'</td></tr>')+'</tbody></table></div>';
   const moves=zz?fold('스킬 유형별 기술명',rows(d.skillIcons,x=>line(x.typeKo,x.moves.map(m=>m.nameKo)))):'';
   const pd=d.patchDetails;
+  // 90레벨 및 세 가지 전투 특성 Lv.10의 재료를 검증된 단계별 데이터에서 합산합니다.
+  const totalGrowth=(()=>{
+    if(!pd?.ascensionStages?.length||!pd?.talentStages?.length||!d.growth) return '';
+    const known=[...d.growth.ascensionTo90,...d.growth.talentOneTo10];
+    const totals=new Map();
+    let mora=0;
+    const add=(stages,multiplier)=>stages.forEach(stage=>{
+      mora+=stage.mora*multiplier;
+      stage.items.forEach(({name,count})=>{
+        const prev=totals.get(name);
+        totals.set(name,{name,count:(prev?.count||0)+count*multiplier,image:known.find(x=>x.name===name)?.image});
+      });
+    });
+    add(pd.ascensionStages,1);
+    add(pd.talentStages,3);
+    const items=[
+      {name:'모라',count:mora+1672530,image:'./images/gi73/mora.png',approximate:true},
+      {name:'영웅의 경험',count:419,image:'./images/gi73/heros_wit.png',approximate:true},
+      ...Array.from(new Set([...known.map(x=>x.name),...totals.keys()])).map(name=>totals.get(name)).filter(Boolean)
+    ];
+    return card('육성 재료 종합',
+      line('집계 기준','캐릭터 90레벨 · 일반 공격, 원소전투 스킬, 원소폭발 각 10레벨 기준입니다.')+
+      materials('필요 재료 총합',items)+
+      line('모라 상세','돌파 및 특성 강화 '+mora.toLocaleString('ko-KR')+'모라 + 레벨업 약 1,672,530모라입니다. 경험치 책 조합과 초과 경험치에 따라 실제 수량은 조금 달라질 수 있습니다.')+
+      line('참고','무기와 성유물 육성은 제외하며, 이미 보유하거나 보상으로 받은 재료를 차감하기 전의 총량입니다.'));
+  })();
   const effectRows=(items, numbered)=>rows(items,(x,i)=>'<div class="rg-mini-row">'+(x.image?guideImage(x.image,'','rg-mini'):'')+line((numbered?(''+(i+1)+'돌 · '):'')+x.name,x.summary)+'</div>');
   const stageRows=(items,title,allItems)=>rows(items,x=>fold(title(x),materials('필요 재료',x.items.map(it=>({...it,image:allItems.find(z=>z.name===it.name)?.image})).concat({name:'모라',count:x.mora,image:'./images/gi73/mora.png'}))));
   const newGrowth=pd?fold('돌파 특성과 탐사 효과',effectRows(pd.passives,false))+fold('운명의 자리',effectRows(pd.constellations,true))+
@@ -169,7 +195,7 @@ function renderGameGuide(c,d){
     (d.growth?fold('육성 재료',pair(materials('90레벨 돌파',d.growth.ascensionTo90),materials('특성 1개 · 10레벨',d.growth.talentOneTo10))+line('집계 기준',d.growth.note)):'')+
     (c.art||c.card?fold('캐릭터 일러스트 보기',icon({image:c.card},'preview-artwork')+icon({image:c.art},'preview-artwork')):''));
   const patch=d.releaseGear?fold('7.3 신규 장비 더 보기',weapons([d.releaseGear[0]])+setItem(d.releaseGear[1])):'';
-  return intro+loadout+teams+(pd?card('파티원 및 대체 후보',rows(pd.partners,x=>line(x[0],x[1]))):'')+growth+patch+'<footer class="build-sources">장비와 파티에 따라 목표 수치는 달라질 수 있습니다.<div>'+guideLinks([...kitSources(c,d),...d.sources,...d.teams.map(t=>t.source).filter(Boolean)])+'</div></footer>';
+  return intro+loadout+teams+(pd?card('파티원 및 대체 후보',rows(pd.partners,x=>line(x[0],x[1]))):'')+totalGrowth+growth+patch+'<footer class="build-sources">장비와 파티에 따라 목표 수치는 달라질 수 있습니다.<div>'+guideLinks([...kitSources(c,d),...d.sources,...d.teams.map(t=>t.source).filter(Boolean)])+'</div></footer>';
 }
 
 // Existing artifact files are keyed by Korean set name. Newer sets use their numeric game IDs.
