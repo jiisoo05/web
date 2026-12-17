@@ -20,6 +20,78 @@ function loadExtra(key) {
   return extras.get(key).ready;
 }
 
+// 원신 정식 출시 상세 자료도 기존 성장 재료 카드의 데이터 형식으로 변환합니다.
+function genshinPatchMaterialInfo(d, records) {
+  const pd=d?.patchDetails;
+  if(!pd?.ascensionStages?.length||!pd?.talentStages?.length||!d.growth) return null;
+  const known=[...d.growth.ascensionTo90,...d.growth.talentOneTo10];
+  const common=new Map();
+  let currencies=[];
+  for(const rec of Object.values(records)) for(const group of rec.materials||[]){
+    if(!currencies.length&&group.title==='모라와 캐릭터 경험치 책') currencies=group.rows;
+    for(const item of group.rows||[]) if(item.note&&!common.has(item.name)) common.set(item.name,item.note);
+  }
+  const noteFor=(name,kind)=>{
+    if(common.has(name)&&!/^「/.test(name))return common.get(name);
+    if(/^「/.test(name))return '특성 소재 비경에서 획득하거나 합성대에서 상위 등급으로 합성할 수 있습니다.';
+    if(kind==='boss')return '필드 보스 토벌 보상입니다. 재료의 게임 내 획득 경로를 확인해 주세요.';
+    if(kind==='weekly')return '주간 보스 도전 보상입니다. 재료의 게임 내 획득 경로를 확인해 주세요.';
+    return '캐릭터 돌파 및 특성 강화에 필요한 재료입니다. 게임 내 재료 상세의 획득 경로를 확인해 주세요.';
+  };
+  const bossName=known.find(x=>d.growth.ascensionTo90.includes(x)&&x.count===46)?.name;
+  const weeklyName=d.growth.talentOneTo10.find(x=>x.count===6&&!/^「/.test(x.name)&&!d.growth.ascensionTo90.some(y=>y.name===x.name))?.name;
+  const row=(name,count)=>({name,count,icon:known.find(x=>x.name===name)?.image,
+    note:noteFor(name,name===bossName?'boss':name===weeklyName?'weekly':'')});
+  const sum=(stages,mult=1)=>{
+    const total=new Map([['모라',0]]);
+    for(const stage of stages){
+      total.set('모라',total.get('모라')+stage.mora*mult);
+      for(const item of stage.items)total.set(item.name,(total.get(item.name)||0)+item.count*mult);
+    }
+    return Array.from(total,([name,count])=>row(name,count));
+  };
+  const asc=sum(pd.ascensionStages), talent=sum(pd.talentStages), allTalents=sum(pd.talentStages,3);
+  const levelMora=1672530, heroWit=419;
+  const grand=new Map();
+  for(const item of [...asc,...allTalents])grand.set(item.name,(grand.get(item.name)||0)+item.count);
+  grand.set('모라',grand.get('모라')+levelMora);
+  const fullRows=Array.from(grand,([name,count])=>({...row(name,count),approximate:name==='모라'}));
+  const expRow={name:'영웅의 경험',count:heroWit,approximate:true,icon:'./images/gi73/heros_wit.png',note:'1권당 경험치 20,000을 얻습니다. 보유량에 따라 다른 경험치 책과 섞어 사용하세요.'};
+  fullRows.splice(1,0,expRow);
+  const currencyRows=currencies.map(x=>x.name==='모라'?{...row('모라',grand.get('모라')),approximate:true,note:'90레벨 및 특성 3개 Lv.10 기준의 전체 모라입니다. 돌파·특성 강화 5,377,500모라와 레벨업 약 1,672,530모라를 합산했습니다.'}:
+    x.name==='영웅의 경험'?expRow:{...x});
+  return {
+    scope:'돌파 모라는 캐릭터 레벨업 모라와 별도입니다. 경험치 책은 보유량과 현재 경험치에 따라 섞어 쓰면 됩니다.',
+    materials:[
+      {title:'캐릭터 돌파 합계 · 레벨 상한 90',rows:asc},
+      {title:'특성 1개 1→10 합계',rows:talent},
+      {title:'일반 공격·전투 스킬·원소폭발 1→10 합계',rows:allTalents,note:'명함의 일반 공격·원소전투 스킬·원소폭발 3종을 모두 1→10으로 올리는 합계입니다.'},
+      {title:'모라와 캐릭터 경험치 책',rows:currencyRows.length?currencyRows:[{...fullRows[0]},expRow],note:'캐릭터 레벨업에 쓰는 재화는 돌파 비용과 별도입니다. 경험치 책 조합에 따라 실제 레벨업 비용은 조금 달라질 수 있습니다.',
+        combined:{title:'캐릭터 90레벨 + 특성 3개 전체 합계',rows:fullRows,note:'보유 재료와 보상을 차감하기 전의 총량이며, 무기·성유물 육성은 제외합니다.'}}
+    ],
+    stages:[
+      ...pd.ascensionStages.map((x,i)=>({title:'캐릭터 돌파 · '+(i?pd.ascensionStages[i-1].cap:20)+' → '+x.cap,rows:sum([x])})),
+      ...pd.talentStages.map(x=>({title:'특성 1개 · '+(x.level-1)+' → '+x.level,rows:sum([x])}))
+    ]
+  };
+}
+function growthMaterialSection(info,icons,preview=false) {
+  const txt = v => Array.isArray(v) ? v.map(txt).filter(Boolean).join(' · ') :
+    typeof v==='object' && v ? txt(v.name || v.label || v.text) : String(v??'');
+  const e = v => escapeHTML(txt(v));
+  const rows=(list,fn)=>(list||[]).map(fn).join('');
+  const para=v=>txt(v)?'<p>'+e(txt(v).replace(/Bangboo/g,'방부'))+'</p>':'';
+  const fold=(label,body,open=false)=>body?'<details'+(open?' open':'')+'><summary>'+e(label)+'</summary>'+body+'</details>':'';
+  const pic=path=>guideImage(icons[path]||path,'','ex-img');
+  const materials=m=>'<div class="ex-costs">'+para(m.note)+'<div class="ex-grid">'+rows(m.rows,x=>{
+    const count=x.count==null||x.count===''?'':'<strong>'+(x.approximate?'약 ':'')+'× '+e(Number(x.count).toLocaleString('ko-KR'))+'</strong>';
+    return '<div class="ex-material">'+pic(x.icon)+'<div>'+e(x.name)+count+fold('용도 및 획득 정보',para(x.note))+'</div></div>';
+  })+'</div>'+(m.combined?fold(m.combined.title,materials(m.combined)):'')+'</div>';
+  const costs=rows(info.materials,(x,i)=>fold(x.title,materials(x),i===0&&!preview))+
+    fold('단계별 필요 재료',rows(info.stages,x=>fold(x.title,materials(x))));
+  return '<section class="detail-info-card build-card rail-section ex-guide"><h2>'+e(preview?'사전 공개 · 성장 재료와 재화':'성장 재료와 재화')+'</h2>'+para(info.scope)+costs+'</section>';
+}
+
 async function addGuideExtras(page, character) {
   const game = currentGame;
   const key = {'스타레일':'hsr','젠레스 존 제로':'zzz','명조':'wuwa','원신':'genshin'}[game];
@@ -28,7 +100,15 @@ async function addGuideExtras(page, character) {
   const [records, icons] = await loadExtra(key);
   if (!content.isConnected || currentGame !== game) return;
   const info = records[character.name];
-  if (!info) return;
+  if (!info) {
+    // 기존 압축 공략에 아직 등록되지 않은 출시 캐릭터에만 적용합니다.
+    const patch=key==='genshin'?genshinPatchMaterialInfo(gameBooks[game]?.characters[character.name],records):null;
+    if(patch){
+      const footer=content.querySelector(':scope > .build-sources');
+      (footer||content).insertAdjacentHTML(footer?'beforebegin':'beforeend',growthMaterialSection(patch,icons));
+    }
+    return;
+  }
   if(!character.guide){
     const levels=await getSkillLevels();
     if(!content.isConnected || currentGame!==game)return;
@@ -78,12 +158,6 @@ async function addGuideExtras(page, character) {
     (partySection||content).insertAdjacentHTML('beforeend',
       '<div class="ex-guide"><h3 class="guide-subtitle">'+(preview?'사전 공개 · ':'')+'파티원 및 대체 캐릭터 설명</h3>'+teamBody+'</div>');
   }
-  const materials = m => '<div class="ex-costs">'+para(m.note)+'<div class="ex-grid">'+rows(m.rows,x=>{
-    const count = x.count==null||x.count===''?'':'<strong>× '+e(Number(x.count).toLocaleString('ko-KR'))+'</strong>';
-    return '<div class="ex-material">'+pic(x.icon)+'<div>'+e(x.name)+count+fold('용도 및 획득 정보',para(x.note))+'</div></div>';
-  })+'</div></div>';
-  const costs = rows(info.materials,(x,i)=>fold(x.title,materials(x),i===0&&!preview))+
-    fold('단계별 필요 재료',rows(info.stages,x=>fold(x.title,materials(x))));
   const artifactMixes=new Map();
   if(key==='genshin'){
     const d=gameBooks[game].characters[character.name];
@@ -98,7 +172,7 @@ async function addGuideExtras(page, character) {
   const sources = guideLinks([...(info.sources||[]),...(party.sources||[]),...(team.sources||[]),team.source,
     ...party.separateLineups.flatMap(t=>t.sources||[t.source]),
     ...party.groups.flatMap(g=>g.alternatives.flatMap(a=>a.sources||[]))].filter(Boolean));
-  const html = section(preview?'사전 공개 · 성장 재료와 재화':'성장 재료와 재화',para(info.scope)+costs)+
+  const html = growthMaterialSection(info,icons,preview)+
     (character.guide?'':section('스킬과 장비 해설',reference+fold('추가 자료 출처','<div class="build-sources">'+sources+'</div>')));
   const footer = content.querySelector(':scope > .build-sources');
   (footer||content).insertAdjacentHTML(footer?'beforebegin':'beforeend',html);
