@@ -57,13 +57,11 @@ const prereleaseTiers = {
       portrait: {src:"./images/preview-tiers/kafka.webp", credit:"HoYoverse 게임 이미지 · Gachabase", url:"https://zzz.gachabase.net/agents/1651/kafka/release?lang=en"},
       name: "카프카", path:"이상", element:"전기", roles:["메인 딜러"], tier: 0.5, meta: "3.4 후반 · 2027년 1월 1일 예정 · 전기 / 이상",
       role: "메인 딜러 · 혼돈 파티",
-      why: "속성 이상이 걸린 적에게 혼돈 피해를 이어가는 상위 후보입니다. 비비안처럼 다른 속성 이상을 공급하는 팀원과 조합했을 때 강점이 보이지만, 적의 내성과 이상이 끊기는 구간에 따라 달라질 수 있습니다.",
-      evidence: "3.4.12 베타 시뮬레이션: 카프카·비비안·유즈하가 모두 명함이고 각자 전용 W-엔진을 착용한 60초가량의 회전에서 팀 DPS 약 61.7만, 카프카 피해 비중 56.4%였습니다. 공개 사전 테스트 로그도 참고했지만 출시 서버 점수·채용률은 아닙니다.",
+      why: "카프카는 전기 속성의 이상 에이전트입니다. 전용 장비는 이상 특성의 S급 W-엔진 「거미가 남긴 악장」입니다.",
+      evidence: "3.4 버전 공식 공지에서 특성과 전용 W-엔진을 확인할 수 있습니다. 출시 전에는 한국 서버의 위험한 강습전 점수와 시유 방어전 클리어 기록이 없어 실제 등급은 미정입니다.",
       revisit: "위험한 강습전과 시유 방어전에서 같은 조건의 이상 딜러와 비교하고, 대체 W-엔진과 비비안이 없는 조합도 확인합니다.",
       links: [
-        {label:"공식 3.4 캐릭터 공지",url:"https://zenless.hoyoverse.com/ko-kr/news/167559"},
-        {label:"ZZZ Theorycraft · 베타 시뮬레이션",url:"https://tc.analytics.moe/"},
-        {label:"ZZZ Analytics · 사전 테스트 기록",url:"https://zzz.analytics.moe/db/run_1796794561906_g7vkwpo"}
+        {label:"공식 3.4 에이전트·W-엔진 공지",url:"https://zenless.hoyoverse.com/ko-kr/news/167559"},
       ]
     }
   ]
