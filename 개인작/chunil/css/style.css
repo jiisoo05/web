@@ -854,7 +854,7 @@ button {
 
 /* 인재상 */
 .service-talent {
-  padding-block: clamp(56px, 4.48vw, 86px) clamp(56px, 5.21vw, 100px);
+  padding-block: clamp(56px, 4.48vw, 86px) clamp(76px, 6.46vw, 124px);
   background: var(--service-ink);
   color: #fff;
 }
@@ -948,7 +948,7 @@ button {
 
 /* 채용공고 */
 .recruitment {
-  padding-block: clamp(52px, 4.06vw, 78px) clamp(76px, 5.781vw, 111px);
+  padding-block: clamp(60px, 4.58vw, 88px) clamp(76px, 5.781vw, 111px);
   color: var(--ink);
 }
 
@@ -1274,30 +1274,9 @@ button {
 
 /* 인재상과 채용공고를 하나의 흐름으로 연결 */
 .service-talent-heading { width: min(calc(100% - 2 * var(--site-gutter)), 1440px); }
-.service-talent { padding-bottom: clamp(44px,4.4vw,84px); }
 .service-values { column-gap: clamp(18px,1.65vw,32px); }
 .service-values img { object-position: center; }
 .service-value-copy p { text-wrap: pretty; }
-.recruitment.site-wrap {
-  --heading-size: clamp(34px,2.708vw,52px);
-  --heading-space: clamp(26px,2.5vw,48px);
-  --post-gap: clamp(20px,2vw,36px);
-  --edge: calc(var(--heading-space) + var(--heading-size) * 1.55 + var(--post-gap) + clamp(58px,5vw,92px));
-  width:100%;
-  padding-inline:max(var(--site-gutter), (100% - 1440px) / 2);
-  padding-top:0;
-  background:linear-gradient(to bottom, var(--dark) var(--edge), #fff var(--edge));
-}
-.recruitment h2 {
-  padding-top:var(--heading-space);
-  font-size:var(--heading-size);
-  color:white;
-  border-top:1px solid #414141;
-}
-.recruit-post { margin-top:var(--post-gap); background:#fff; }
-@media (max-width:760px) {
-  .recruitment.site-wrap { --edge: 190px; }
-}
 @media screen and (prefers-reduced-motion: no-preference) {
   .service-talent-heading.in-view, .service-values li.in-view,
   .recruitment .reveal.in-view:not(:focus-within) {
