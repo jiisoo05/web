@@ -602,7 +602,11 @@ button {
 .history-text .history-year {
   color: var(--dark);
   font-family: Georgia, serif;
-  font-size: clamp(42px, 3.646vw, 70px);
+  display: inline-block;
+  font-size: clamp(56px, 5vw, 96px);
+  letter-spacing: -.045em;
+  font-variant-numeric: lining-nums;
+  background: linear-gradient(transparent 75%, var(--brand) 75% 89%, transparent 89%);
   font-weight: 700;
   line-height: 1.3;
 }
@@ -1241,3 +1245,28 @@ button {
 @keyframes uncover { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
 @keyframes settle { from { transform: scale(1.065); } }
 @keyframes drift { from { transform: translateX(var(--drift)) scale(1.18); } }
+
+/* 승무직 지원 안내와 복리후생 */
+.recruit-lead time { font-weight: 700; font-variant-numeric: tabular-nums; }
+.recruit-guide dd strong { color: var(--dark); }
+.benefits { margin-top: clamp(52px,5vw,92px); color: var(--dark); }
+.benefits header { display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap; }
+.benefits h3 { font-size:clamp(26px,2vw,38px); letter-spacing:-.04em; }
+.benefits ul { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); list-style:none;
+  margin:24px 0 0; padding:clamp(26px,2.6vw,50px) 0; background:#faf8f0; }
+.benefits li { padding:0 clamp(20px,2vw,38px); word-break:keep-all; }
+.benefits li + li { border-left:1px solid #dedacb; }
+.benefits svg { display:block; width:48px; height:48px; margin-bottom:18px; }
+.benefits h4 { font-size:clamp(18px,1.3vw,24px); letter-spacing:-.035em; }
+.benefits p { color:#514e46; font-size:clamp(15px,1vw,18px); line-height:1.75; margin-top:10px; }
+@media(max-width:1050px) {
+  .benefits ul { grid-template-columns:repeat(2,minmax(0,1fr)); row-gap:30px; }
+  .benefits li:nth-child(odd) { border-left:0; }
+}
+@media(max-width:600px) {
+  .benefits ul { grid-template-columns:1fr; padding:0 20px; gap:0; }
+  .benefits li { padding:22px 0; display:grid; grid-template-columns:42px 1fr; column-gap:14px; }
+  .benefits li + li { border-left:0; border-top:1px solid #dedacb; }
+  .benefits svg { grid-row:1 / 3; width:40px; height:40px; margin:0; }
+  .benefits p { margin-top:4px; }
+}
