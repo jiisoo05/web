@@ -228,7 +228,10 @@ if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: re
 
   const targets = [
     '.quick-item', '.news h2', '.news-list li', '.history-title',
-    '.service-photo', '.service-values li', '.site-footer'
+    '.service-photo', '.service-talent-heading', '.service-values li',
+    '#recruit-title', '.recruit-lead > div', '.recruit-action',
+    '.recruit-guide h4', '.recruit-guide > p', '.recruit-guide dl > div',
+    '.guide-links', '.benefits header', '.benefits li', '.site-footer'
   ];
   for (const element of document.querySelectorAll(targets.join(', '))) {
     element.classList.add('reveal');
