@@ -216,12 +216,30 @@ function playRoadIntro() {
   const { signal } = controller;
   const content = hero.querySelectorAll('.hero-header, .hero-text');
   let startY;
-  const timer = setTimeout(finish, 2400);
+  let timer = setTimeout(finish, 2400);
+  let frame;
 
+  // 세로 화면에서 멀리 있던 버스를 따라가다가 사진의 초점에 맞춥니다.
+  function trackBus() {
+    const t = video.currentTime;
+    const pan = Math.min(1, Math.max(0, (t - 1.6) / 3.3));
+    const focus = 49 - 13 * pan * pan * (3 - 2 * pan);
+    video.style.objectPosition = focus.toFixed(2) + '% 65%';
+
+    // 재생 시간 기준으로 마지막 1초만 부드럽게 감속합니다.
+    const remaining = video.duration - t;
+    if (remaining < 1) {
+      const progress = Math.min(1, 1 - remaining);
+      const rate = 1 - .65 * progress * progress * (3 - 2 * progress);
+      if (Math.abs(video.playbackRate - rate) >= .03) video.playbackRate = rate;
+    }
+    frame = requestAnimationFrame(trackBus);
+  }
 
   function finish() {
     if (signal.aborted) return;
     controller.abort();
+    cancelAnimationFrame(frame);
     clearTimeout(timer);
     content.forEach(el => el.inert = false);
     if (document.activeElement === button) hero.querySelector('.hero-logo').focus({ preventScroll: true });
@@ -231,6 +249,7 @@ function playRoadIntro() {
       return;
     }
     intro.inert = true;
+    hero.classList.toggle('intro-skipped', !video.ended);
     hero.classList.add('intro-release');
     const holdWheel = event => {
       if (!event.ctrlKey && event.deltaY > 0) event.preventDefault();
@@ -251,7 +270,9 @@ function playRoadIntro() {
   video.addEventListener('playing', () => {
     if (scrollY || location.hash || document.activeElement !== document.body) return finish();
     clearTimeout(timer);
+    timer = setTimeout(finish, 12000);
     intro.hidden = false;
+    trackBus();
     content.forEach(el => el.inert = true);
   }, { signal, once: true });
   video.addEventListener('error', finish, { signal });
@@ -276,7 +297,7 @@ function playRoadIntro() {
   intro.addEventListener('touchmove', event => {
     if (event.touches.length === 1 && startY - event.touches[0].clientY > 24) finish();
   }, { passive: true, signal });
-  button.addEventListener('click', finish, { signal });
+  intro.addEventListener('click', finish, { signal });
   video.muted = true;
   video.src = video.dataset.src;
   video.play().catch(finish);
