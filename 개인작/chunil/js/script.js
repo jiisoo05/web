@@ -216,14 +216,13 @@ function playRoadIntro() {
   const { signal } = controller;
   const content = hero.querySelectorAll('.hero-header, .hero-text');
   let startY;
-  let timer = setTimeout(finish, 2400);
-  hero.classList.add('intro-active');
+  const timer = setTimeout(finish, 2400);
+
 
   function finish() {
     if (signal.aborted) return;
     controller.abort();
     clearTimeout(timer);
-    hero.classList.remove('intro-active');
     content.forEach(el => el.inert = false);
     if (document.activeElement === button) hero.querySelector('.hero-logo').focus({ preventScroll: true });
     if (intro.hidden || motion.matches) {
@@ -232,9 +231,7 @@ function playRoadIntro() {
       return;
     }
     intro.inert = true;
-    // 화면을 덮는 곡선의 중간 지점에서만 영상과 사진을 교체합니다.
     hero.classList.add('intro-release');
-    const sweep = hero.querySelector('.road-sweep');
     const holdWheel = event => {
       if (!event.ctrlKey && event.deltaY > 0) event.preventDefault();
     };
@@ -243,10 +240,9 @@ function playRoadIntro() {
       hero.removeEventListener('wheel', holdWheel);
       video.pause();
       intro.remove();
-      sweep.remove();
     }
-    const fallback = setTimeout(cleanup, 1120);
-    sweep.addEventListener('animationend', () => {
+    const fallback = setTimeout(cleanup, 1300);
+    intro.addEventListener('animationend', () => {
       clearTimeout(fallback);
       cleanup();
     }, { once: true });
@@ -255,7 +251,6 @@ function playRoadIntro() {
   video.addEventListener('playing', () => {
     if (scrollY || location.hash || document.activeElement !== document.body) return finish();
     clearTimeout(timer);
-    timer = setTimeout(finish, 3040);
     intro.hidden = false;
     content.forEach(el => el.inert = true);
   }, { signal, once: true });
