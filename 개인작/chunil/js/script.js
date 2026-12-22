@@ -10,7 +10,7 @@ if (recruitShortcut) {
     const today = koreaDate.format(new Date());
     const hiring = periods.some(([start, end]) => start <= today && today <= end);
     recruitShortcut.classList.toggle('is-hiring', hiring);
-    label.textContent = hiring ? '채용중' : '채용안내';
+    label.textContent = hiring ? '채용중' : '채용공고';
   }
 
   refreshRecruitShortcut();
@@ -19,76 +19,36 @@ if (recruitShortcut) {
   window.setInterval(refreshRecruitShortcut, 60000);
 }
 
-/* 전체 메뉴: 네이티브 대화상자로 키보드 포커스를 관리합니다. */
-const menu = document.querySelector('#site-menu');
-const menuButton = document.querySelector('.menu-btn');
-
-if (menu && menuButton && typeof menu.showModal === 'function') {
-  const closeButton = menu.querySelector('.menu-close');
-  let destination = null;
-
-  menuButton.addEventListener('click', () => {
-    if (menu.open) return;
-    menuButton.setAttribute('aria-expanded', 'true');
-    if (window.innerWidth > document.documentElement.clientWidth) {
-      document.documentElement.style.setProperty('--menu-gutter', 'stable');
-    }
-    menu.showModal();
-    // 시작 위치를 확정한 뒤 열어야 도중에 닫아도 현재 위치에서 이어집니다.
-    menu.getBoundingClientRect();
-    menu.classList.add('is-visible');
-    closeButton.focus();
-  });
-
-  async function closeMenu(anchor = null) {
-    if (!menu.open || !menu.classList.contains('is-visible')) return;
-    destination = anchor;
-    menu.classList.remove('is-visible');
-    // 배경까지 사라진 다음 대화상자를 닫고 포커스와 스크롤을 돌려줍니다.
-    const transitions = menu.getAnimations().filter(animation => animation.transitionProperty);
-    await Promise.allSettled(transitions.map(animation => animation.finished));
-    menu.close();
-  }
-
-  closeButton.addEventListener('click', () => closeMenu());
-  menu.addEventListener('cancel', (event) => {
-    event.preventDefault();
-    closeMenu();
-  });
-  menu.addEventListener('click', (event) => {
-    if (event.target !== menu) return;
-    const area = menu.getBoundingClientRect();
-    const outside = event.clientX < area.left || event.clientX > area.right
-      || event.clientY < area.top || event.clientY > area.bottom;
-    if (outside) closeMenu();
-  });
-
-  for (const link of menu.querySelectorAll('a[href^="#"]')) {
-    link.addEventListener('click', (event) => {
-      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-      const anchor = document.getElementById(link.hash.slice(1));
-      if (!anchor) return;
-      event.preventDefault();
-      closeMenu(anchor);
+// 화면 중앙을 지나는 장면에 맞춰 왼쪽 노선도를 갱신합니다.
+const route = document.querySelector('.talent-route');
+if (route) {
+  const links = [...route.querySelectorAll('a')];
+  const stops = links.map(link => document.querySelector(link.hash));
+  let active = -1;
+  let queued = false;
+  function markStop() {
+    queued = false;
+    let index = 0;
+    stops.forEach((stop, i) => {
+      if (stop.getBoundingClientRect().top <= innerHeight * .5) index = i;
+    });
+    if (index === active) return;
+    active = index;
+    route.style.setProperty('--progress', index / (links.length - 1));
+    links.forEach((link, i) => {
+      if (i === index) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
     });
   }
-
-  menu.addEventListener('close', () => {
-    document.documentElement.style.removeProperty('--menu-gutter');
-    menuButton.setAttribute('aria-expanded', 'false');
-    if (!destination) {
-      menuButton.focus({preventScroll: true});
-      return;
-    }
-    const target = destination;
-    destination = null;
-    if (window.location.hash !== '#' + target.id) {
-      window.history.pushState(null, '', '#' + target.id);
-    }
-    target.setAttribute('tabindex', '-1');
-    target.focus({preventScroll: true});
-    target.scrollIntoView({block: 'start'});
-  });
+  function scheduleStop() {
+    if (queued) return;
+    queued = true;
+    requestAnimationFrame(markStop);
+  }
+  window.addEventListener('scroll', scheduleStop, {passive:true});
+  window.addEventListener('resize', scheduleStop);
+  window.addEventListener('load', scheduleStop);
+  markStop();
 }
 
 /* 연혁: 연도 탭, 화살표, 좌우 스와이프가 같은 선택 상태를 공유합니다. */
@@ -228,7 +188,7 @@ if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: re
 
   const targets = [
     '.quick-item', '.news h2', '.news-list li', '.history-title',
-    '.service-photo', '.service-talent-heading', '.service-values li',
+    '.service-photo', '.service-values li',
     '#recruit-title', '.recruit-lead > div', '.recruit-action',
     '.recruit-guide h4', '.recruit-guide > p', '.recruit-guide dl > div',
     '.guide-links', '.benefits header', '.benefits li', '.site-footer'

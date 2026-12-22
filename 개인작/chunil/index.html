@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>천일고속</title>
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/style.css?v=20261222">
 </head>
 
 <body>
@@ -25,13 +25,16 @@
           <img src="img/figma/brand-sok.svg" alt="" class="brand-sok">
           <img src="img/figma/brand-seal.svg" alt="" class="brand-seal">
         </a>
-        <a href="#recruit" class="recruit-shortcut">
-          <span class="recruit-label">채용안내</span>
-          <span aria-hidden="true">↗</span>
-        </a>
-        <button class="menu-btn" type="button" aria-label="전체 메뉴 열기" aria-controls="site-menu" aria-haspopup="dialog" aria-expanded="false">
-          <span></span><span></span><span></span>
-        </button>
+        <nav class="hero-nav" aria-label="주요 메뉴">
+          <a href="#quick-services">고객편의 서비스</a>
+          <a href="#news">천일 소식</a>
+          <a href="#history">천일고속 이야기</a>
+          <a href="#business">사업소개</a>
+          <a href="#talent">인재상</a>
+          <a href="#recruit" class="recruit-shortcut">
+            <span class="recruit-label">채용공고</span><span aria-hidden="true">↗</span>
+          </a>
+        </nav>
       </header>
       <div class="hero-text site-wrap">
         <h1 id="hero-title">정성과<br>신뢰의 기업</h1>
@@ -187,46 +190,56 @@
     </div>
 
     <section id="talent" class="service-talent" aria-labelledby="service-talent-title">
-      <div class="service-talent-heading">
-        <p class="service-kicker">인재상</p>
-        <h2 id="service-talent-title">천일고속이 기다리는 사람</h2>
-        <p>정성과 신뢰의 가치를 함께 이어갑니다.</p>
+      <div class="talent-layout site-wrap">
+        <div class="service-talent-heading">
+          <p class="service-kicker">인재상</p>
+          <h2 id="service-talent-title">천일고속 승무원의 하루</h2>
+          <nav class="talent-route" aria-label="인재상 바로가기">
+            <a href="#talent-trust"><strong>신뢰</strong> 승무 교대</a>
+            <a href="#talent-safety"><strong>책임감</strong> 출발 전 점검</a>
+            <a href="#talent-care"><strong>성실함</strong> 객실 준비</a>
+            <a href="#talent-passenger"><strong>고객 중심</strong> 승차 안내</a>
+          </nav>
+          <div class="talent-links">
+            <a href="#recruit">채용공고 보기 <span aria-hidden="true">↓</span></a>
+            <a href="#benefits-title">복리후생 <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+        <ol class="service-values">
+          <li id="talent-trust">
+            <img src="img/talent01.png" alt="버스 옆에 선 승무원" width="1456" height="816" loading="lazy">
+            <div class="service-value-copy">
+              <p class="value-label">01　신뢰 · 승무 교대</p>
+              <h3>다음 기사에게 건네는 한마디</h3>
+              <p>교대할 때는 앞선 운행에서 겪은 일을 동료에게 정확히 전합니다. 평소보다 길이 많이 막힌 구간이나 승객이 불편해하셨던 점도 빠뜨리지 않습니다.</p>
+            </div>
+          </li>
+          <li id="talent-safety">
+            <img src="img/talent02.png" alt="출발 전 차량을 점검하는 승무원" width="1456" height="816" loading="lazy">
+            <div class="service-value-copy">
+              <p class="value-label">02　책임감 · 출발 전 점검</p>
+              <h3>익숙한 차도 한 바퀴 더</h3>
+              <p>출발 전에는 버스를 한 바퀴 돌며 타이어와 등화 장치를 살핍니다. 작은 이상이라도 발견하면 정비 담당자와 함께 확인한 뒤 운전석에 앉습니다.</p>
+            </div>
+          </li>
+          <li id="talent-care">
+            <img src="img/business-diligence.jpg" alt="버스 좌석을 정돈하는 직원" width="1264" height="848" loading="lazy">
+            <div class="service-value-copy">
+              <p class="value-label">03　성실함 · 객실 준비</p>
+              <h3>첫 승객이 앉을 자리부터 맨 뒷자리까지</h3>
+              <p>좌석 사이에 남은 물건은 없는지, 안전띠가 틈에 끼어 있지는 않은지 한 줄씩 살핍니다. 짧은 회차 시간에도 마지막 좌석까지 같은 손길로 정돈합니다.</p>
+            </div>
+          </li>
+          <li id="talent-passenger">
+            <img src="img/business-customer.jpg" alt="승객을 안내하는 직원" width="1264" height="848" loading="lazy">
+            <div class="service-value-copy">
+              <p class="value-label">04　고객 중심 · 승차 안내</p>
+              <h3>처음 타는 분의 눈높이에서</h3>
+              <p>승차권을 들고 두리번거리는 분께 먼저 행선지를 여쭙니다. 짐을 어디에 싣고 어느 자리로 가시면 되는지, 처음 오신 분도 따라가기 쉽게 안내합니다.</p>
+            </div>
+          </li>
+        </ol>
       </div>
-
-      <ul class="service-values">
-        <li>
-          <img src="img/talent01.png" alt="버스 옆에 서 있는 기사" width="1456" height="816" loading="lazy">
-          <div class="service-value-copy">
-            <span class="service-number">01</span>
-            <h3>신뢰</h3>
-            <p>작은 약속도 소중히 여기며<br> 고객과 동료의 믿음에 답하는 사람</p>
-          </div>
-        </li>
-        <li>
-          <img src="img/talent02.png" alt="출발 전에 차량을 점검하는 기사" width="1456" height="816" loading="lazy">
-          <div class="service-value-copy">
-            <span class="service-number">02</span>
-            <h3>책임감</h3>
-            <p>안전을 최우선으로 생각하고<br> 맡은 일에 끝까지 책임지는 사람</p>
-          </div>
-        </li>
-        <li>
-          <img src="img/business-diligence.jpg" alt="고속버스 좌석을 관리하는 직원" width="1264" height="848" loading="lazy">
-          <div class="service-value-copy">
-            <span class="service-number">03</span>
-            <h3>성실함</h3>
-            <p>보이지 않는 순간에도 기본을 지키며<br> 꾸준히 배우고 성장하는 사람</p>
-          </div>
-        </li>
-        <li>
-          <img src="img/business-customer.jpg" alt="승객을 안내하는 직원" width="1264" height="848" loading="lazy">
-          <div class="service-value-copy">
-            <span class="service-number">04</span>
-            <h3>고객 중심</h3>
-            <p>고객의 입장에서 생각하고<br> 따뜻한 정성으로 함께하는 사람</p>
-          </div>
-        </li>
-      </ul>
     </section>
   </section>
 
@@ -369,28 +382,6 @@
     </div>
   </footer>
 
-  <dialog id="site-menu" class="site-menu" aria-labelledby="site-menu-title">
-    <div class="menu-inner site-wrap">
-      <div class="hero-logo" id="site-menu-title">
-        <span class="sr-only">천일고속 전체 메뉴</span>
-        <img src="img/figma/brand-cheon.svg" alt="" class="brand-cheon">
-        <img src="img/figma/brand-il.svg" alt="" class="brand-il">
-        <img src="img/figma/brand-go.svg" alt="" class="brand-go">
-        <img src="img/figma/brand-sok.svg" alt="" class="brand-sok">
-        <img src="img/figma/brand-seal.svg" alt="" class="brand-seal">
-      </div>
-      <button type="button" class="menu-close" aria-label="전체 메뉴 닫기"></button>
-      <nav aria-label="전체 메뉴">
-        <a href="#quick-services">고객편의 서비스 <span class="link-arrow" aria-hidden="true">↗</span></a>
-        <a href="#news">천일 소식 <span class="link-arrow" aria-hidden="true">↗</span></a>
-        <a href="#history">천일고속 이야기 <span class="link-arrow" aria-hidden="true">↗</span></a>
-        <a href="#business">사업소개 <span class="link-arrow" aria-hidden="true">↗</span></a>
-        <a href="#talent">인재상 <span class="link-arrow" aria-hidden="true">↗</span></a>
-        <a href="#recruit">채용공고 <span class="link-arrow" aria-hidden="true">↗</span></a>
-      </nav>
-    </div>
-  </dialog>
-
-  <script src="js/script.js"></script>
+  <script src="js/script.js?v=20261222"></script>
 </body>
 </html>
