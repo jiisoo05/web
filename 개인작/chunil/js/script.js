@@ -198,3 +198,73 @@ if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: re
     observer.observe(element);
   }
 }
+
+// 주소로 특정 섹션을 열거나 뒤로 돌아왔을 때는 읽던 위치를 유지합니다.
+function playRoadIntro() {
+  const intro = document.querySelector('.road-intro');
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  if (!intro || motion.matches || location.hash || scrollY ||
+      performance.getEntriesByType('navigation')[0]?.type === 'back_forward') return;
+
+  const hero = intro.parentElement;
+  const video = intro.querySelector('video');
+  const button = intro.querySelector('button');
+  const controller = new AbortController();
+  const { signal } = controller;
+  const content = hero.querySelectorAll('.hero-header, .hero-text');
+  let startY;
+  let timer = setTimeout(finish, 2400);
+  hero.classList.add('intro-active');
+
+  function finish() {
+    if (signal.aborted) return;
+    controller.abort();
+    clearTimeout(timer);
+    video.pause();
+    hero.classList.remove('intro-active');
+    content.forEach(el => el.inert = false);
+    if (document.activeElement === button) hero.querySelector('.hero-logo').focus({ preventScroll: true });
+    if (intro.hidden || motion.matches) {
+      intro.remove();
+      return;
+    }
+    intro.inert = true;
+    intro.classList.add('lifting');
+    setTimeout(() => intro.remove(), 620);
+  }
+
+  video.addEventListener('playing', () => {
+    if (scrollY || location.hash || document.activeElement !== document.body) return finish();
+    clearTimeout(timer);
+    timer = setTimeout(finish, 3450);
+    intro.hidden = false;
+    content.forEach(el => el.inert = true);
+  }, { signal, once: true });
+  video.addEventListener('error', finish, { signal });
+  video.addEventListener('ended', finish, { signal });
+  motion.addEventListener('change', finish, { signal });
+  window.addEventListener('scroll', finish, { signal, once: true });
+  window.addEventListener('pagehide', finish, { signal });
+  window.addEventListener('keydown', event => {
+    if (['Escape', 'ArrowDown', 'PageDown', ' '].includes(event.key) && !intro.hidden) {
+      event.preventDefault();
+      finish();
+    } else if (intro.hidden) finish();
+  }, { signal });
+  intro.addEventListener('wheel', event => {
+    if (event.deltaY <= 0 || event.ctrlKey) return;
+    event.preventDefault();
+    finish();
+  }, { passive: false, signal });
+  intro.addEventListener('touchstart', event => {
+    startY = event.touches[0].clientY;
+  }, { passive: true, signal });
+  intro.addEventListener('touchmove', event => {
+    if (event.touches.length === 1 && startY - event.touches[0].clientY > 24) finish();
+  }, { passive: true, signal });
+  button.addEventListener('click', finish, { signal });
+  video.muted = true;
+  video.src = video.dataset.src;
+  video.play().catch(finish);
+}
+playRoadIntro();

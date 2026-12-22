@@ -1228,3 +1228,67 @@ button {
   from { clip-path:inset(0 0 12% 0); }
   to { clip-path:inset(0); }
 }
+
+/* 첫 방문 시 영상 아래의 메인 사진을 한 번만 드러냅니다. */
+.road-intro {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  overflow: hidden;
+  background: #142c39;
+  transition: transform .58s cubic-bezier(.65,0,.22,1);
+  touch-action: pan-x pinch-zoom;
+}
+.road-intro video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 49% 65%;
+}
+.road-intro button {
+  position: absolute;
+  bottom: max(18px, env(safe-area-inset-bottom));
+  left: 50%;
+  transform: translateX(-50%);
+  width: 58px;
+  height: 86px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+.road-intro button::before {
+  content: "";
+  display: block;
+  margin: auto;
+  width: 2px;
+  height: 38px;
+  background: var(--brand);
+}
+.road-intro span {
+  display: grid;
+  place-items: center;
+  margin: auto;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: var(--brand);
+  box-shadow: 0 3px 14px #0003;
+}
+.road-intro span::after {
+  content: "";
+  width: 9px;
+  height: 9px;
+  border: solid #182735;
+  border-width: 0 2px 2px 0;
+  transform: translateY(-2px) rotate(45deg);
+}
+.hero.intro-active :is(.hero-visual, .hero-text *) {
+  animation-play-state: paused;
+}
+.road-intro.lifting { transform: translateY(-100%); }
+.road-intro.lifting button { transform: translate(-50%, 22px); transition: transform .16s; }
+@media (prefers-reduced-motion: reduce) {
+  .road-intro { display: none; }
+}
+.hero.intro-active .hero-text { visibility: hidden; }

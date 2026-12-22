@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>천일고속</title>
-  <link rel="stylesheet" href="css/style.css?v=20261222-hero">
+  <link rel="stylesheet" href="css/style.css?v=20261222-intro">
 </head>
 
 <body>
@@ -13,6 +13,12 @@
   <main id="top">
     <!-- 메인 비주얼 -->
     <section class="hero" aria-labelledby="hero-title">
+      <div class="road-intro" hidden>
+        <video muted playsinline preload="none" aria-hidden="true" data-src="video/express.mp4"></video>
+        <button type="button" aria-label="인트로 건너뛰고 메인 보기">
+          <span aria-hidden="true"></span>
+        </button>
+      </div>
       <div class="hero-visual" aria-hidden="true">
         <img src="img/figma/hero.webp" alt="" class="hero-layer" width="1456" height="816" fetchpriority="high">
       </div>
@@ -381,6 +387,6 @@
     </div>
   </footer>
 
-  <script src="js/script.js?v=20261222"></script>
+  <script src="js/script.js?v=20261222-intro"></script>
 </body>
 </html>
