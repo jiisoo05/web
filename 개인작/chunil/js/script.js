@@ -204,7 +204,10 @@ function playRoadIntro() {
   const intro = document.querySelector('.road-intro');
   const motion = matchMedia('(prefers-reduced-motion: reduce)');
   if (!intro || motion.matches || location.hash || scrollY ||
-      performance.getEntriesByType('navigation')[0]?.type === 'back_forward') return;
+      performance.getEntriesByType('navigation')[0]?.type === 'back_forward') {
+    intro?.remove();
+    return;
+  }
 
   const hero = intro.parentElement;
   const video = intro.querySelector('video');
@@ -220,23 +223,39 @@ function playRoadIntro() {
     if (signal.aborted) return;
     controller.abort();
     clearTimeout(timer);
-    video.pause();
     hero.classList.remove('intro-active');
     content.forEach(el => el.inert = false);
     if (document.activeElement === button) hero.querySelector('.hero-logo').focus({ preventScroll: true });
     if (intro.hidden || motion.matches) {
+      video.pause();
       intro.remove();
       return;
     }
     intro.inert = true;
-    intro.classList.add('lifting');
-    setTimeout(() => intro.remove(), 620);
+    // 화면을 덮는 곡선의 중간 지점에서만 영상과 사진을 교체합니다.
+    hero.classList.add('intro-release');
+    const sweep = hero.querySelector('.road-sweep');
+    const holdWheel = event => {
+      if (!event.ctrlKey && event.deltaY > 0) event.preventDefault();
+    };
+    hero.addEventListener('wheel', holdWheel, { passive: false });
+    function cleanup() {
+      hero.removeEventListener('wheel', holdWheel);
+      video.pause();
+      intro.remove();
+      sweep.remove();
+    }
+    const fallback = setTimeout(cleanup, 1120);
+    sweep.addEventListener('animationend', () => {
+      clearTimeout(fallback);
+      cleanup();
+    }, { once: true });
   }
 
   video.addEventListener('playing', () => {
     if (scrollY || location.hash || document.activeElement !== document.body) return finish();
     clearTimeout(timer);
-    timer = setTimeout(finish, 3450);
+    timer = setTimeout(finish, 3040);
     intro.hidden = false;
     content.forEach(el => el.inert = true);
   }, { signal, once: true });
