@@ -69,7 +69,8 @@ button {
 .hero {
   position: relative;
   isolation: isolate;
-  min-height: clamp(570px, 50vw, 960px);
+  min-height: 100vh;
+  min-height: 100dvh;
   overflow: hidden;
   color: #fff;
   background: var(--dark);
@@ -86,14 +87,13 @@ button {
 }
 
 .hero-layer {
-  top: -2.71%;
-  width: 102.71%;
-  height: 102.71%;
+  inset: 0;
+  width: 100%;
+  height: 100%;
   object-fit: cover;
+  /* 세로 화면에서도 버스 앞부분이 보이도록 초점을 맞춥니다. */
+  object-position: 36% 65%;
 }
-
-.hero-layer-back { left: -4.11%; }
-.hero-layer-front { left: 2.45%; }
 
 .hero-header {
   display: flex;
@@ -1097,11 +1097,8 @@ button {
 
 @media (max-width: 620px) {
   body { --site-gutter: 20px; }
-  .hero { min-height: 590px; }
   .hero-header { min-height: 75px; }
   .hero-logo { transform: scale(.72); transform-origin: left center; height: 73px; }
-  .hero-layer-back { display: none; }
-  .hero-layer-front { width: 100%; height: 100%; inset: 0; object-position: 48% center; }
   .hero-visual::after { position: absolute; content: ''; inset: 0; background: linear-gradient(180deg, rgb(0 0 0 / 42%), transparent 78%); }
   .hero-text h1 { margin-left: -3px; }
   .quick-item { min-height: 168px; }
