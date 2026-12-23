@@ -186,7 +186,24 @@ if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: re
     }
   }, { rootMargin: '0px 0px -5% 0px' });
 
+  const groups = [
+    ['.history-text', ':scope > *'],
+    ['.service-title', 'p, h2, .service-more'],
+    ['.service-parcel-copy', ':scope > *'],
+    ['.service-info', 'h3, p'],
+    ['.service-talent-heading', ':scope > *'],
+    ['.service-value-copy', ':scope > *']
+  ];
+  for (const [section, lines] of groups) {
+    for (const group of document.querySelectorAll(section)) {
+      group.querySelectorAll(lines).forEach((line, index) => {
+        line.classList.add('journey-copy');
+        line.style.setProperty('--line-delay', (index * 115) + 'ms');
+      });
+    }
+  }
   const targets = [
+    '.journey-copy', '.history-frame', '#quick-title',
     '.quick-item', '.news h2', '.news-list li', '.history-title',
     '.service-photo', '.service-values li',
     '#recruit-title', '.recruit-lead > div', '.recruit-action',

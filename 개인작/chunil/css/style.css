@@ -482,6 +482,7 @@ button {
 }
 
 .history-frame { overflow: hidden; }
+@supports (overflow: clip) { .history-frame, .history-window { overflow: clip; } }
 .history-photo img {
   width: 100%;
 }
@@ -656,6 +657,7 @@ button {
 
 .service-photo {
   overflow: hidden;
+  overflow: clip;
 }
 
 .service-photo img,
@@ -1290,3 +1292,36 @@ button {
   }
 }
 @keyframes road-fallback { to { visibility: hidden; } }
+
+/* 여정에 맞춰 사진을 열고 문구를 순서대로 보여 줍니다. */
+@media screen and (prefers-reduced-motion: no-preference) {
+  .history-frame.in-view, .service-photo.in-view, .service-values li.in-view img {
+    animation: journey-open 1.12s cubic-bezier(.2,.76,.22,1) backwards;
+  }
+  .service-values li.in-view, .service-values li.in-view .service-value-copy {
+    animation: none;
+  }
+  .journey-copy.in-view:not(:focus-within) {
+    animation: journey-line .82s cubic-bezier(.2,.74,.2,1) var(--line-delay,0s) backwards;
+  }
+  .journey-copy.in-view:focus-within { animation: none; }
+  @supports (animation-timeline: view()) {
+    .service-photo.in-view img, .history-frame img:not(.slide-in img, .slide-out img) {
+      animation: journey-depth linear both;
+      animation-timeline: view();
+      animation-range: entry 0% exit 100%;
+    }
+  }
+}
+@keyframes journey-open {
+  from { clip-path: inset(100% 0 0); }
+  to { clip-path: inset(0); }
+}
+@keyframes journey-line {
+  from { opacity: 0; translate: 0 30px; clip-path: inset(0 0 95%); }
+  to { opacity: 1; translate: 0 0; clip-path: inset(0 0 0); }
+}
+@keyframes journey-depth {
+  from { scale: 1.13; translate: 0 -5%; }
+  to { scale: 1.13; translate: 0 5%; }
+}
