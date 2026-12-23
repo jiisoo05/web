@@ -1,0 +1,125 @@
+{
+  "id": 1381,
+  "slug": "soldier-0-anby",
+  "nameKo": "0호·엔비",
+  "nameFullKo": "0호·엔비",
+  "sourcePage": "https://zzz.gachabase.net/agents/1381/soldier-0-anby/release/3.4.0/21075041?lang=ko",
+  "assets": {
+    "portrait": "zzz/characters/1381-soldier-0-anby/portrait.webp",
+    "splash": "zzz/characters/1381-soldier-0-anby/splash.webp"
+  },
+  "skillTypes": [
+    {
+      "typeId": 0,
+      "typeKo": "일반 공격",
+      "moves": [
+        {
+          "nameKo": "일반 공격: 꿰뚫는 전격",
+          "id": 138100002
+        }
+      ],
+      "image": "zzz/characters/1381-soldier-0-anby/skills/0.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 1,
+      "typeKo": "특수 스킬",
+      "moves": [
+        {
+          "nameKo": "특수 스킬: 별빛 천둥",
+          "id": 138100003
+        },
+        {
+          "nameKo": "특수 스킬: 푸른빛",
+          "id": 138100004
+        },
+        {
+          "nameKo": "특수 스킬: 뇌극",
+          "id": 138100005
+        },
+        {
+          "nameKo": "특수 스킬: 푸른빛·임계",
+          "id": 138100006
+        },
+        {
+          "nameKo": "강화 특수 스킬: 하늘을 가르는 번개",
+          "id": 138100007
+        }
+      ],
+      "image": "zzz/characters/1381-soldier-0-anby/skills/1.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 2,
+      "typeKo": "회피",
+      "moves": [
+        {
+          "nameKo": "회피: 섬전",
+          "id": 138100008
+        },
+        {
+          "nameKo": "대시 공격: 단류",
+          "id": 138100009
+        },
+        {
+          "nameKo": "회피 반격: 접지 회격",
+          "id": 138100011
+        }
+      ],
+      "image": "zzz/characters/1381-soldier-0-anby/skills/2.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 3,
+      "typeKo": "콤보 스킬",
+      "moves": [
+        {
+          "nameKo": "콤보 스킬: 치닫는 낙뢰",
+          "id": 138100012
+        },
+        {
+          "nameKo": "궁극기: 창공을 베는 전광",
+          "id": 138100013
+        }
+      ],
+      "image": "zzz/characters/1381-soldier-0-anby/skills/3.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 6,
+      "typeKo": "지원 스킬",
+      "moves": [
+        {
+          "nameKo": "빠른 지원: 운간 방전",
+          "id": 138100016
+        },
+        {
+          "nameKo": "패링 지원: 역극성 반격",
+          "id": 138100017
+        },
+        {
+          "nameKo": "지원 돌격: 벽력 돌진",
+          "id": 138100018
+        }
+      ],
+      "image": "zzz/characters/1381-soldier-0-anby/skills/6.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 5,
+      "typeKo": "핵심 스킬",
+      "moves": [
+        {
+          "nameKo": "핵심 패시브: 전위차",
+          "id": null
+        },
+        {
+          "nameKo": "추가 능력: 유전분극",
+          "id": null
+        }
+      ],
+      "image": "zzz/characters/1381-soldier-0-anby/skills/5.webp",
+      "iconScope": "shared-skill-type"
+    }
+  ]
+}

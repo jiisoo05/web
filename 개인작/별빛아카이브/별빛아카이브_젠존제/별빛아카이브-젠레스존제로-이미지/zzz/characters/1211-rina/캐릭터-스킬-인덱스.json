@@ -1,0 +1,125 @@
+{
+  "id": 1211,
+  "slug": "rina",
+  "nameKo": "리나",
+  "nameFullKo": "알렉산드리나 세바스티안",
+  "sourcePage": "https://zzz.gachabase.net/agents/1211/rina/release/3.4.0/21075041?lang=ko",
+  "assets": {
+    "portrait": "zzz/characters/1211-rina/portrait.webp",
+    "splash": "zzz/characters/1211-rina/splash.webp"
+  },
+  "skillTypes": [
+    {
+      "typeId": 0,
+      "typeKo": "일반 공격",
+      "moves": [
+        {
+          "nameKo": "일반 공격: 바보 때리기",
+          "id": 121100001
+        },
+        {
+          "nameKo": "일반 공격: 바보 쫓아내기",
+          "id": 121100002
+        },
+        {
+          "nameKo": "일반 공격: 아침 청소",
+          "id": 121100015
+        },
+        {
+          "nameKo": "일반 공격: 저녁 청소",
+          "id": 121100016
+        }
+      ],
+      "image": "zzz/characters/1211-rina/skills/0.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 1,
+      "typeKo": "특수 스킬",
+      "moves": [
+        {
+          "nameKo": "특수 스킬: 바보 묵사발 만들기",
+          "id": 121100003
+        },
+        {
+          "nameKo": "강화 특수 스킬: 바보가 사라지는 마법",
+          "id": 121100004
+        }
+      ],
+      "image": "zzz/characters/1211-rina/skills/1.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 2,
+      "typeKo": "회피",
+      "moves": [
+        {
+          "nameKo": "회피: 치맛자락 정리",
+          "id": 121100005
+        },
+        {
+          "nameKo": "대시 공격: 깜짝 서프라이즈",
+          "id": 121100006
+        },
+        {
+          "nameKo": "회피 반격: 「Bangboo」 회생",
+          "id": 121100007
+        }
+      ],
+      "image": "zzz/characters/1211-rina/skills/2.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 3,
+      "typeKo": "콤보 스킬",
+      "moves": [
+        {
+          "nameKo": "콤보 스킬: 시종의 수칙",
+          "id": 121100008
+        },
+        {
+          "nameKo": "궁극기: 여왕의 시종들",
+          "id": 121100009
+        }
+      ],
+      "image": "zzz/characters/1211-rina/skills/3.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 6,
+      "typeKo": "지원 스킬",
+      "moves": [
+        {
+          "nameKo": "빠른 지원: 두 박자의 알망드",
+          "id": 121100012
+        },
+        {
+          "nameKo": "회피 지원: 세 박자의 쿠랑트",
+          "id": 121100013
+        },
+        {
+          "nameKo": "지원 돌격: 네 박자의 가보트",
+          "id": 121100014
+        }
+      ],
+      "image": "zzz/characters/1211-rina/skills/6.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 5,
+      "typeKo": "핵심 스킬",
+      "moves": [
+        {
+          "nameKo": "핵심 패시브: 미니 파괴 파트너",
+          "id": null
+        },
+        {
+          "nameKo": "추가 능력: 완벽한 무도회",
+          "id": null
+        }
+      ],
+      "image": "zzz/characters/1211-rina/skills/5.webp",
+      "iconScope": "shared-skill-type"
+    }
+  ]
+}

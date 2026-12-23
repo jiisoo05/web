@@ -1,0 +1,12 @@
+.archive-review { margin: .8rem 0 1rem; color: inherit; border: 1px solid color-mix(in srgb, currentColor 19%, transparent); border-radius: 12px; text-align: left; }
+.archive-review > summary { padding: .75rem 1rem; font-weight: 650; cursor: pointer; line-height: 1.55; }
+.archive-review > summary:focus-visible, .archive-review-links a:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+.archive-review-body { padding: 0 1rem .9rem; font-size: 1rem; line-height: 1.65; overflow-wrap: anywhere; }
+.archive-review-body p { margin: .25rem 0 .65rem; }
+.archive-evidence-legend { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem; margin: .9rem 0; }
+.archive-evidence-legend dt { font-weight: 700; }
+.archive-evidence-legend dd { margin: .18rem 0 0; }
+.archive-review-links { display: flex; flex-wrap: wrap; gap: .55rem 1rem; }
+.archive-review-links a { color: inherit; text-decoration: underline; text-underline-offset: .18em; }
+.archive-source-state { margin: .2rem 0 .65rem; }
+@media(max-width:600px) { .archive-evidence-legend { grid-template-columns: 1fr; gap: .65rem; } }

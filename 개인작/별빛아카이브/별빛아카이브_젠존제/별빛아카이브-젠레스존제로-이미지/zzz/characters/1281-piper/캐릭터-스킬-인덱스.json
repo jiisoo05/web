@@ -1,0 +1,121 @@
+{
+  "id": 1281,
+  "slug": "piper",
+  "nameKo": "파이퍼",
+  "nameFullKo": "파이퍼 휠",
+  "sourcePage": "https://zzz.gachabase.net/agents/1281/piper/release/3.4.0/21075041?lang=ko",
+  "assets": {
+    "portrait": "zzz/characters/1281-piper/portrait.webp",
+    "splash": "zzz/characters/1281-piper/splash.webp"
+  },
+  "skillTypes": [
+    {
+      "typeId": 0,
+      "typeKo": "일반 공격",
+      "moves": [
+        {
+          "nameKo": "일반 공격: 운전 준비",
+          "id": 128100001
+        }
+      ],
+      "image": "zzz/characters/1281-piper/skills/0.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 1,
+      "typeKo": "특수 스킬",
+      "moves": [
+        {
+          "nameKo": "특수 스킬: 타이어 스핀",
+          "id": 128100002
+        },
+        {
+          "nameKo": "특수 스킬: 아주 무거워",
+          "id": 128100003
+        },
+        {
+          "nameKo": "강화 특수 스킬: 엔진 스핀",
+          "id": 128100004
+        },
+        {
+          "nameKo": "강화 특수 스킬: 아주아주 무거워",
+          "id": 128100005
+        }
+      ],
+      "image": "zzz/characters/1281-piper/skills/1.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 2,
+      "typeKo": "회피",
+      "moves": [
+        {
+          "nameKo": "회피: 핸드 브레이크 드리프트",
+          "id": 128100006
+        },
+        {
+          "nameKo": "대시 공격: 가속 페달",
+          "id": 128100007
+        },
+        {
+          "nameKo": "회피 반격: 파워 드리프트",
+          "id": 128100008
+        }
+      ],
+      "image": "zzz/characters/1281-piper/skills/2.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 3,
+      "typeKo": "콤보 스킬",
+      "moves": [
+        {
+          "nameKo": "콤보 스킬: 안전벨트는 필수",
+          "id": 128100009
+        },
+        {
+          "nameKo": "궁극기: 꽉~ 잡아~",
+          "id": 128100010
+        }
+      ],
+      "image": "zzz/characters/1281-piper/skills/3.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 6,
+      "typeKo": "지원 스킬",
+      "moves": [
+        {
+          "nameKo": "빠른 지원: 탭 브레이크",
+          "id": 128100012
+        },
+        {
+          "nameKo": "패링 지원: 급브레이크",
+          "id": 128100013
+        },
+        {
+          "nameKo": "지원 돌격: 코너 추월",
+          "id": 128100014
+        }
+      ],
+      "image": "zzz/characters/1281-piper/skills/6.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 5,
+      "typeKo": "핵심 스킬",
+      "moves": [
+        {
+          "nameKo": "핵심 패시브: 파워 차지",
+          "id": null
+        },
+        {
+          "nameKo": "추가 능력: 함께 질주하자",
+          "id": null
+        }
+      ],
+      "image": "zzz/characters/1281-piper/skills/5.webp",
+      "iconScope": "shared-skill-type"
+    }
+  ]
+}

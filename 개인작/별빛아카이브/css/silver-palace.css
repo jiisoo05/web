@@ -1,0 +1,135 @@
+/* Silver Palace uses the Archive's existing theme tokens and card rhythm. */
+.game-selector {grid-template-columns:repeat(5,minmax(0,1fr))}
+@media(max-width:820px){.game-selector{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:570px){.game-selector{grid-template-columns:repeat(2,minmax(0,1fr))}.game-tab[data-game="실버 팰리스"]{grid-column:1/-1}}
+#silverPalacePanel[hidden],#tier-overview-section[hidden],#full-tier-section[hidden]{display:none!important}
+#silverPalacePanel{color:var(--text)}
+#silverPalacePanel :is(h3,h4,h5,p){margin:0}
+#silverPalacePanel h3{font-size:clamp(1.35rem,4vw,2.2rem)}
+#silverPalacePanel h4{font-size:1.26rem}
+#silverPalacePanel h5{font-size:1rem;line-height:1.45}
+#silverPalacePanel .sp-muted{color:var(--text-sub,var(--text));opacity:.9;margin-top:.5rem}
+#silverPalacePanel a{color:var(--blue-dark);text-decoration:underline;text-underline-offset:.2em}
+#silverPalacePanel :is(a,button):focus-visible{outline:2px solid var(--blue-dark);outline-offset:3px}
+#silverPalacePanel [id]{scroll-margin-top:100px}
+.sp-cover{min-height:235px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;overflow:hidden;border:1px solid var(--border);border-radius:20px;background:var(--card-soft);margin-bottom:16px}
+.sp-cover img{grid-area:1/2;width:100%;height:100%;object-fit:cover;object-position:center}
+.sp-cover-text{grid-area:1/1;padding:clamp(20px,4vw,42px)}
+.sp-cover-text ul{display:flex;gap:12px 20px;flex-wrap:wrap;padding:0;list-style:none;margin:16px 0 0}
+.sp-cover-text h2{margin:4px 0 10px}
+.sp-box{padding:clamp(14px,2vw,22px);border:1px solid var(--border);background:var(--card-soft);border-radius:16px;margin-top:16px;min-width:0}
+.sp-group,.sp-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px}
+.sp-tile{min-width:0;display:flex;flex-wrap:wrap;align-content:flex-start;align-items:flex-start;gap:10px;background:var(--white);border:1px solid var(--border);border-radius:12px;padding:12px}
+.sp-tile:has(> img) > div:not(.sp-slots){flex:1;min-width:120px}
+.sp-tile img{width:56px;height:64px;object-fit:contain;flex:none}
+.sp-tile.sp-skill img{width:44px;height:44px;border-radius:8px;background:var(--blue-pale)}
+.sp-tile.sp-party img{width:56px;height:56px;object-fit:cover;border-radius:9px}
+.sp-tile p,.sp-cover-text p,.sp-profile p,.sp-steps li{font-size:.94rem;line-height:1.65}
+#silverPalacePanel .sp-tag{font-size:.86rem;font-weight:800;color:var(--blue-dark)}
+.sp-characters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:14px}
+.sp-character{color:var(--text);background:var(--white);border:1px solid var(--border);border-radius:12px;cursor:pointer;min-width:0;padding:10px;display:grid;gap:4px;justify-items:center}
+.sp-character[aria-pressed="true"]{background:var(--blue-light);border-color:var(--hover-border);box-shadow:inset 0 0 0 1px var(--hover-border)}
+.sp-character span,.sp-character strong{text-align:center;overflow-wrap:anywhere}
+.sp-character img{width:min(100%,90px);aspect-ratio:1;object-fit:cover;border-radius:10px}
+.sp-profile{display:grid;grid-template-columns:100px minmax(0,1fr);align-items:center;gap:16px}
+.sp-profile img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:12px}
+#silverPalacePanel .sp-reward{margin-top:8px;color:var(--blue-dark)}
+.sp-detail{scroll-margin-top:90px}
+.sp-jump,.sp-sources,.sp-alternates{display:flex;gap:12px;flex-wrap:wrap;margin:12px 0 0}
+.sp-jump a{border:1px solid var(--border);background:var(--white);border-radius:999px;padding:6px 12px}
+.sp-alternates>span{display:flex;align-items:center;gap:6px;border:1px solid var(--border);border-radius:8px;padding:5px 9px}
+.sp-alternates img{width:32px;height:32px;object-fit:cover;border-radius:5px}
+.sp-steps{padding-left:1.5rem}
+.sp-steps li+li{margin-top:6px}
+#silverPalacePanel .sp-subheading{margin-top:18px}
+.sp-slots{width:100%;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}
+.sp-slots span{display:grid;justify-items:center;text-align:center;background:var(--card-soft);border-radius:6px;padding:5px 2px}
+.sp-slots span img{width:36px;height:36px}
+.sp-slots small{font-size:.72rem}
+.sp-materials{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));list-style:none;padding:0;gap:8px;margin-top:12px}
+.sp-materials li{padding:10px;border:1px solid var(--border);border-radius:10px;background:var(--white);display:grid;gap:4px;justify-items:center;text-align:center;align-content:start;font-size:.87rem}
+.sp-materials img{width:42px;height:42px;object-fit:contain}
+.sp-materials small{font-size:.78rem}
+@media(max-width:650px){
+ .sp-cover{grid-template-columns:1fr}.sp-cover img{grid-area:1/1;aspect-ratio:2;max-height:220px}.sp-cover-text{grid-area:2/1}
+ .sp-grid,.sp-group{grid-template-columns:1fr}.sp-materials{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .sp-profile{grid-template-columns:66px minmax(0,1fr);align-items:start;gap:12px}.sp-character{padding:8px 5px}
+}
+
+/* The game's metallic wordmark needs a dark tile in both themes. */
+:root .game-tab[data-game="실버 팰리스"] .sp-logo-frame {
+  background:#202934;
+  border-color:#546372;
+  overflow:hidden;
+}
+:root .game-tab[data-game="실버 팰리스"] .sp-logo-frame img {
+  display:block;
+  width:calc(100% - 4px);
+  height:calc(100% - 4px);
+  object-fit:contain;
+}
+
+/* The original art is tall; square cards should frame the head, not the waist. */
+.sp-character img,.sp-profile img,.sp-tile.sp-party img,.sp-alternates img {
+  object-fit:cover;
+  object-position:center 0%;
+  background:var(--blue-pale);
+}
+.sp-character img[src$="/p9.webp"],.sp-profile img[src$="/p9.webp"],
+.sp-tile.sp-party img[src$="/p9.webp"],.sp-alternates img[src$="/p9.webp"] {
+  object-position:center 20%;
+}
+.sp-character img[src$="/p4.webp"],.sp-profile img[src$="/p4.webp"],
+.sp-tile.sp-party img[src$="/p4.webp"],.sp-alternates img[src$="/p4.webp"] {
+  object-position:center 9%;
+}
+
+.sp-route{display:flex;align-items:center;flex-wrap:wrap;gap:4px 6px;font-size:.87rem;line-height:1.55}
+#silverPalacePanel .sp-tile>.sp-route{width:100%;margin-top:4px}
+.sp-route-step,.sp-route-label{display:inline-block;border-radius:6px;padding:2px 6px}
+.sp-route-step{background:var(--blue-pale);color:var(--text)}
+.sp-route-label{font-weight:750;color:var(--blue-dark)}
+.sp-route-divider{opacity:.7}
+.sp-farm-card{min-width:0;border:1px solid var(--border);background:var(--white);border-radius:10px;padding:12px}
+#silverPalacePanel .sp-farm-card h5{margin:0 0 6px}
+.sp-ui>summary{font-size:1.15rem;font-weight:800;cursor:pointer}
+.sp-ui-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0}
+.sp-ui-shot{margin:0;min-width:0;border:1px solid var(--border);background:var(--white);border-radius:10px;overflow:hidden}
+.sp-ui-shot a{display:block;background:#141c2a}
+.sp-ui-shot img{display:block;width:100%;aspect-ratio:16/9;object-fit:contain}
+.sp-ui-shot figcaption{padding:12px}
+#silverPalacePanel .sp-ui-shot p{margin-top:4px;font-size:.9rem;line-height:1.65}
+@media(max-width:820px){.sp-ui-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:550px){.sp-ui-grid{grid-template-columns:1fr}}
+
+.sp-route-step,.sp-title-icon{display:inline-flex;align-items:center;gap:6px;max-width:100%}
+.sp-route-step img,.sp-title-icon img{width:24px;height:24px;object-fit:contain;border-radius:4px;flex:none}
+.sp-icon-legend{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.sp-icon-legend .sp-route-step{padding:6px 9px;min-height:41px}
+.sp-icon-legend img{width:30px;height:30px}
+.sp-route .sp-route-step img{min-width:22px;max-width:24px;max-height:24px}
+
+.sp-roster-tools{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-top:14px}
+.sp-roster-tools input{max-width:260px;min-width:130px}
+.sp-rarity-picker{display:flex;gap:6px}
+.sp-rarity-picker button{color:var(--text);background:var(--white);border:1px solid var(--border);border-radius:999px;padding:8px 14px;cursor:pointer}
+.sp-rarity-picker button[aria-pressed="true"]{background:var(--blue-light);border-color:var(--hover-border)}
+.sp-character[hidden]{display:none}
+.sp-character[data-rarity="5"] .sp-rarity{color:#a16a16}
+.sp-character[data-rarity="4"] .sp-rarity{color:#7847ac}
+:root[data-theme=dark] .sp-character[data-rarity="5"] .sp-rarity{color:#ffd48a}
+:root[data-theme=dark] .sp-character[data-rarity="4"] .sp-rarity{color:#d4afff}
+.sp-characters{grid-template-columns:repeat(5,minmax(0,1fr))}
+@media(max-width:680px){.sp-characters{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+.sp-upcoming-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0}
+.sp-upcoming-card{display:grid;grid-template-columns:100px 1fr;align-items:center;gap:14px;background:var(--white);border:1px solid var(--border);border-radius:12px;overflow:hidden;min-height:126px;padding:7px 12px 7px 7px}
+.sp-upcoming-image{display:block;height:112px;background:var(--blue-pale);border-radius:9px;overflow:hidden}
+.sp-upcoming-image img{width:100%;height:100%;object-fit:cover;object-position:center 8%}
+.sp-upcoming-card[data-upcoming="red-rose"] .sp-upcoming-image img{object-position:center 19%}
+#silverPalacePanel .sp-upcoming-source{font-size:.86rem;margin-top:5px}
+@media(max-width:580px){.sp-upcoming-grid{grid-template-columns:1fr}}
+.sp-profile.sp-profile-duo{grid-template-columns:minmax(94px,164px) minmax(0,1fr)}
+.sp-profile-portraits{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;align-self:start}
+.sp-profile-portraits a{display:block}
+@media(max-width:560px){.sp-profile.sp-profile-duo{grid-template-columns:92px minmax(0,1fr)}}

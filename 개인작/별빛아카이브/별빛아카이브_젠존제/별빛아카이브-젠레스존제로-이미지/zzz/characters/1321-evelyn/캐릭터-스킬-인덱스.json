@@ -1,0 +1,133 @@
+{
+  "id": 1321,
+  "slug": "evelyn",
+  "nameKo": "이블린",
+  "nameFullKo": "이블린 슈발리에",
+  "sourcePage": "https://zzz.gachabase.net/agents/1321/evelyn/release/3.4.0/21075041?lang=ko",
+  "assets": {
+    "portrait": "zzz/characters/1321-evelyn/portrait.webp",
+    "splash": "zzz/characters/1321-evelyn/splash.webp"
+  },
+  "skillTypes": [
+    {
+      "typeId": 0,
+      "typeKo": "일반 공격",
+      "moves": [
+        {
+          "nameKo": "일반 공격: 끊어내는 현",
+          "id": 132100001
+        },
+        {
+          "nameKo": "패시브: 포박",
+          "id": 132100002
+        },
+        {
+          "nameKo": "일반 공격: 교살식·Ⅰ형",
+          "id": 132100003
+        },
+        {
+          "nameKo": "일반 공격: 교살식·Ⅱ형",
+          "id": 132100004
+        }
+      ],
+      "image": "zzz/characters/1321-evelyn/skills/0.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 1,
+      "typeKo": "특수 스킬",
+      "moves": [
+        {
+          "nameKo": "특수 스킬: 고정 포지션",
+          "id": 132100005
+        },
+        {
+          "nameKo": "특수 스킬: 속박식·Ⅰ형",
+          "id": 132100006
+        },
+        {
+          "nameKo": "강화 특수 스킬: 속박식·최종형",
+          "id": 132100007
+        }
+      ],
+      "image": "zzz/characters/1321-evelyn/skills/1.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 2,
+      "typeKo": "회피",
+      "moves": [
+        {
+          "nameKo": "회피: 아크 스텝",
+          "id": 132100008
+        },
+        {
+          "nameKo": "대시 공격: 잠행 습격",
+          "id": 132100009
+        },
+        {
+          "nameKo": "회피 반격: 올가미 반격",
+          "id": 132100010
+        }
+      ],
+      "image": "zzz/characters/1321-evelyn/skills/2.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 3,
+      "typeKo": "콤보 스킬",
+      "moves": [
+        {
+          "nameKo": "콤보 스킬: 달빛타래·올가미",
+          "id": 132100011
+        },
+        {
+          "nameKo": "궁극기: 달빛타래·현의 울림",
+          "id": 132100012
+        },
+        {
+          "nameKo": "궁극기: 달빛타래·현의 그림자",
+          "id": 132100013
+        }
+      ],
+      "image": "zzz/characters/1321-evelyn/skills/3.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 6,
+      "typeKo": "지원 스킬",
+      "moves": [
+        {
+          "nameKo": "빠른 지원: 뜨거운 칼날",
+          "id": 132100015
+        },
+        {
+          "nameKo": "패링 지원: 고요한 엄호",
+          "id": 132100016
+        },
+        {
+          "nameKo": "지원 돌격: 궤적 교란",
+          "id": 132100017
+        }
+      ],
+      "image": "zzz/characters/1321-evelyn/skills/6.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 5,
+      "typeKo": "핵심 스킬",
+      "moves": [
+        {
+          "nameKo": "핵심 패시브: 얽매는 줄",
+          "id": null
+        },
+        {
+          "nameKo": "추가 능력: 잠습 포인트",
+          "id": null
+        }
+      ],
+      "image": "zzz/characters/1321-evelyn/skills/5.webp",
+      "iconScope": "shared-skill-type"
+    }
+  ]
+}

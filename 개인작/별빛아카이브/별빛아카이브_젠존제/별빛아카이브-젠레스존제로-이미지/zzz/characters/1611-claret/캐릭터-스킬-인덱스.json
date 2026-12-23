@@ -1,0 +1,145 @@
+{
+  "id": 1611,
+  "slug": "claret",
+  "nameKo": "클라렛",
+  "nameFullKo": "클라렛 플린트",
+  "sourcePage": "https://zzz.gachabase.net/agents/1611/claret/release/3.4.0/21075041?lang=ko",
+  "assets": {
+    "portrait": "zzz/characters/1611-claret/portrait.webp",
+    "splash": "zzz/characters/1611-claret/splash.webp"
+  },
+  "skillTypes": [
+    {
+      "typeId": 0,
+      "typeKo": "일반 공격",
+      "moves": [
+        {
+          "nameKo": "일반 공격: 피의 단조·4식",
+          "id": 161100001
+        },
+        {
+          "nameKo": "일반 공격: 피의 맹세·단조의 별",
+          "id": 161100002
+        },
+        {
+          "nameKo": "일반 공격: 피의 맹세·도끼의 처단",
+          "id": 161100003
+        }
+      ],
+      "image": "zzz/characters/1611-claret/skills/0.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 1,
+      "typeKo": "특수 스킬",
+      "moves": [
+        {
+          "nameKo": "특수 스킬: 포르셀룸의 첫음",
+          "id": 161100004
+        },
+        {
+          "nameKo": "강화 특수 스킬: 피의 맹세·단조비술",
+          "id": 161100005
+        },
+        {
+          "nameKo": "특수 스킬: 피의 맹세·금과 철",
+          "id": 161100006
+        },
+        {
+          "nameKo": "특수 스킬: 피의 맹세·묻힌 피",
+          "id": 161100007
+        }
+      ],
+      "image": "zzz/characters/1611-claret/skills/1.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 2,
+      "typeKo": "회피",
+      "moves": [
+        {
+          "nameKo": "회피: 야간 시야",
+          "id": 161100008
+        },
+        {
+          "nameKo": "대시 공격: 담금질",
+          "id": 161100009
+        },
+        {
+          "nameKo": "회피 반격: 되받는 칼날",
+          "id": 161100010
+        },
+        {
+          "nameKo": "회피 반격: 피의 맹세·되받는 칼날",
+          "id": 161100011
+        }
+      ],
+      "image": "zzz/characters/1611-claret/skills/2.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 3,
+      "typeKo": "콤보 스킬",
+      "moves": [
+        {
+          "nameKo": "콤보 스킬: 피의 맹세·혈맥의 공명",
+          "id": 161100012
+        },
+        {
+          "nameKo": "궁극기: 피의 맹세·수천 번의 재련",
+          "id": 161100013
+        }
+      ],
+      "image": "zzz/characters/1611-claret/skills/3.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 6,
+      "typeKo": "지원 스킬",
+      "moves": [
+        {
+          "nameKo": "빠른 지원: 액월의 재림",
+          "id": 161100015
+        },
+        {
+          "nameKo": "빠른 지원: 피의 맹세·액월의 재림",
+          "id": 161100016
+        },
+        {
+          "nameKo": "패링 지원: 불굴의 노심",
+          "id": 161100017
+        },
+        {
+          "nameKo": "지원 돌격: 피의 맹세·무구한 칼날",
+          "id": 161100018
+        },
+        {
+          "nameKo": "반격 지원: 꿋꿋한 쇠붙이",
+          "id": 161100019
+        },
+        {
+          "nameKo": "지원 돌격: 피의 맹세·단조의 형태",
+          "id": 161100020
+        }
+      ],
+      "image": "zzz/characters/1611-claret/skills/6.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 5,
+      "typeKo": "핵심 스킬",
+      "moves": [
+        {
+          "nameKo": "핵심 패시브: 창백한 피의 연회",
+          "id": null
+        },
+        {
+          "nameKo": "추가 능력: 혈맥 계승",
+          "id": null
+        }
+      ],
+      "image": "zzz/characters/1611-claret/skills/5.webp",
+      "iconScope": "shared-skill-type"
+    }
+  ]
+}

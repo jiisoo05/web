@@ -1,0 +1,121 @@
+{
+  "id": 1271,
+  "slug": "seth",
+  "nameKo": "세스",
+  "nameFullKo": "세스 로웰",
+  "sourcePage": "https://zzz.gachabase.net/agents/1271/seth/release/3.4.0/21075041?lang=ko",
+  "assets": {
+    "portrait": "zzz/characters/1271-seth/portrait.webp",
+    "splash": "zzz/characters/1271-seth/splash.webp"
+  },
+  "skillTypes": [
+    {
+      "typeId": 0,
+      "typeKo": "일반 공격",
+      "moves": [
+        {
+          "nameKo": "일반 공격: 뇌정 참격",
+          "id": 127100001
+        },
+        {
+          "nameKo": "일반 공격: 뇌정 참격-감전",
+          "id": 127100002
+        }
+      ],
+      "image": "zzz/characters/1271-seth/skills/0.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 1,
+      "typeKo": "특수 스킬",
+      "moves": [
+        {
+          "nameKo": "특수 스킬: 전광 방패 돌격",
+          "id": 127100004
+        },
+        {
+          "nameKo": "강화 특수 스킬: 전광 방패 돌격-고압",
+          "id": 127100005
+        }
+      ],
+      "image": "zzz/characters/1271-seth/skills/1.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 2,
+      "typeKo": "회피",
+      "moves": [
+        {
+          "nameKo": "회피: 장애물 회피",
+          "id": 127100006
+        },
+        {
+          "nameKo": "대시 공격: 전광 기습",
+          "id": 127100007
+        },
+        {
+          "nameKo": "회피 반격: 전진을 위한 후퇴",
+          "id": 127100008
+        }
+      ],
+      "image": "zzz/characters/1271-seth/skills/2.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 3,
+      "typeKo": "콤보 스킬",
+      "moves": [
+        {
+          "nameKo": "콤보 스킬: 최종 제재",
+          "id": 127100009
+        },
+        {
+          "nameKo": "궁극기: 정의는 반드시 승리한다",
+          "id": 127100010
+        }
+      ],
+      "image": "zzz/characters/1271-seth/skills/3.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 6,
+      "typeKo": "지원 스킬",
+      "moves": [
+        {
+          "nameKo": "빠른 지원: 무력 지원",
+          "id": 127100012
+        },
+        {
+          "nameKo": "패링 지원: 뇌음 방패",
+          "id": 127100013
+        },
+        {
+          "nameKo": "지원 돌격: 치안 판결",
+          "id": 127100014
+        },
+        {
+          "nameKo": "반격 지원: 우렁찬 폭동 진압",
+          "id": 127100020
+        }
+      ],
+      "image": "zzz/characters/1271-seth/skills/6.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 5,
+      "typeKo": "핵심 스킬",
+      "moves": [
+        {
+          "nameKo": "핵심 패시브: 수호자",
+          "id": null
+        },
+        {
+          "nameKo": "추가 능력: 왕성한 기합",
+          "id": null
+        }
+      ],
+      "image": "zzz/characters/1271-seth/skills/5.webp",
+      "iconScope": "shared-skill-type"
+    }
+  ]
+}

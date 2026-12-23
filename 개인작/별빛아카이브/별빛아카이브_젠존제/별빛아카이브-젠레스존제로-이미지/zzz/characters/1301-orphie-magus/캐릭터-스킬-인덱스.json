@@ -1,0 +1,129 @@
+{
+  "id": 1301,
+  "slug": "orphie-magus",
+  "nameKo": "오피&「도깨비불」",
+  "nameFullKo": "오피 마그누손 & 「도깨비불」",
+  "sourcePage": "https://zzz.gachabase.net/agents/1301/orphie-magus/release/3.4.0/21075041?lang=ko",
+  "assets": {
+    "portrait": "zzz/characters/1301-orphie-magus/portrait.webp",
+    "splash": "zzz/characters/1301-orphie-magus/splash.webp"
+  },
+  "skillTypes": [
+    {
+      "typeId": 0,
+      "typeKo": "일반 공격",
+      "moves": [
+        {
+          "nameKo": "일반 공격: 고압 화기",
+          "id": 130100001
+        }
+      ],
+      "image": "zzz/characters/1301-orphie-magus/skills/0.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 1,
+      "typeKo": "특수 스킬",
+      "moves": [
+        {
+          "nameKo": "특수 스킬: 뜨거운 피의 범람",
+          "id": 130100002
+        },
+        {
+          "nameKo": "특수 스킬: 부식의 섬광",
+          "id": 130100003
+        },
+        {
+          "nameKo": "강화 특수 스킬: 발밑 조심",
+          "id": 130100004
+        },
+        {
+          "nameKo": "강화 특수 스킬: 적홍의 소용돌이",
+          "id": 130100005
+        },
+        {
+          "nameKo": "강화 특수 스킬: 응축된 열에너지",
+          "id": 130100006
+        },
+        {
+          "nameKo": "강화 특수 스킬: 열화 분출",
+          "id": 130100007
+        }
+      ],
+      "image": "zzz/characters/1301-orphie-magus/skills/1.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 2,
+      "typeKo": "회피",
+      "moves": [
+        {
+          "nameKo": "회피: 일렁이는 불빛",
+          "id": 130100008
+        },
+        {
+          "nameKo": "대시 공격: 기습 명령",
+          "id": 130100009
+        },
+        {
+          "nameKo": "회피 반격: 반격의 기회",
+          "id": 130100010
+        }
+      ],
+      "image": "zzz/characters/1301-orphie-magus/skills/2.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 3,
+      "typeKo": "콤보 스킬",
+      "moves": [
+        {
+          "nameKo": "콤보 스킬: 과열된 총열",
+          "id": 130100011
+        },
+        {
+          "nameKo": "궁극기: 화염과 함께 춤을",
+          "id": 130100012
+        }
+      ],
+      "image": "zzz/characters/1301-orphie-magus/skills/3.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 6,
+      "typeKo": "지원 스킬",
+      "moves": [
+        {
+          "nameKo": "빠른 지원: 그을린 참격",
+          "id": 130100014
+        },
+        {
+          "nameKo": "패링 지원: 작열하는 총검",
+          "id": 130100015
+        },
+        {
+          "nameKo": "지원 돌격: 끓어오르는 관통",
+          "id": 130100016
+        }
+      ],
+      "image": "zzz/characters/1301-orphie-magus/skills/6.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 5,
+      "typeKo": "핵심 스킬",
+      "moves": [
+        {
+          "nameKo": "핵심 패시브: 바람과 불을 거느린 자",
+          "id": null
+        },
+        {
+          "nameKo": "추가 능력: 용광로가 빚어낸 것",
+          "id": null
+        }
+      ],
+      "image": "zzz/characters/1301-orphie-magus/skills/5.webp",
+      "iconScope": "shared-skill-type"
+    }
+  ]
+}

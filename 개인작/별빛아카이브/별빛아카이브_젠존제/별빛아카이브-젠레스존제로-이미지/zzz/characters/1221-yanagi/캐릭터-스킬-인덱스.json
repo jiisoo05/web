@@ -1,0 +1,113 @@
+{
+  "id": 1221,
+  "slug": "yanagi",
+  "nameKo": "야나기",
+  "nameFullKo": "츠키시로 야나기",
+  "sourcePage": "https://zzz.gachabase.net/agents/1221/yanagi/release/3.4.0/21075041?lang=ko",
+  "assets": {
+    "portrait": "zzz/characters/1221-yanagi/portrait.webp",
+    "splash": "zzz/characters/1221-yanagi/splash.webp"
+  },
+  "skillTypes": [
+    {
+      "typeId": 0,
+      "typeKo": "일반 공격",
+      "moves": [
+        {
+          "nameKo": "일반 공격: 달의 신에게 바치는 가무",
+          "id": 122100001
+        }
+      ],
+      "image": "zzz/characters/1221-yanagi/skills/0.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 1,
+      "typeKo": "특수 스킬",
+      "moves": [
+        {
+          "nameKo": "특수 스킬: 변천",
+          "id": 122100002
+        },
+        {
+          "nameKo": "강화 특수 스킬: 달빛의 변천",
+          "id": 122100003
+        }
+      ],
+      "image": "zzz/characters/1221-yanagi/skills/1.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 2,
+      "typeKo": "회피",
+      "moves": [
+        {
+          "nameKo": "회피: 흐르는 안개",
+          "id": 122100004
+        },
+        {
+          "nameKo": "대시 공격: 스침",
+          "id": 122100005
+        },
+        {
+          "nameKo": "회피 반격: 신속한 반격",
+          "id": 122100006
+        }
+      ],
+      "image": "zzz/characters/1221-yanagi/skills/2.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 3,
+      "typeKo": "콤보 스킬",
+      "moves": [
+        {
+          "nameKo": "콤보 스킬: 별과 달과 함께",
+          "id": 122100007
+        },
+        {
+          "nameKo": "궁극기: 번쩍이는 번개의 그림자",
+          "id": 122100008
+        }
+      ],
+      "image": "zzz/characters/1221-yanagi/skills/3.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 6,
+      "typeKo": "지원 스킬",
+      "moves": [
+        {
+          "nameKo": "빠른 지원: 우아한 참격",
+          "id": 122100010
+        },
+        {
+          "nameKo": "패링 지원: 달빛 반격",
+          "id": 122100011
+        },
+        {
+          "nameKo": "지원 돌격: 흩날리는 칼",
+          "id": 122100012
+        }
+      ],
+      "image": "zzz/characters/1221-yanagi/skills/6.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 5,
+      "typeKo": "핵심 스킬",
+      "moves": [
+        {
+          "nameKo": "핵심 패시브: 월식",
+          "id": null
+        },
+        {
+          "nameKo": "추가 능력: 달의 위상",
+          "id": null
+        }
+      ],
+      "image": "zzz/characters/1221-yanagi/skills/5.webp",
+      "iconScope": "shared-skill-type"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "id": 1541,
+  "slug": "promeia",
+  "nameKo": "프로미아",
+  "nameFullKo": "프로미아",
+  "sourcePage": "https://zzz.gachabase.net/agents/1541/promeia/release/3.4.0/21075041?lang=ko",
+  "assets": {
+    "portrait": "zzz/characters/1541-promeia/portrait.webp",
+    "splash": "zzz/characters/1541-promeia/splash.webp"
+  },
+  "skillTypes": [
+    {
+      "typeId": 0,
+      "typeKo": "일반 공격",
+      "moves": [
+        {
+          "nameKo": "일반 공격: 편봉",
+          "id": 154100001
+        },
+        {
+          "nameKo": "일반 공격: 선회하는 칼날",
+          "id": 154100002
+        },
+        {
+          "nameKo": "족쇄 사면",
+          "id": 154100003
+        }
+      ],
+      "image": "zzz/characters/1541-promeia/skills/0.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 1,
+      "typeKo": "특수 스킬",
+      "moves": [
+        {
+          "nameKo": "특수 스킬: 처형식·냉혹한 섬광",
+          "id": 154100004
+        },
+        {
+          "nameKo": "강화 특수 스킬: 처형식·숨 막히는 서릿길",
+          "id": 154100005
+        },
+        {
+          "nameKo": "강화 특수 스킬: 처형식·은신",
+          "id": 154100006
+        },
+        {
+          "nameKo": "특수 스킬: 처형식·떨어지는 서리",
+          "id": 154100007
+        },
+        {
+          "nameKo": "특수 스킬: 처형식·쌓이는 서리",
+          "id": 154100008
+        },
+        {
+          "nameKo": "강화 특수 스킬: 처형식·단행",
+          "id": 154100009
+        }
+      ],
+      "image": "zzz/characters/1541-promeia/skills/1.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 2,
+      "typeKo": "회피",
+      "moves": [
+        {
+          "nameKo": "회피: 흩날리는 걸음",
+          "id": 154100010
+        },
+        {
+          "nameKo": "대시 공격: 냉혹한 사자",
+          "id": 154100011
+        },
+        {
+          "nameKo": "회피 반격: 날아오르는 박쥐",
+          "id": 154100012
+        }
+      ],
+      "image": "zzz/characters/1541-promeia/skills/2.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 3,
+      "typeKo": "콤보 스킬",
+      "moves": [
+        {
+          "nameKo": "콤보 스킬: 매달린 청산",
+          "id": 154100013
+        },
+        {
+          "nameKo": "궁극기: 사무치는 형벌",
+          "id": 154100014
+        }
+      ],
+      "image": "zzz/characters/1541-promeia/skills/3.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 6,
+      "typeKo": "지원 스킬",
+      "moves": [
+        {
+          "nameKo": "빠른 지원: 기습의 칼날",
+          "id": 154100016
+        },
+        {
+          "nameKo": "패링 지원: 금지령",
+          "id": 154100017
+        },
+        {
+          "nameKo": "지원 돌격: 요격의 칼날",
+          "id": 154100018
+        }
+      ],
+      "image": "zzz/characters/1541-promeia/skills/6.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 5,
+      "typeKo": "핵심 스킬",
+      "moves": [
+        {
+          "nameKo": "핵심 패시브: 불을 훔치는 자",
+          "id": null
+        },
+        {
+          "nameKo": "추가 능력: 얼음을 삼키는 마음",
+          "id": null
+        }
+      ],
+      "image": "zzz/characters/1541-promeia/skills/5.webp",
+      "iconScope": "shared-skill-type"
+    }
+  ]
+}

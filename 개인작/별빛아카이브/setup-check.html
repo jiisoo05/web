@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="별빛 아카이브 다섯 게임의 캐릭터 세팅을 점검하고 최근 결과를 저장하세요.">
+  <link rel="canonical" href="https://byeolbit-archive.babble-05.chatgpt.site/setup-check.html">
+  <title>내 세팅 점검 | 별빛 아카이브</title>
+  <link rel="stylesheet" href="./css/starlight.css?v=20261223-rail-rarity">
+  <link rel="stylesheet" href="./css/setup-check.css?v=5">
+  <script>
+    try { document.documentElement.dataset.theme = localStorage.getItem("starlight-theme") === "dark" ? "dark" : "light"; }
+    catch (error) { document.documentElement.dataset.theme = "light"; }
+  </script>
+  <script src="./setup-check.js?v=20261223-rail-rarity" defer></script>
+</head>
+<body class="setup-check-page">
+  <header class="header">
+    <div class="container header-inner">
+      <a href="./" class="logo">
+        <span class="logo-symbol" aria-hidden="true">✦</span>
+        <span class="logo-name">별빛 아카이브</span>
+      </a>
+      <a class="setup-check-entry" id="setup-archive" href="./">아카이브로 돌아가기</a>
+    </div>
+  </header>
+
+  <main class="setup-shell">
+    <div class="setup-intro">
+      <p class="setup-eyebrow">별빛 아카이브 도구</p>
+      <h1>내 세팅 점검</h1>
+      <p>지금 세팅이 어떤 조건을 채웠고, 다음에 뭘 올리면 좋을지 확인해 보세요.</p>
+    </div>
+    <section class="setup-card setup-picker" aria-labelledby="setup-picker-title">
+      <h2 id="setup-picker-title">캐릭터 선택</h2>
+      <div class="setup-pickers">
+        <label for="setup-game">게임
+          <select id="setup-game" disabled></select>
+        </label>
+        <label for="setup-search">이름 검색
+          <input type="search" id="setup-search" placeholder="캐릭터 이름" autocomplete="off" disabled>
+        </label>
+        <label for="setup-name">캐릭터
+          <select id="setup-name" disabled></select>
+        </label>
+      </div>
+      <p id="setup-load" class="setup-hint" role="status">캐릭터 목록을 불러오는 중이에요.</p>
+    </section>
+    <section class="setup-card" id="setup-stat-card" aria-labelledby="setup-character" hidden>
+      <div class="setup-profile">
+        <img id="setup-portrait" alt="" width="64" height="64" hidden>
+        <div>
+          <p class="setup-eyebrow" id="setup-character-meta"></p>
+          <h2 id="setup-character"></h2>
+          <p class="setup-hint" id="setup-character-role"></p>
+        </div>
+      </div>
+      <p class="setup-hint" id="stat-context">아는 수치만 입력해도 돼요. 파티 버프가 들어간 상태와 전투 전 수치를 섞지 마세요.</p>
+      <p class="setup-preview" id="setup-preview" hidden>출시 전 자료예요. 지금은 입력값을 기록하고 공개된 공략 기준만 참고할 수 있어요.</p>
+      <form id="setup-form" aria-describedby="stat-context">
+        <div class="setup-fields" id="setup-fields"></div>
+        <details id="setup-goal-box" class="setup-explainer">
+          <summary>목표 설정</summary>
+          <p id="setup-goal-help">공략에 수치가 있는 항목은 권장 범위의 시작값을 사용해요. 파티나 장비에 맞게 목표를 직접 입력할 수 있어요. 기준이 없는 항목은 평가에서 제외해요.</p>
+          <div id="setup-goals" class="setup-fields"></div>
+        </details>
+        <div class="setup-actions">
+          <button class="setup-submit" type="submit">점검하고 저장</button>
+          <button class="setup-example" id="setup-example" type="button" hidden>예시로 보기</button>
+        </div>
+        <p id="setup-form-message" class="setup-hint" role="status"></p>
+      </form>
+    </section>
+    <section class="setup-card setup-result" id="setup-result" aria-labelledby="setup-result-title" aria-live="polite" tabindex="-1" hidden>
+      <p class="setup-eyebrow">점검 결과</p>
+      <div id="setup-assessment"></div>
+      <h2 id="setup-result-title"></h2>
+      <p id="setup-next"></p>
+      <dl id="setup-breakdown"></dl>
+      <details class="setup-explainer" id="setup-criteria">
+        <summary>등급 계산 기준</summary>
+        <p>현재 수치를 목표로 나눈 비율을 항목별로 최대 100%까지 반영하고, 평균의 소수점은 버려요. 다른 유저의 평균이나 실제 전투력 순위와는 달라요.</p>
+        <p>S 100% · A 90~99% · B 75~89% · C 75% 미만</p>
+        <p>현재 수치와 목표가 모두 있는 항목만 평가해요. %p는 두 퍼센트 수치의 차이예요.</p>
+      </details>
+      <details id="setup-reference-box" class="setup-explainer" hidden>
+        <summary>공략 기준과 비교</summary>
+        <dl id="setup-reference-results"></dl>
+      </details>
+    </section>
+    <details class="setup-explainer" id="setup-guide" hidden>
+      <summary>선택한 캐릭터의 육성 기준</summary>
+      <dl id="setup-guide-content"></dl>
+      <a id="setup-guide-source" target="_blank" rel="noopener" hidden>공략 참고 출처</a>
+    </details>
+    <details class="setup-explainer" id="setup-gear-panel" hidden>
+      <summary>추천 동기·장비·깨달음</summary>
+      <div id="setup-gear-content"></div>
+    </details>
+    <section class="setup-card" aria-labelledby="setup-history-title">
+      <h2 id="setup-history-title">최근 점검 <span class="setup-optional" id="setup-history-count">0 / 5</span></h2>
+      <p class="setup-hint" id="setup-history-message">저장한 캐릭터가 아직 없어요.</p>
+      <ul class="setup-history" id="setup-history"></ul>
+      <p class="setup-privacy">같은 캐릭터는 마지막 점검만 남겨요. 최근 5개는 이 브라우저에만 저장돼요.</p>
+    </section>
+  </main>
+</body>
+</html>

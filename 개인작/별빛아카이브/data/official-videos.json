@@ -1,0 +1,105 @@
+{
+  "스타레일": {
+    "channel": "UCH33CJMcI0XZUpIhWRHiUuw",
+    "redeemUrl": "https://hsr.hoyoverse.com/gift",
+    "broadcast": {
+      "id": "icurj1hV2gA",
+      "title": "4.8 버전 「필름에서 온 여행객」 프리뷰 스페셜 프로그램",
+      "startsAt": "2026-12-11T20:30:00+09:00",
+      "expiresAt": "2026-12-14T01:00:00+09:00",
+      "codes": [
+        "HT4DV8SBYFTB",
+        "7SLDDQTSZESF",
+        "4A5DU8BBHXT3"
+      ],
+      "source": "https://www.hoyolab.com/article/47758481"
+    },
+    "latest": {
+      "id": "czjuznKbCNE",
+      "title": "〈붕괴: 스타레일〉 × 〈젠레스 존 제로〉 콜라보 PV——「연극의 왕」",
+      "publishedAt": "2026-12-20T04:00:27+00:00",
+      "short": false
+    }
+  },
+  "원신": {
+    "channel": "UCcum1rCJ5GJeQ_xv0xrohqg",
+    "redeemUrl": "https://genshin.hoyoverse.com/gift",
+    "broadcast": {
+      "id": "Txo97chYKFU",
+      "title": "7.3 버전 특별 방송",
+      "startsAt": "2026-12-04T21:00:00+09:00",
+      "expiresAt": "2026-12-07T13:00:00+09:00",
+      "codes": [],
+      "source": "https://www.youtube.com/watch?v=Txo97chYKFU"
+    },
+    "latest": {
+      "id": "Lalbs5x1JR4",
+      "title": "원신 | 캐릭터 트레일러-「다니카: 춤추는 닻」",
+      "publishedAt": "2026-12-15T04:00:03+00:00",
+      "short": false
+    }
+  },
+  "명조": {
+    "channel": "UCKuq0c-RXYaulECSuu5hFug",
+    "redeemInstructions": "게임 내 설정에서 리딤코드를 입력할 수 있어요.",
+    "broadcast": {
+      "id": "YyHHxH4TY3c",
+      "title": "4.0 버전 프리뷰 특별 방송",
+      "startsAt": "2026-12-11T20:00:00+09:00",
+      "expiresAt": "2026-12-14T01:00:00+09:00",
+      "codes": [
+        "NEWFEDERATION",
+        "CHAPTEROFTHEYEAR",
+        "MECHREADY"
+      ],
+      "source": "https://x.com/WW_KR_Official/status/2131373637282480366"
+    },
+    "latest": {
+      "id": "ACgNBd8Xlqo",
+      "title": "『명조:워더링 웨이브』 4.0 버전 오프닝 애니메이션 | 녹슨 뼈의 장송곡",
+      "publishedAt": "2026-12-22T04:00:04+00:00",
+      "short": false
+    }
+  },
+  "젠레스 존 제로": {
+    "channel": "UCmry1hfaRHI_iTfxUMhC8mA",
+    "redeemUrl": "https://zenless.hoyoverse.com/redemption",
+    "broadcast": {
+      "id": "A9v-nLGi_Xc",
+      "title": "3.4 버전 「긴 나날의 끝자락」 특별 방송",
+      "startsAt": "2026-11-20T19:30:00+09:00",
+      "expiresAt": "2026-11-23T01:00:00+09:00",
+      "codes": [
+        "SUNCHASER"
+      ],
+      "source": "https://zenless.hoyoverse.com/ko-kr/news/167399"
+    },
+    "latest": {
+      "id": "bnXPNlGFSJs",
+      "title": "아스트라 야오 EP 「십만 번의 고동」 | 젠레스 존 제로",
+      "publishedAt": "2026-12-19T04:00:00+00:00",
+      "short": false
+    }
+  },
+  "실버 팰리스": {
+    "channel": "UC2_90rY9bL2-aAK1Ttox6Pw",
+    "latest": {
+      "id": "E9fQ7elLJ_4",
+      "title": "실버 팰리스丨「실버니아로의 귀환」AGF 2026 한눈에 돌아보는 탐정 수첩",
+      "publishedAt": "2026-12-19T10:00:00+00:00",
+      "short": false
+    },
+    "redeemUrl": "https://silverpalace.elementagames.com/special/gift/",
+    "redeemInstructions": "리액터 결정 1,600개(10회 뽑기 분량), 온스 30,000개와 육성 재료를 받을 수 있어요.",
+    "broadcast": {
+      "id": "HzGn6Ywz0Sk",
+      "title": "실버 팰리스 공식 출시 특별 방송",
+      "startsAt": "2026-12-05T20:00:00+09:00",
+      "expiresAt": "2026-12-22T00:59:00+09:00",
+      "codes": [
+        "SILVERPALACE1214"
+      ],
+      "source": "https://www.silverpalacebuild.com/images/articles/launch-livestream-recap-legion/silver-palace-redemption-code-silverpalace1214-slide.webp"
+    }
+  }
+}

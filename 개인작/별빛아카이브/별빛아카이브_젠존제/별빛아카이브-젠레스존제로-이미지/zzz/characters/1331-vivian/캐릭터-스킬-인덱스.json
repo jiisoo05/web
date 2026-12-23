@@ -1,0 +1,137 @@
+{
+  "id": 1331,
+  "slug": "vivian",
+  "nameKo": "비비안",
+  "nameFullKo": "비비안 밴시",
+  "sourcePage": "https://zzz.gachabase.net/agents/1331/vivian/release/3.4.0/21075041?lang=ko",
+  "assets": {
+    "portrait": "zzz/characters/1331-vivian/portrait.webp",
+    "splash": "zzz/characters/1331-vivian/splash.webp"
+  },
+  "skillTypes": [
+    {
+      "typeId": 0,
+      "typeKo": "일반 공격",
+      "moves": [
+        {
+          "nameKo": "일반 공격: 깃털의 쓸림",
+          "id": 133100001
+        },
+        {
+          "nameKo": "일반 공격: 숙녀의 예법·스텝",
+          "id": 133100002
+        },
+        {
+          "nameKo": "일반 공격: 떠오르는 치맛자락·낙하",
+          "id": 133100004
+        },
+        {
+          "nameKo": "일반 공격: 흩날리는 깃과 꽃",
+          "id": 133100005
+        }
+      ],
+      "image": "zzz/characters/1331-vivian/skills/0.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 1,
+      "typeKo": "특수 스킬",
+      "moves": [
+        {
+          "nameKo": "특수 스킬: 은빛 날개의 노래",
+          "id": 133100006
+        },
+        {
+          "nameKo": "강화 특수 스킬: 제비꽃의 애도",
+          "id": 133100007
+        },
+        {
+          "nameKo": "강화 특수 스킬: 떠오르는 치맛자락·낙하 습격",
+          "id": 133100008
+        },
+        {
+          "nameKo": "강화 특수 스킬: 숙녀의 예법·우아한 선회",
+          "id": 133100009
+        }
+      ],
+      "image": "zzz/characters/1331-vivian/skills/1.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 2,
+      "typeKo": "회피",
+      "moves": [
+        {
+          "nameKo": "회피: 흐르는 빛",
+          "id": 133100010
+        },
+        {
+          "nameKo": "대시 공격: 은빛 가시의 무곡",
+          "id": 133100011
+        },
+        {
+          "nameKo": "회피 반격: 깃날의 반동",
+          "id": 133100012
+        },
+        {
+          "nameKo": "회피: 숙녀의 걸음",
+          "id": 133100013
+        }
+      ],
+      "image": "zzz/characters/1331-vivian/skills/2.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 3,
+      "typeKo": "콤보 스킬",
+      "moves": [
+        {
+          "nameKo": "콤보 스킬: 별과 깃털의 화음",
+          "id": 133100014
+        },
+        {
+          "nameKo": "궁극기: 비조의 송가",
+          "id": 133100015
+        }
+      ],
+      "image": "zzz/characters/1331-vivian/skills/3.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 6,
+      "typeKo": "지원 스킬",
+      "moves": [
+        {
+          "nameKo": "빠른 지원: 매서운 깃털의 수호",
+          "id": 133100018
+        },
+        {
+          "nameKo": "패링 지원: 은빛 양산 행진",
+          "id": 133100019
+        },
+        {
+          "nameKo": "지원 돌격: 심판의 깃날",
+          "id": 133100020
+        }
+      ],
+      "image": "zzz/characters/1331-vivian/skills/6.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 5,
+      "typeKo": "핵심 스킬",
+      "moves": [
+        {
+          "nameKo": "핵심 패시브: 운명의 비가",
+          "id": null
+        },
+        {
+          "nameKo": "추가 능력: 예언의 눈물",
+          "id": null
+        }
+      ],
+      "image": "zzz/characters/1331-vivian/skills/5.webp",
+      "iconScope": "shared-skill-type"
+    }
+  ]
+}

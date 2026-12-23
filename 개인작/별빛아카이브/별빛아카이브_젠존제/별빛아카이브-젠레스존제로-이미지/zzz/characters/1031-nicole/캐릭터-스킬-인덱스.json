@@ -1,0 +1,117 @@
+{
+  "id": 1031,
+  "slug": "nicole",
+  "nameKo": "니콜",
+  "nameFullKo": "니콜 데마라",
+  "sourcePage": "https://zzz.gachabase.net/agents/1031/nicole/release/3.4.0/21075041?lang=ko",
+  "assets": {
+    "portrait": "zzz/characters/1031-nicole/portrait.webp",
+    "splash": "zzz/characters/1031-nicole/splash.webp"
+  },
+  "skillTypes": [
+    {
+      "typeId": 0,
+      "typeKo": "일반 공격",
+      "moves": [
+        {
+          "nameKo": "일반 공격: 교활한 토끼 연타",
+          "id": 103100001
+        },
+        {
+          "nameKo": "일반 공격: 내 맘대로",
+          "id": 103100002
+        }
+      ],
+      "image": "zzz/characters/1031-nicole/skills/0.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 1,
+      "typeKo": "특수 스킬",
+      "moves": [
+        {
+          "nameKo": "특수 스킬: 사탕발림 포탄",
+          "id": 103100003
+        },
+        {
+          "nameKo": "강화 특수 스킬: 빵빵한 사탕발림 포탄",
+          "id": 103100004
+        }
+      ],
+      "image": "zzz/characters/1031-nicole/skills/1.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 2,
+      "typeKo": "회피",
+      "moves": [
+        {
+          "nameKo": "회피: 달아나는 토끼",
+          "id": 103100005
+        },
+        {
+          "nameKo": "대시 공격: 깜짝 언박싱",
+          "id": 103100006
+        },
+        {
+          "nameKo": "회피 반격: 견제 포격",
+          "id": 103100007
+        }
+      ],
+      "image": "zzz/characters/1031-nicole/skills/2.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 3,
+      "typeKo": "콤보 스킬",
+      "moves": [
+        {
+          "nameKo": "콤보 스킬: 고가 에테르 폭탄",
+          "id": 103100008
+        },
+        {
+          "nameKo": "궁극기: 특제 에테르 유탄",
+          "id": 103100009
+        }
+      ],
+      "image": "zzz/characters/1031-nicole/skills/3.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 6,
+      "typeKo": "지원 스킬",
+      "moves": [
+        {
+          "nameKo": "빠른 지원: 응급 포격",
+          "id": 103100011
+        },
+        {
+          "nameKo": "패링 지원: 교활한 토끼 출동!",
+          "id": 103100012
+        },
+        {
+          "nameKo": "지원 돌격: 기회다",
+          "id": 103100013
+        }
+      ],
+      "image": "zzz/characters/1031-nicole/skills/6.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 5,
+      "typeKo": "핵심 스킬",
+      "moves": [
+        {
+          "nameKo": "핵심 패시브: 트릭 상자",
+          "id": null
+        },
+        {
+          "nameKo": "추가 능력: 교토삼굴",
+          "id": null
+        }
+      ],
+      "image": "zzz/characters/1031-nicole/skills/5.webp",
+      "iconScope": "shared-skill-type"
+    }
+  ]
+}

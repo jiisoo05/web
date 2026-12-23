@@ -1,0 +1,145 @@
+{
+  "id": 1191,
+  "slug": "ellen",
+  "nameKo": "엘렌",
+  "nameFullKo": "엘렌 조",
+  "sourcePage": "https://zzz.gachabase.net/agents/1191/ellen/release/3.4.0/21075041?lang=ko",
+  "assets": {
+    "portrait": "zzz/characters/1191-ellen/portrait.webp",
+    "splash": "zzz/characters/1191-ellen/splash.webp"
+  },
+  "skillTypes": [
+    {
+      "typeId": 0,
+      "typeKo": "일반 공격",
+      "moves": [
+        {
+          "nameKo": "일반 공격: 이빨 전지법",
+          "id": 119100001
+        },
+        {
+          "nameKo": "일반 공격: 급랭 전지법",
+          "id": 119100002
+        },
+        {
+          "nameKo": "일반 공격: 칼날 파도",
+          "id": 119100003
+        },
+        {
+          "nameKo": "일반 공격: 서리 칼날",
+          "id": 119100004
+        }
+      ],
+      "image": "zzz/characters/1191-ellen/skills/0.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 1,
+      "typeKo": "특수 스킬",
+      "moves": [
+        {
+          "nameKo": "특수 스킬: 꼬리 흔들기",
+          "id": 119100005
+        },
+        {
+          "nameKo": "강화 특수 스킬: 휩쓸기",
+          "id": 119100006
+        },
+        {
+          "nameKo": "강화 특수 스킬: 샤크나미",
+          "id": 119100007
+        }
+      ],
+      "image": "zzz/characters/1191-ellen/skills/1.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 2,
+      "typeKo": "회피",
+      "moves": [
+        {
+          "nameKo": "회피: 소용돌이",
+          "id": 119100008
+        },
+        {
+          "nameKo": "대시: 사냥 순행",
+          "id": 119100009
+        },
+        {
+          "nameKo": "대시 공격: 살얼음 잠습",
+          "id": 119100011
+        },
+        {
+          "nameKo": "급랭",
+          "id": 119100012
+        },
+        {
+          "nameKo": "대시 공격: 성난 파도",
+          "id": 119100013
+        },
+        {
+          "nameKo": "대시 공격: 한파",
+          "id": 119100014
+        },
+        {
+          "nameKo": "회피 반격: 암초",
+          "id": 119100015
+        }
+      ],
+      "image": "zzz/characters/1191-ellen/skills/2.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 3,
+      "typeKo": "콤보 스킬",
+      "moves": [
+        {
+          "nameKo": "콤보 스킬: 눈사태",
+          "id": 119100016
+        },
+        {
+          "nameKo": "궁극기: 영원한 겨울의 향연",
+          "id": 119100017
+        }
+      ],
+      "image": "zzz/characters/1191-ellen/skills/3.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 6,
+      "typeKo": "지원 스킬",
+      "moves": [
+        {
+          "nameKo": "빠른 지원: 상어 경호원",
+          "id": 119100020
+        },
+        {
+          "nameKo": "패링 지원: 맞파도",
+          "id": 119100021
+        },
+        {
+          "nameKo": "지원 돌격: 샤크 크루저",
+          "id": 119100022
+        }
+      ],
+      "image": "zzz/characters/1191-ellen/skills/6.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 5,
+      "typeKo": "핵심 스킬",
+      "moves": [
+        {
+          "nameKo": "핵심 패시브: 날카로운 이빨",
+          "id": null
+        },
+        {
+          "nameKo": "추가 능력: 폭풍 해일",
+          "id": null
+        }
+      ],
+      "image": "zzz/characters/1191-ellen/skills/5.webp",
+      "iconScope": "shared-skill-type"
+    }
+  ]
+}

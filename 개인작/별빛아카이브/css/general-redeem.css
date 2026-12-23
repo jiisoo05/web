@@ -1,0 +1,42 @@
+#general-redeem { padding-block: 0 1.3rem; scroll-margin-top: 5rem; }
+#general-redeem details { background:var(--white); color:var(--text); border:1px solid var(--border); border-radius:1rem; padding:.85rem 1rem; }
+#general-redeem summary { cursor:pointer; color:var(--text); font-weight:800; padding-block:.25rem; }
+#general-redeem a { color:var(--blue-dark); text-decoration:underline; text-underline-offset:.18em; font-size:.875rem; }
+.general-redeem-support { display:flex; gap:.4rem 1rem; flex-wrap:wrap; margin-top:.65rem; }
+.general-redeem-support p,.general-redeem-muted,.general-redeem-status { font-size:.875rem; color:var(--text-sub); }
+.general-redeem-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr)); gap:.65rem; list-style:none; padding:0; margin:.7rem 0 0; }
+.general-redeem-grid li { min-width:0; border:1px solid var(--border); background:var(--card-soft); border-radius:.7rem; padding:.65rem; }
+.general-redeem-grid p { margin:.25rem 0; }
+.general-redeem-code { display:flex; justify-content:space-between; align-items:center; gap:.5rem; }
+.general-redeem-code code { overflow-wrap:anywhere; user-select:all; }
+.general-redeem-code button { flex:none; padding:.35rem .65rem; min-height:2.75rem; border-radius:.45rem; border:1px solid var(--accent-border); background:var(--notice-bg); color:var(--blue-dark); cursor:pointer; font-weight:750; }
+.general-redeem-status:not(:empty) { margin-top:.5rem; }
+
+.archive-reward-items {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,7.5rem),1fr));
+  align-items:stretch;
+  gap:.3rem;
+  padding:0;
+  margin:.45rem 0 .35rem;
+  list-style:none;
+}
+.general-redeem-grid .archive-reward-item,.official-code-list .archive-reward-item {
+  display:grid;
+  grid-template-columns:auto minmax(0,1fr);
+  align-items:center;
+  gap:.3rem;
+  min-height:2.8rem;
+  border:1px solid var(--border);
+  border-radius:.45rem;
+  background:var(--white);
+  padding:.24rem .32rem;
+  margin:0;
+}
+.archive-reward-item img {display:block;width:30px;height:30px;object-fit:contain}
+.archive-reward-item img[hidden] {display:none}
+.general-redeem-grid .archive-reward-item:not(:has(img:not([hidden]))),
+.official-code-list .archive-reward-item:not(:has(img:not([hidden]))) {grid-template-columns:minmax(0,1fr)}
+.archive-reward-label {display:grid;line-height:1.23;min-width:0;font-size:.85rem;overflow-wrap:anywhere}
+.archive-reward-label strong {color:var(--blue-dark);font-variant-numeric:tabular-nums}
+.official-code-list .archive-official-rewards {display:block; margin:0 0 .6rem}

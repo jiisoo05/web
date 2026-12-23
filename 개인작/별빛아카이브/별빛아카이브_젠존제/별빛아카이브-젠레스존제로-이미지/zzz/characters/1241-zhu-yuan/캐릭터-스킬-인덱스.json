@@ -1,0 +1,121 @@
+{
+  "id": 1241,
+  "slug": "zhu-yuan",
+  "nameKo": "주연",
+  "nameFullKo": "주연",
+  "sourcePage": "https://zzz.gachabase.net/agents/1241/zhu-yuan/release/3.4.0/21075041?lang=ko",
+  "assets": {
+    "portrait": "zzz/characters/1241-zhu-yuan/portrait.webp",
+    "splash": "zzz/characters/1241-zhu-yuan/splash.webp"
+  },
+  "skillTypes": [
+    {
+      "typeId": 0,
+      "typeKo": "일반 공격",
+      "moves": [
+        {
+          "nameKo": "일반 공격: 꼼짝 마!",
+          "id": 124100001
+        },
+        {
+          "nameKo": "일반 공격: 저항 금지",
+          "id": 124100002
+        }
+      ],
+      "image": "zzz/characters/1241-zhu-yuan/skills/0.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 1,
+      "typeKo": "특수 스킬",
+      "moves": [
+        {
+          "nameKo": "특수 스킬: 벅샷 사격",
+          "id": 124100003
+        },
+        {
+          "nameKo": "강화 특수 스킬: 벅샷 연사",
+          "id": 124100004
+        }
+      ],
+      "image": "zzz/characters/1241-zhu-yuan/skills/1.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 2,
+      "typeKo": "회피",
+      "moves": [
+        {
+          "nameKo": "회피: 우회",
+          "id": 124100005
+        },
+        {
+          "nameKo": "대시 공격: 화력 기습",
+          "id": 124100006
+        },
+        {
+          "nameKo": "대시 공격: 화력 제압",
+          "id": 124100007
+        },
+        {
+          "nameKo": "회피 반격: 화력 폭발",
+          "id": 124100008
+        }
+      ],
+      "image": "zzz/characters/1241-zhu-yuan/skills/2.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 3,
+      "typeKo": "콤보 스킬",
+      "moves": [
+        {
+          "nameKo": "콤보 스킬: 섬멸 모드",
+          "id": 124100009
+        },
+        {
+          "nameKo": "궁극기: 섬멸 모드 MAX",
+          "id": 124100010
+        }
+      ],
+      "image": "zzz/characters/1241-zhu-yuan/skills/3.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 6,
+      "typeKo": "지원 스킬",
+      "moves": [
+        {
+          "nameKo": "빠른 지원: 엄호 사격",
+          "id": 124100012
+        },
+        {
+          "nameKo": "회피 지원: 경계 지원",
+          "id": 124100013
+        },
+        {
+          "nameKo": "지원 돌격: 정당방위",
+          "id": 124100014
+        }
+      ],
+      "image": "zzz/characters/1241-zhu-yuan/skills/6.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 5,
+      "typeKo": "핵심 스킬",
+      "moves": [
+        {
+          "nameKo": "핵심 패시브: 특수 탄약",
+          "id": null
+        },
+        {
+          "nameKo": "추가 능력: 무장 협력",
+          "id": null
+        }
+      ],
+      "image": "zzz/characters/1241-zhu-yuan/skills/5.webp",
+      "iconScope": "shared-skill-type"
+    }
+  ]
+}

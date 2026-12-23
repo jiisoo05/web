@@ -1,0 +1,133 @@
+{
+  "id": 1551,
+  "slug": "pyrois",
+  "nameKo": "피로이스",
+  "nameFullKo": "피로이스",
+  "sourcePage": "https://zzz.gachabase.net/agents/1551/pyrois/release/3.4.0/21075041?lang=ko",
+  "assets": {
+    "portrait": "zzz/characters/1551-pyrois/portrait.webp",
+    "splash": "zzz/characters/1551-pyrois/splash.webp"
+  },
+  "skillTypes": [
+    {
+      "typeId": 0,
+      "typeKo": "일반 공격",
+      "moves": [
+        {
+          "nameKo": "일반 공격: 여광",
+          "id": 155100001
+        },
+        {
+          "nameKo": "일반 공격: 천광",
+          "id": 155100002
+        }
+      ],
+      "image": "zzz/characters/1551-pyrois/skills/0.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 1,
+      "typeKo": "특수 스킬",
+      "moves": [
+        {
+          "nameKo": "특수 스킬: 석양",
+          "id": 155100003
+        },
+        {
+          "nameKo": "강화 특수 스킬: 햇무리",
+          "id": 155100004
+        },
+        {
+          "nameKo": "특수 스킬: 강습 지침",
+          "id": 155100005
+        }
+      ],
+      "image": "zzz/characters/1551-pyrois/skills/1.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 2,
+      "typeKo": "회피",
+      "moves": [
+        {
+          "nameKo": "회피: 땅거미 질 무렵",
+          "id": 155100006
+        },
+        {
+          "nameKo": "대시 공격: 솟는 해",
+          "id": 155100007
+        },
+        {
+          "nameKo": "회피 반격: 아침놀",
+          "id": 155100008
+        }
+      ],
+      "image": "zzz/characters/1551-pyrois/skills/2.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 3,
+      "typeKo": "콤보 스킬",
+      "moves": [
+        {
+          "nameKo": "콤보 스킬: 행군 의장",
+          "id": 155100009
+        },
+        {
+          "nameKo": "궁극기: 만군주멸",
+          "id": 155100010
+        },
+        {
+          "nameKo": "궁극기: 승리의 길",
+          "id": 155100011
+        },
+        {
+          "nameKo": "궁극기: 자유로운 검",
+          "id": 155100012
+        },
+        {
+          "nameKo": "궁극기: 영원한 유폐",
+          "id": 155100013
+        }
+      ],
+      "image": "zzz/characters/1551-pyrois/skills/3.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 6,
+      "typeKo": "지원 스킬",
+      "moves": [
+        {
+          "nameKo": "빠른 지원: 황혼 금위군",
+          "id": 155100015
+        },
+        {
+          "nameKo": "패링 지원: 강철 괴수",
+          "id": 155100016
+        },
+        {
+          "nameKo": "지원 돌격: 다시 찾은 빛",
+          "id": 155100017
+        }
+      ],
+      "image": "zzz/characters/1551-pyrois/skills/6.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 5,
+      "typeKo": "핵심 스킬",
+      "moves": [
+        {
+          "nameKo": "핵심 패시브: 화려한 전차",
+          "id": null
+        },
+        {
+          "nameKo": "추가 능력: 찬란한 군세",
+          "id": null
+        }
+      ],
+      "image": "zzz/characters/1551-pyrois/skills/5.webp",
+      "iconScope": "shared-skill-type"
+    }
+  ]
+}

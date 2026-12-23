@@ -1,0 +1,125 @@
+{
+  "id": 1501,
+  "slug": "aria",
+  "nameKo": "아리아",
+  "nameFullKo": "아리아",
+  "sourcePage": "https://zzz.gachabase.net/agents/1501/aria/release/3.4.0/21075041?lang=ko",
+  "assets": {
+    "portrait": "zzz/characters/1501-aria/portrait.webp",
+    "splash": "zzz/characters/1501-aria/splash.webp"
+  },
+  "skillTypes": [
+    {
+      "typeId": 0,
+      "typeKo": "일반 공격",
+      "moves": [
+        {
+          "nameKo": "일반 공격: 감미로운 멜로디",
+          "id": 150100001
+        },
+        {
+          "nameKo": "일반 공격: 절대 음감",
+          "id": 150100002
+        }
+      ],
+      "image": "zzz/characters/1501-aria/skills/0.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 1,
+      "typeKo": "특수 스킬",
+      "moves": [
+        {
+          "nameKo": "특수 스킬: 달콤한 일렉트로니카",
+          "id": 150100003
+        },
+        {
+          "nameKo": "특수 스킬: 달콤한 일렉트로니카·얼음 빼고",
+          "id": 150100004
+        },
+        {
+          "nameKo": "강화 특수 스킬: 망상에 빠지다",
+          "id": 150100005
+        },
+        {
+          "nameKo": "강화 특수 스킬: 빛의 속도로 입덕",
+          "id": 150100006
+        }
+      ],
+      "image": "zzz/characters/1501-aria/skills/1.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 2,
+      "typeKo": "회피",
+      "moves": [
+        {
+          "nameKo": "회피: 정확한 박자",
+          "id": 150100007
+        },
+        {
+          "nameKo": "대시 공격: 부드러운 연계",
+          "id": 150100008
+        },
+        {
+          "nameKo": "회피 반격: 매끄러운 변주",
+          "id": 150100009
+        }
+      ],
+      "image": "zzz/characters/1501-aria/skills/2.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 3,
+      "typeKo": "콤보 스킬",
+      "moves": [
+        {
+          "nameKo": "콤보 스킬: 꿈의 콜라보",
+          "id": 150100010
+        },
+        {
+          "nameKo": "궁극기: 에너지 100%",
+          "id": 150100011
+        }
+      ],
+      "image": "zzz/characters/1501-aria/skills/3.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 6,
+      "typeKo": "지원 스킬",
+      "moves": [
+        {
+          "nameKo": "빠른 지원: 조각난 꿈",
+          "id": 150100013
+        },
+        {
+          "nameKo": "패링 지원: 극한의 구원",
+          "id": 150100014
+        },
+        {
+          "nameKo": "지원 돌격: 앙코르 송",
+          "id": 150100015
+        }
+      ],
+      "image": "zzz/characters/1501-aria/skills/6.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 5,
+      "typeKo": "핵심 스킬",
+      "moves": [
+        {
+          "nameKo": "핵심 패시브: 무대를 뒤집는 핵심",
+          "id": null
+        },
+        {
+          "nameKo": "추가 능력: 우리의 무대",
+          "id": null
+        }
+      ],
+      "image": "zzz/characters/1501-aria/skills/5.webp",
+      "iconScope": "shared-skill-type"
+    }
+  ]
+}

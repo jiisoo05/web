@@ -1,0 +1,125 @@
+{
+  "id": 1131,
+  "slug": "soukaku",
+  "nameKo": "소우카쿠",
+  "nameFullKo": "소우카쿠",
+  "sourcePage": "https://zzz.gachabase.net/agents/1131/soukaku/release/3.4.0/21075041?lang=ko",
+  "assets": {
+    "portrait": "zzz/characters/1131-soukaku/portrait.webp",
+    "splash": "zzz/characters/1131-soukaku/splash.webp"
+  },
+  "skillTypes": [
+    {
+      "typeId": 0,
+      "typeKo": "일반 공격",
+      "moves": [
+        {
+          "nameKo": "일반 공격: 모치츠키",
+          "id": 113100001
+        },
+        {
+          "nameKo": "일반 공격: 모치츠키(서리로 물든 깃발)",
+          "id": 113100002
+        }
+      ],
+      "image": "zzz/characters/1131-soukaku/skills/0.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 1,
+      "typeKo": "특수 스킬",
+      "moves": [
+        {
+          "nameKo": "특수 스킬: 도시락 후~ 후~",
+          "id": 113100003
+        },
+        {
+          "nameKo": "강화 특수 스킬: 벌레 쫓기",
+          "id": 113100004
+        },
+        {
+          "nameKo": "특수 스킬: 모두 모여!",
+          "id": 113100005
+        }
+      ],
+      "image": "zzz/characters/1131-soukaku/skills/1.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 2,
+      "typeKo": "회피",
+      "moves": [
+        {
+          "nameKo": "회피: 한입만",
+          "id": 113100006
+        },
+        {
+          "nameKo": "대시 공격: 반띵",
+          "id": 113100007
+        },
+        {
+          "nameKo": "대시 공격: 반띵(서리로 물든 깃발)",
+          "id": 113100008
+        },
+        {
+          "nameKo": "회피 반격: 내 간식이거든!",
+          "id": 113100009
+        }
+      ],
+      "image": "zzz/characters/1131-soukaku/skills/2.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 3,
+      "typeKo": "콤보 스킬",
+      "moves": [
+        {
+          "nameKo": "콤보 스킬: 닭죽탕",
+          "id": 113100010
+        },
+        {
+          "nameKo": "궁극기: 닭죽탕 곱빼기",
+          "id": 113100011
+        }
+      ],
+      "image": "zzz/characters/1131-soukaku/skills/3.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 6,
+      "typeKo": "지원 스킬",
+      "moves": [
+        {
+          "nameKo": "빠른 지원: 2인 세트",
+          "id": 113100013
+        },
+        {
+          "nameKo": "패링 지원: 방어 전술",
+          "id": 113100014
+        },
+        {
+          "nameKo": "지원 돌격: 휘몰아치는 타격",
+          "id": 113100015
+        }
+      ],
+      "image": "zzz/characters/1131-soukaku/skills/6.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 5,
+      "typeKo": "핵심 스킬",
+      "moves": [
+        {
+          "nameKo": "핵심 패시브: 깃발의 격려",
+          "id": null
+        },
+        {
+          "nameKo": "추가 능력: 단체급식 세트",
+          "id": null
+        }
+      ],
+      "image": "zzz/characters/1131-soukaku/skills/5.webp",
+      "iconScope": "shared-skill-type"
+    }
+  ]
+}

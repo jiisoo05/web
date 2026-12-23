@@ -1,0 +1,137 @@
+{
+  "id": 1261,
+  "slug": "jane",
+  "nameKo": "제인",
+  "nameFullKo": "제인 도",
+  "sourcePage": "https://zzz.gachabase.net/agents/1261/jane/release/3.4.0/21075041?lang=ko",
+  "assets": {
+    "portrait": "zzz/characters/1261-jane/portrait.webp",
+    "splash": "zzz/characters/1261-jane/splash.webp"
+  },
+  "skillTypes": [
+    {
+      "typeId": 0,
+      "typeKo": "일반 공격",
+      "moves": [
+        {
+          "nameKo": "일반 공격: 춤추는 칼날",
+          "id": 126100002
+        },
+        {
+          "nameKo": "열광",
+          "id": 126100003
+        },
+        {
+          "nameKo": "일반 공격: 살코 점프",
+          "id": 126100005
+        }
+      ],
+      "image": "zzz/characters/1261-jane/skills/0.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 1,
+      "typeKo": "특수 스킬",
+      "moves": [
+        {
+          "nameKo": "특수 스킬: 공중 도약",
+          "id": 126100006
+        },
+        {
+          "nameKo": "강화 특수 스킬: 공중 도약-휩쓸기",
+          "id": 126100008
+        },
+        {
+          "nameKo": "강화 특수 스킬: 공중 도약-강습",
+          "id": 126100009
+        }
+      ],
+      "image": "zzz/characters/1261-jane/skills/1.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 2,
+      "typeKo": "회피",
+      "moves": [
+        {
+          "nameKo": "회피: 잔영",
+          "id": 126100010
+        },
+        {
+          "nameKo": "대시 공격: 에지 점프",
+          "id": 126100011
+        },
+        {
+          "nameKo": "대시 공격: 허상 찌르기",
+          "id": 126100012
+        },
+        {
+          "nameKo": "회피 반격: 재빠른 그림자",
+          "id": 126100013
+        },
+        {
+          "nameKo": "회피 반격: 재빠른 그림자의 춤",
+          "id": 126100014
+        }
+      ],
+      "image": "zzz/characters/1261-jane/skills/2.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 3,
+      "typeKo": "콤보 스킬",
+      "moves": [
+        {
+          "nameKo": "콤보 스킬: 죄악의 꽃",
+          "id": 126100015
+        },
+        {
+          "nameKo": "궁극기: 피날레",
+          "id": 126100016
+        }
+      ],
+      "image": "zzz/characters/1261-jane/skills/3.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 6,
+      "typeKo": "지원 스킬",
+      "moves": [
+        {
+          "nameKo": "빠른 지원: 검은 가시",
+          "id": 126100019
+        },
+        {
+          "nameKo": "빠른 지원: 루츠 점프",
+          "id": 126100020
+        },
+        {
+          "nameKo": "패링 지원: 마지막 방어선",
+          "id": 126100021
+        },
+        {
+          "nameKo": "지원 돌격: 돌풍 휩쓸기",
+          "id": 126100022
+        }
+      ],
+      "image": "zzz/characters/1261-jane/skills/6.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 5,
+      "typeKo": "핵심 스킬",
+      "moves": [
+        {
+          "nameKo": "핵심 패시브: 통찰",
+          "id": null
+        },
+        {
+          "nameKo": "추가 능력: 통점",
+          "id": null
+        }
+      ],
+      "image": "zzz/characters/1261-jane/skills/5.webp",
+      "iconScope": "shared-skill-type"
+    }
+  ]
+}

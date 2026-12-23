@@ -1,0 +1,125 @@
+{
+  "id": 1151,
+  "slug": "lucy",
+  "nameKo": "루시",
+  "nameFullKo": "루시아나 드 몬테피오",
+  "sourcePage": "https://zzz.gachabase.net/agents/1151/lucy/release/3.4.0/21075041?lang=ko",
+  "assets": {
+    "portrait": "zzz/characters/1151-lucy/portrait.webp",
+    "splash": "zzz/characters/1151-lucy/splash.webp"
+  },
+  "skillTypes": [
+    {
+      "typeId": 0,
+      "typeKo": "일반 공격",
+      "moves": [
+        {
+          "nameKo": "일반 공격: 숙녀의 방망이",
+          "id": 115100001
+        },
+        {
+          "nameKo": "친위대 새끼 멧돼지: 무기를 들자!",
+          "id": 115100002
+        },
+        {
+          "nameKo": "친위대 새끼 멧돼지: 회전 타법!",
+          "id": 115100003
+        }
+      ],
+      "image": "zzz/characters/1151-lucy/skills/0.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 1,
+      "typeKo": "특수 스킬",
+      "moves": [
+        {
+          "nameKo": "특수 스킬: 안타!",
+          "id": 115100004
+        },
+        {
+          "nameKo": "강화 특수 스킬: 홈런!",
+          "id": 115100005
+        },
+        {
+          "nameKo": "파이팅!",
+          "id": 115100006
+        }
+      ],
+      "image": "zzz/characters/1151-lucy/skills/1.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 2,
+      "typeKo": "회피",
+      "moves": [
+        {
+          "nameKo": "회피: 볼!",
+          "id": 115100007
+        },
+        {
+          "nameKo": "대시 공격: 저돌적으로!",
+          "id": 115100008
+        },
+        {
+          "nameKo": "회피 반격: 송곳니 반응!",
+          "id": 115100009
+        }
+      ],
+      "image": "zzz/characters/1151-lucy/skills/2.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 3,
+      "typeKo": "콤보 스킬",
+      "moves": [
+        {
+          "nameKo": "콤보 스킬: 만루 홈런!",
+          "id": 115100010
+        },
+        {
+          "nameKo": "궁극기: 끝내기 홈런!",
+          "id": 115100011
+        }
+      ],
+      "image": "zzz/characters/1151-lucy/skills/3.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 6,
+      "typeKo": "지원 스킬",
+      "moves": [
+        {
+          "nameKo": "빠른 지원: 사구!",
+          "id": 115100013
+        },
+        {
+          "nameKo": "패링 지원: 세이프!",
+          "id": 115100014
+        },
+        {
+          "nameKo": "지원 돌격: 홈인!",
+          "id": 115100015
+        }
+      ],
+      "image": "zzz/characters/1151-lucy/skills/6.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 5,
+      "typeKo": "핵심 스킬",
+      "moves": [
+        {
+          "nameKo": "핵심 패시브: 붉은 갈기 친위대",
+          "id": null
+        },
+        {
+          "nameKo": "추가 능력: 타격 준비!",
+          "id": null
+        }
+      ],
+      "image": "zzz/characters/1151-lucy/skills/5.webp",
+      "iconScope": "shared-skill-type"
+    }
+  ]
+}

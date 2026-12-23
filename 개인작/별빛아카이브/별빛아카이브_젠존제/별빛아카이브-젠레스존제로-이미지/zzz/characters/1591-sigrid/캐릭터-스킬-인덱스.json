@@ -1,0 +1,121 @@
+{
+  "id": 1591,
+  "slug": "sigrid",
+  "nameKo": "시그리드",
+  "nameFullKo": "시그리드 드라주르",
+  "sourcePage": "https://zzz.gachabase.net/agents/1591/sigrid/release/3.4.0/21075041?lang=ko",
+  "assets": {
+    "portrait": "zzz/characters/1591-sigrid/portrait.webp",
+    "splash": "zzz/characters/1591-sigrid/splash.webp"
+  },
+  "skillTypes": [
+    {
+      "typeId": 0,
+      "typeKo": "일반 공격",
+      "moves": [
+        {
+          "nameKo": "일반 공격: 살을 에는 창끝",
+          "id": 159100001
+        },
+        {
+          "nameKo": "일반 공격: 창술·회수",
+          "id": 159100002
+        }
+      ],
+      "image": "zzz/characters/1591-sigrid/skills/0.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 1,
+      "typeKo": "특수 스킬",
+      "moves": [
+        {
+          "nameKo": "특수 스킬: 얼음꽃",
+          "id": 159100003
+        },
+        {
+          "nameKo": "강화 특수 스킬: 흐트러진 옥",
+          "id": 159100004
+        },
+        {
+          "nameKo": "강화 특수 스킬: 쇄옥",
+          "id": 159100005
+        }
+      ],
+      "image": "zzz/characters/1591-sigrid/skills/1.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 2,
+      "typeKo": "회피",
+      "moves": [
+        {
+          "nameKo": "회피: 구름을 밟듯",
+          "id": 159100006
+        },
+        {
+          "nameKo": "대시 공격: 바람을 쫓듯",
+          "id": 159100007
+        },
+        {
+          "nameKo": "회피 반격: 반격의 창",
+          "id": 159100008
+        }
+      ],
+      "image": "zzz/characters/1591-sigrid/skills/2.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 3,
+      "typeKo": "콤보 스킬",
+      "moves": [
+        {
+          "nameKo": "콤보 스킬: 빗발치는 고드름",
+          "id": 159100009
+        },
+        {
+          "nameKo": "궁극기: 서리 어린 하늘",
+          "id": 159100010
+        }
+      ],
+      "image": "zzz/characters/1591-sigrid/skills/3.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 6,
+      "typeKo": "지원 스킬",
+      "moves": [
+        {
+          "nameKo": "빠른 지원: 순찰 방어대",
+          "id": 159100012
+        },
+        {
+          "nameKo": "패링 지원: 단단한 추위",
+          "id": 159100013
+        },
+        {
+          "nameKo": "지원 돌격: 서리 삼키기",
+          "id": 159100014
+        }
+      ],
+      "image": "zzz/characters/1591-sigrid/skills/6.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 5,
+      "typeKo": "핵심 스킬",
+      "moves": [
+        {
+          "nameKo": "핵심 패시브: 천공의 기사",
+          "id": null
+        },
+        {
+          "nameKo": "추가 능력: 천공 연합",
+          "id": null
+        }
+      ],
+      "image": "zzz/characters/1591-sigrid/skills/5.webp",
+      "iconScope": "shared-skill-type"
+    }
+  ]
+}

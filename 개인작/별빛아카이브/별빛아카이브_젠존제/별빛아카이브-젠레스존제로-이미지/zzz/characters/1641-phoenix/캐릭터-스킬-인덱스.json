@@ -1,0 +1,133 @@
+{
+  "id": 1641,
+  "slug": "phoenix",
+  "nameKo": "피닉스",
+  "nameFullKo": "피닉스 레파엘라",
+  "sourcePage": "https://zzz.gachabase.net/agents/1641/phoenix/release/3.4.0/21075041?lang=ko",
+  "assets": {
+    "portrait": "zzz/characters/1641-phoenix/portrait.webp",
+    "splash": "zzz/characters/1641-phoenix/splash.webp"
+  },
+  "skillTypes": [
+    {
+      "typeId": 0,
+      "typeKo": "일반 공격",
+      "moves": [
+        {
+          "nameKo": "일반 공격: 생의 절단",
+          "id": 164100001
+        },
+        {
+          "nameKo": "일반 공격: 분형",
+          "id": 164100002
+        },
+        {
+          "nameKo": "일반 공격: 용해",
+          "id": 164100003
+        }
+      ],
+      "image": "zzz/characters/1641-phoenix/skills/0.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 1,
+      "typeKo": "특수 스킬",
+      "moves": [
+        {
+          "nameKo": "특수 스킬: 스치는 불꽃",
+          "id": 164100004
+        },
+        {
+          "nameKo": "강화 특수 스킬: 타오르는 참격",
+          "id": 164100005
+        },
+        {
+          "nameKo": "강화 특수 스킬: 눈부신 불꽃",
+          "id": 164100006
+        },
+        {
+          "nameKo": "강화 특수 스킬: 낙일",
+          "id": 164100007
+        }
+      ],
+      "image": "zzz/characters/1641-phoenix/skills/1.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 2,
+      "typeKo": "회피",
+      "moves": [
+        {
+          "nameKo": "회피: 표랑",
+          "id": 164100008
+        },
+        {
+          "nameKo": "대시 공격: 앞으로 베기",
+          "id": 164100009
+        },
+        {
+          "nameKo": "회피 반격: 두 번의 업화",
+          "id": 164100010
+        }
+      ],
+      "image": "zzz/characters/1641-phoenix/skills/2.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 3,
+      "typeKo": "콤보 스킬",
+      "moves": [
+        {
+          "nameKo": "콤보 스킬: 사지에서 복귀",
+          "id": 164100011
+        },
+        {
+          "nameKo": "궁극기: 수만 번의 소생",
+          "id": 164100012
+        },
+        {
+          "nameKo": "혼을 쫓는 잔불",
+          "id": 164100013
+        }
+      ],
+      "image": "zzz/characters/1641-phoenix/skills/3.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 6,
+      "typeKo": "지원 스킬",
+      "moves": [
+        {
+          "nameKo": "빠른 지원: 응급 처치",
+          "id": 164100014
+        },
+        {
+          "nameKo": "패링 지원: 오랜 병이 명의를 만든다",
+          "id": 164100015
+        },
+        {
+          "nameKo": "지원 돌격: 재생 요법",
+          "id": 164100016
+        }
+      ],
+      "image": "zzz/characters/1641-phoenix/skills/6.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 5,
+      "typeKo": "핵심 스킬",
+      "moves": [
+        {
+          "nameKo": "핵심 패시브: 열반",
+          "id": null
+        },
+        {
+          "nameKo": "추가 능력: 검은 가지의 에이스",
+          "id": null
+        }
+      ],
+      "image": "zzz/characters/1641-phoenix/skills/5.webp",
+      "iconScope": "shared-skill-type"
+    }
+  ]
+}

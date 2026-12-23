@@ -1,0 +1,113 @@
+{
+  "id": 1451,
+  "slug": "lucia",
+  "nameKo": "루시아",
+  "nameFullKo": "루시아 엘로웬",
+  "sourcePage": "https://zzz.gachabase.net/agents/1451/lucia/release/3.4.0/21075041?lang=ko",
+  "assets": {
+    "portrait": "zzz/characters/1451-lucia/portrait.webp",
+    "splash": "zzz/characters/1451-lucia/splash.webp"
+  },
+  "skillTypes": [
+    {
+      "typeId": 0,
+      "typeKo": "일반 공격",
+      "moves": [
+        {
+          "nameKo": "일반 공격: 별 궤적 콤보",
+          "id": 145100001
+        }
+      ],
+      "image": "zzz/characters/1451-lucia/skills/0.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 1,
+      "typeKo": "특수 스킬",
+      "moves": [
+        {
+          "nameKo": "특수 스킬: 사신 협주곡·폭풍",
+          "id": 145100002
+        },
+        {
+          "nameKo": "강화 특수 스킬: 사신 협주곡·여명",
+          "id": 145100003
+        }
+      ],
+      "image": "zzz/characters/1451-lucia/skills/1.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 2,
+      "typeKo": "회피",
+      "moves": [
+        {
+          "nameKo": "회피: 그림자 끌기",
+          "id": 145100004
+        },
+        {
+          "nameKo": "대시 공격: 빛의 굴절",
+          "id": 145100005
+        },
+        {
+          "nameKo": "회피 반격: 별가루 메아리",
+          "id": 145100006
+        }
+      ],
+      "image": "zzz/characters/1451-lucia/skills/2.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 3,
+      "typeKo": "콤보 스킬",
+      "moves": [
+        {
+          "nameKo": "콤보 스킬: 영롱한 무대",
+          "id": 145100007
+        },
+        {
+          "nameKo": "궁극기: 거대한 갑옷, 진격!",
+          "id": 145100008
+        }
+      ],
+      "image": "zzz/characters/1451-lucia/skills/3.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 6,
+      "typeKo": "지원 스킬",
+      "moves": [
+        {
+          "nameKo": "빠른 지원: 안개의 충격",
+          "id": 145100010
+        },
+        {
+          "nameKo": "패링 지원: 환몽의 목소리",
+          "id": 145100011
+        },
+        {
+          "nameKo": "지원 돌격: 꿈을 그리는 화음",
+          "id": 145100012
+        }
+      ],
+      "image": "zzz/characters/1451-lucia/skills/6.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 5,
+      "typeKo": "핵심 스킬",
+      "moves": [
+        {
+          "nameKo": "핵심 패시브: 길 잃은 밤의 찬가",
+          "id": null
+        },
+        {
+          "nameKo": "추가 능력: 긴 밤의 시집",
+          "id": null
+        }
+      ],
+      "image": "zzz/characters/1451-lucia/skills/5.webp",
+      "iconScope": "shared-skill-type"
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "id": 1471,
+  "slug": "banyue",
+  "nameKo": "반악",
+  "nameFullKo": "반악",
+  "sourcePage": "https://zzz.gachabase.net/agents/1471/banyue/release/3.4.0/21075041?lang=ko",
+  "assets": {
+    "portrait": "zzz/characters/1471-banyue/portrait.webp",
+    "splash": "zzz/characters/1471-banyue/splash.webp"
+  },
+  "skillTypes": [
+    {
+      "typeId": 0,
+      "typeKo": "일반 공격",
+      "moves": [
+        {
+          "nameKo": "일반 공격: 험준한 산",
+          "id": 147100001
+        },
+        {
+          "nameKo": "일반 공격: 웅장한 산",
+          "id": 147100002
+        },
+        {
+          "nameKo": "일반 공격: 분신",
+          "id": 147100003
+        },
+        {
+          "nameKo": "일반 공격: 인화",
+          "id": 147100004
+        },
+        {
+          "nameKo": "일반 공격: 무너진 산",
+          "id": 147100005
+        },
+        {
+          "nameKo": "일반 공격: 산악 분쇄",
+          "id": 147100006
+        }
+      ],
+      "image": "zzz/characters/1471-banyue/skills/0.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 1,
+      "typeKo": "특수 스킬",
+      "moves": [
+        {
+          "nameKo": "강화 특수 스킬: 흔들리는 땅",
+          "id": 147100008
+        },
+        {
+          "nameKo": "강화 특수 스킬: 요동치는 산",
+          "id": 147100009
+        },
+        {
+          "nameKo": "강화 특수 스킬: 진리의 말",
+          "id": 147100010
+        },
+        {
+          "nameKo": "강화 특수 스킬: 사자후",
+          "id": 147100011
+        },
+        {
+          "nameKo": "강화 특수 스킬: 요동치는 산·분노",
+          "id": 147100012
+        },
+        {
+          "nameKo": "강화 특수 스킬: 사자후·분노",
+          "id": 147100013
+        },
+        {
+          "nameKo": "캔슬",
+          "id": 147100014
+        }
+      ],
+      "image": "zzz/characters/1471-banyue/skills/1.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 2,
+      "typeKo": "회피",
+      "moves": [
+        {
+          "nameKo": "회피: 산처럼 굳건한",
+          "id": 147100007
+        },
+        {
+          "nameKo": "회피: 산맥 넘기",
+          "id": 147100015
+        },
+        {
+          "nameKo": "회피: 도발",
+          "id": 147100016
+        },
+        {
+          "nameKo": "대시 공격: 휘날리는 모래",
+          "id": 147100017
+        },
+        {
+          "nameKo": "회피 반격: 흩날리는 자갈",
+          "id": 147100018
+        }
+      ],
+      "image": "zzz/characters/1471-banyue/skills/2.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 3,
+      "typeKo": "콤보 스킬",
+      "moves": [
+        {
+          "nameKo": "콤보 스킬: 진노의 화염",
+          "id": 147100019
+        },
+        {
+          "nameKo": "궁극기: 천지를 뒤흔들다",
+          "id": 147100020
+        }
+      ],
+      "image": "zzz/characters/1471-banyue/skills/3.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 6,
+      "typeKo": "지원 스킬",
+      "moves": [
+        {
+          "nameKo": "빠른 지원: 반암",
+          "id": 147100022
+        },
+        {
+          "nameKo": "패링 지원: 철벽",
+          "id": 147100023
+        },
+        {
+          "nameKo": "지원 돌격: 높이 솟은 하늘",
+          "id": 147100024
+        },
+        {
+          "nameKo": "지원 돌격: 하늘을 향한 돌진",
+          "id": 147100025
+        }
+      ],
+      "image": "zzz/characters/1471-banyue/skills/6.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 5,
+      "typeKo": "핵심 스킬",
+      "moves": [
+        {
+          "nameKo": "핵심 패시브: 뭇 산과 같이",
+          "id": null
+        },
+        {
+          "nameKo": "추가 능력: 드높은 산꼭대기",
+          "id": null
+        }
+      ],
+      "image": "zzz/characters/1471-banyue/skills/5.webp",
+      "iconScope": "shared-skill-type"
+    }
+  ]
+}

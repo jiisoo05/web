@@ -5,201 +5,385 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>천일고속</title>
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/style.css?v=20261222-land">
 </head>
 
 <body>
-  <section class="hero">
-    <header>
-      <a href="index.html" class="logo">
-        <img src="img/logo.png" alt="천일고속">
-      </a>
-
-      <button class="menu-btn" aria-label="메뉴 열기">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
-    </header>
-    <div class="hero-text">
-      <h1>정성과<br>신뢰의 기업</h1>
-
-      <div class="hero-line"></div>
-
-      <p>
-        사람과 사람을 잇는 길, 천일고속<br>
-        안전한 여정에 정성을 더합니다.
-      </p>
-    </div>
-  </section>
-  <section class="quick-menu">
-    <h2>편안한 여정을 준비하세요</h2>
-
-    <div class="quick-list">
-
-      <a href="#" class="quick-item">
-        <i data-lucide="ticket"></i>
-        <h3>승차권 예약</h3>
-        <p>편안한 여정을 준비하세요</p>
-        <i data-lucide="arrow-up-right" class="arrow"></i>
-      </a>
-
-      <a href="#" class="quick-item">
-        <i data-lucide="route"></i>
-        <h3>노선현황</h3>
-        <p>이동할 길을 확인하세요</p>
-        <i data-lucide="arrow-up-right" class="arrow"></i>
-      </a>
-
-      <a href="#" class="quick-item">
-        <i data-lucide="search"></i>
-        <h3>분실물 찾기</h3>
-        <p>소중한 물건을 찾아드려요</p>
-        <i data-lucide="arrow-up-right" class="arrow"></i>
-      </a>
-
-      <a href="#" class="quick-item">
-        <i data-lucide="headset"></i>
-        <h3>고객센터</h3>
-        <p>고객의 이야기를 듣습니다</p>
-        <i data-lucide="arrow-up-right" class="arrow"></i>
-      </a>
-
-    </div>
-  </section>
-  <!-- 천일 소식 -->
-  <section class="news">
-    <h2>천일 소식</h2>
-
-    <ul class="news-list">
-      <li>
-        <a href="#">
-          <span>2026년 한국능률협회 컨설팅 브랜드추천 1위 뉴스보도</span>
-          <time>2026.11.30</time>
-        </a>
-      </li>
-
-      <li>
-        <a href="#">
-          <span>2026-5기 신입승무원 사내연수교육 수료식</span>
-          <time>2026.09.28</time>
-        </a>
-      </li>
-
-      <li>
-        <a href="#">
-          <span>감사보고서 / 사업보고서</span>
-          <time>2026.03.19</time>
-        </a>
-      </li>
-    </ul>
-  </section>
-  <!-- 천일고속 이야기 -->
-  <section class="history">
-
-    <div class="history-title">
-      <p>천일고속 이야기</p>
-      <h2>사람을 잇는 시간</h2>
-    </div>
-
-    <div class="history-tabs">
-      <button class="active">1949</button>
-      <button>1970</button>
-      <button>오늘</button>
-    </div>
-
-    <div class="history-line"></div>
-
-    <div class="history-slider">
-
-      <button class="history-prev" aria-label="이전 이야기">
-        <i data-lucide="arrow-left"></i>
-      </button>
-
-      <div class="history-content">
-        <div class="history-img">
-          <img src="img/history01.png" alt="과거 고속버스 재현 이미지">
-          <p>오늘의 길에서 돌아보는 처음의 마음</p>
-        </div>
-
-        <div class="history-text">
-          <h3>1949</h3>
-          <h4>여정의 시작</h4>
-          <p>1949년 9월 30일, 천일여객자동차 설립.</p>
-        </div>
-
-        <div class="history-next-img">
-          <img src="img/history03.png" alt="과거 고속버스 재현 이미지">
-        </div>
+  <a class="skip-link" href="#quick-services">본문 바로가기</a>
+  <main id="top">
+    <!-- 메인 비주얼 -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="road-intro" hidden>
+        <video muted playsinline preload="none" aria-hidden="true" data-src="video/express.mp4"></video>
+        <button type="button" class="intro-skip">인트로 건너뛰기</button>
       </div>
+      <div class="hero-visual" aria-hidden="true">
+        <img src="img/figma/hero.webp" alt="" class="hero-layer" width="1456" height="816" fetchpriority="high">
+      </div>
+      <header class="hero-header site-wrap">
+        <a href="#top" class="hero-logo" aria-label="천일고속 홈">
+          <img src="img/figma/brand-cheon.svg" alt="" class="brand-cheon">
+          <img src="img/figma/brand-il.svg" alt="" class="brand-il">
+          <img src="img/figma/brand-go.svg" alt="" class="brand-go">
+          <img src="img/figma/brand-sok.svg" alt="" class="brand-sok">
+          <img src="img/figma/brand-seal.svg" alt="" class="brand-seal">
+        </a>
+        <nav class="hero-nav" aria-label="주요 메뉴">
+          <a href="#quick-services">고객편의 서비스</a>
+          <a href="#news">천일 소식</a>
+          <a href="#history">천일고속 이야기</a>
+          <a href="#business">사업소개</a>
+          <a href="#talent">인재상</a>
+          <a href="#recruit" class="recruit-shortcut">
+            <span class="recruit-label">채용공고</span><span aria-hidden="true">↗</span>
+          </a>
+        </nav>
+      </header>
+      <div class="hero-text site-wrap">
+        <h1 id="hero-title">정성과<br>신뢰의 기업</h1>
+        <p>사람과 사람을 잇는 길, 천일고속</p>
+        <p>안전한 여정에 정성을 더합니다.</p>
+      </div>
+    </section>
 
-      <button class="history-next" aria-label="다음 이야기">
-        <i data-lucide="arrow-right"></i>
-      </button>
+    <!-- 고객편의 서비스 -->
+    <section id="quick-services" class="quick-menu site-wrap" aria-labelledby="quick-title" tabindex="-1">
+      <h2 id="quick-title">편안한 여정을 준비하세요</h2>
+      <div class="quick-list">
+        <a href="https://www.kobus.co.kr/main.do" class="quick-item" target="_blank" rel="noopener">
+          <span class="quick-icon" aria-hidden="true"><img src="img/figma/ticket.svg" alt="" class="icon-ticket"></span>
+          <h3>승차권 예약</h3>
+          <p>편안한 여정을 준비하세요</p>
+          <span class="quick-arrow link-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a href="https://www.kobus.co.kr/oprninf/alcninqr/oprnAlcnPage.do" class="quick-item" target="_blank" rel="noopener">
+          <span class="quick-icon" aria-hidden="true"><img src="img/figma/route.svg" alt="" class="icon-route"><img src="img/figma/route-dots.svg" alt="" class="icon-route-dots"></span>
+          <h3>노선·시간표 조회</h3>
+          <p>구간별 운행시간을 확인하세요</p>
+          <span class="quick-arrow link-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a href="https://www.chunilexpress.com/bbs/bcenter/board_list.asp" class="quick-item" target="_blank" rel="noopener">
+          <span class="quick-icon" aria-hidden="true"><img src="img/figma/suitcase.svg" alt="" class="icon-case"><img src="img/figma/magnifier.svg" alt="" class="icon-magnifier"></span>
+          <h3>분실물 찾기</h3>
+          <p>소중한 물건을 찾아드려요</p>
+          <span class="quick-arrow link-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a href="https://www.chunilexpress.com/bbs/faq/board_list.asp" class="quick-item" target="_blank" rel="noopener">
+          <span class="quick-icon" aria-hidden="true"><img src="img/figma/headband.svg" alt="" class="icon-band"><img src="img/figma/earpiece.svg" alt="" class="icon-left-ear"><img src="img/figma/earpiece.svg" alt="" class="icon-right-ear"><img src="img/figma/microphone.svg" alt="" class="icon-mic"></span>
+          <h3>고객센터</h3>
+          <p>자주 묻는 질문을 확인하세요</p>
+          <span class="quick-arrow link-arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </section>
 
-    </div>
+    <!-- 천일 소식 -->
+    <section id="news" class="news site-wrap" aria-labelledby="news-title">
+      <h2 id="news-title">천일 소식</h2>
+      <ul class="news-list">
+        <li>
+          <a href="https://www.chunilexpress.com/bbs/news/board_read.asp?seq=210" target="_blank" rel="noopener">
+            <span>2026년 한국능률협회 컨설팅 브랜드추천 1위 뉴스보도</span>
+            <time datetime="2026-11-30">2026.11.30</time>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.chunilexpress.com/bbs/news/board_read.asp?seq=208" target="_blank" rel="noopener">
+            <span>2026-5기 신입승무원 사내연수교육 수료식</span>
+            <time datetime="2026-09-28">2026.09.28</time>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.chunilexpress.com/bbs/news/board_read.asp?seq=204" target="_blank" rel="noopener">
+            <span>감사보고서 / 사업보고서</span>
+            <time datetime="2026-03-19">2026.03.19</time>
+          </a>
+        </li>
+      </ul>
+    </section>
 
-  </section>
+    <!-- 천일고속 이야기 -->
+    <section id="history" class="history" aria-labelledby="history-title" tabindex="-1">
+      <div class="history-title">
+        <p>천일고속 이야기</p>
+        <h2 id="history-title">사람을 잇는 시간</h2>
+      </div>
+      <div class="history-tabs" role="group" aria-label="이야기 연도">
+        <button type="button" aria-pressed="true" data-history="0">1949</button>
+        <button type="button" aria-pressed="false" data-history="1">1970</button>
+        <button type="button" aria-pressed="false" data-history="2">1977</button>
+        <button type="button" aria-pressed="false" data-history="3">2021</button>
+        <button type="button" aria-pressed="false" data-history="4">오늘</button>
+      </div>
+      <div class="history-deck">
+        <div class="history-line" aria-hidden="true">
+          <img src="img/figma/history-active.svg" alt="">
+          <img src="img/figma/history-inactive.svg" alt="">
+        </div>
+        <div class="history-main">
+          <figure class="history-photo">
+            <div class="history-frame">
+              <img id="history-photo" src="img/history01.png" alt="옛 거리에 서 있는 버스" width="1344" height="896" loading="lazy">
+            </div>
+            <figcaption id="history-caption">천일의 첫걸음, 거리 위의 버스</figcaption>
+          </figure>
+          <div class="history-text">
+            <p id="history-year" class="history-year">1949</p>
+            <h3 id="history-story-title">여정의 시작</h3>
+            <p id="history-description">1949년 9월 30일, 천일여객자동차㈜가 문을 열었습니다. 사람과 사람을 잇는 천일의 여정이 시작됐습니다.</p>
+          </div>
+          <div class="history-preview" aria-hidden="true">
+            <img id="history-preview" src="img/history03.png" alt="" width="1344" height="896" loading="lazy">
+          </div>
+        </div>
+        <button class="history-arrow history-prev" type="button" aria-label="이전 이야기">
+          <img src="img/figma/prev-circle.svg" alt="">
+          <img src="img/figma/prev-fill.svg" alt="">
+          <img src="img/figma/prev-arrow.svg" alt="">
+        </button>
+        <button class="history-arrow history-next" type="button" aria-label="다음 이야기">
+          <img src="img/figma/next-circle.svg" alt="">
+          <img src="img/figma/next-fill.svg" alt="">
+          <img src="img/figma/next-arrow.svg" alt="">
+        </button>
+        <p id="history-status" class="sr-only" aria-live="polite"></p>
+      </div>
+    </section>
   <!-- 사업소개 -->
-  <section class="service">
-
-    <div class="service-title">
-      <div>
-        <p>사업소개</p>
-        <h2>이동의 기본에 충실한 서비스</h2>
+  <section id="business" class="service" aria-labelledby="service-title">
+    <div class="service-inner">
+      <div class="service-title">
+        <div>
+          <p>사업소개</p>
+          <h2 id="service-title">이동의 기본에 충실한 서비스</h2>
+        </div>
+        <a class="service-more" href="https://www.chunilexpress.com/firstchunil/service.asp" target="_blank" rel="noopener">사업 소개 전체 보기 <span class="link-arrow" aria-hidden="true">↗</span></a>
       </div>
 
-      <a href="#" class="service-more">
-        사업 소개 전체 보기
-        <i data-lucide="arrow-up-right"></i>
-      </a>
+      <div class="service-list">
+        <article class="service-left">
+          <div class="service-photo">
+            <img src="img/business-passenger.jpg" alt="승강장에서 출발을 준비하는 고속버스" width="1376" height="768" loading="lazy">
+          </div>
+          <div class="service-info">
+            <div>
+              <h3><a class="service-detail" href="https://www.chunilexpress.com/serviceinfo/pass01.asp" target="_blank" rel="noopener">고속버스 여객운송</a></h3>
+              <p>도시와 도시 사이, 일상과 여행을 이어갑니다.</p>
+            </div>
+            <span class="service-arrow link-arrow" aria-hidden="true">↗</span>
+          </div>
+        </article>
+
+        <article class="service-right">
+          <div class="service-parcel-copy">
+            <span class="service-number">02</span>
+            <h3>마음을 담은<br>짐까지, 함께.</h3>
+            <p>고속버스 소화물 운송<br>노선과 접수 방법을 안내합니다.</p>
+          </div>
+          <div class="service-photo">
+            <img src="img/business-parcel.jpg" alt="고속버스 화물칸에 소화물을 싣는 모습" width="1264" height="848" loading="lazy">
+          </div>
+          <div class="service-info">
+            <p><a class="service-detail" href="https://www.chunilexpress.com/serviceinfo/pass03.asp" target="_blank" rel="noopener">소화물 이용안내</a></p>
+            <span class="service-arrow link-arrow" aria-hidden="true">↗</span>
+          </div>
+        </article>
+      </div>
     </div>
 
-    <div class="service-list">
-
-      <!-- 고속버스 여객운송 -->
-      <a href="#" class="service-left">
-        <div class="service-photo">
-          <img src="img/service02.png" alt="고속버스 승차">
+    <section id="talent" class="service-talent" aria-labelledby="service-talent-title">
+      <div class="talent-layout site-wrap">
+        <div class="service-talent-heading">
+          <p class="service-kicker">인재상</p>
+          <h2 id="service-talent-title">천일고속의 하루</h2>
+          <nav class="talent-route" aria-label="인재상 바로가기">
+            <a href="#talent-trust"><strong>신뢰</strong> 승무 교대</a>
+            <a href="#talent-safety"><strong>책임감</strong> 출발 전 점검</a>
+            <a href="#talent-care"><strong>성실함</strong> 객실 준비</a>
+            <a href="#talent-passenger"><strong>고객 중심</strong> 승차 안내</a>
+          </nav>
+          <div class="talent-links">
+            <a href="#recruit">채용공고 보기 <span aria-hidden="true">↓</span></a>
+            <a href="#benefits-title">복리후생 <span aria-hidden="true">↓</span></a>
+          </div>
         </div>
-
-        <div class="service-info">
-          <h3>고속버스 여객운송</h3>
-          <i data-lucide="arrow-up-right"></i>
-        </div>
-
-        <p>도시와 도시 사이, 일상과 여행을 이어갑니다.</p>
-      </a>
-
-      <!-- 소화물 운송 -->
-      <a href="#" class="service-right">
-        <span>02</span>
-
-        <h3>마음을 담은<br>짐까지, 함께.</h3>
-
-        <p>
-          고속버스 소화물 운송<br>
-          노선과 접수 방법을 안내합니다.
-        </p>
-
-        <div class="service-photo">
-          <img src="img/service01.png" alt="소화물 운송">
-        </div>
-
-        <div class="service-info">
-          <h4>소화물 이용안내</h4>
-          <i data-lucide="arrow-up-right"></i>
-        </div>
-      </a>
-
-     </div>
+        <ol class="service-values">
+          <li id="talent-trust">
+            <img src="img/talent01.png" alt="버스 옆에 선 승무원" width="1456" height="816" loading="lazy">
+            <div class="service-value-copy">
+              <p class="value-label">01　신뢰 · 승무 교대</p>
+              <h3>다음 기사에게 건네는 한마디</h3>
+              <p>교대할 때는 앞선 운행에서 겪은 일을 동료에게 정확히 전합니다. 평소보다 길이 많이 막힌 구간이나 승객이 불편해하셨던 점도 빠뜨리지 않습니다.</p>
+            </div>
+          </li>
+          <li id="talent-safety">
+            <img src="img/talent02.png" alt="출발 전 차량을 점검하는 승무원" width="1456" height="816" loading="lazy">
+            <div class="service-value-copy">
+              <p class="value-label">02　책임감 · 출발 전 점검</p>
+              <h3>익숙한 차도 한 바퀴 더</h3>
+              <p>출발 전에는 버스를 한 바퀴 돌며 타이어와 등화 장치를 살핍니다. 작은 이상이라도 발견하면 정비 담당자와 함께 확인한 뒤 운전석에 앉습니다.</p>
+            </div>
+          </li>
+          <li id="talent-care">
+            <img src="img/business-diligence.jpg" alt="버스 좌석을 정돈하는 직원" width="1264" height="848" loading="lazy">
+            <div class="service-value-copy">
+              <p class="value-label">03　성실함 · 객실 준비</p>
+              <h3>첫 승객이 앉을 자리부터 맨 뒷자리까지</h3>
+              <p>좌석 사이에 남은 물건은 없는지, 안전띠가 틈에 끼어 있지는 않은지 한 줄씩 살핍니다. 짧은 회차 시간에도 마지막 좌석까지 같은 손길로 정돈합니다.</p>
+            </div>
+          </li>
+          <li id="talent-passenger">
+            <img src="img/business-customer.jpg" alt="승객을 안내하는 직원" width="1264" height="848" loading="lazy">
+            <div class="service-value-copy">
+              <p class="value-label">04　고객 중심 · 승차 안내</p>
+              <h3>처음 타는 분의 눈높이에서</h3>
+              <p>승차권을 들고 두리번거리는 분께 먼저 행선지를 여쭙니다. 짐을 어디에 싣고 어느 자리로 가시면 되는지, 처음 오신 분도 따라가기 쉽게 안내합니다.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
   </section>
 
-  askfadfaejoalabs
+  <!-- 채용공고 -->
+    <section id="recruit" class="recruitment site-wrap" aria-labelledby="recruit-title">
+      <h2 id="recruit-title">채용공고</h2>
+      <article class="recruit-post">
+        <div class="recruit-lead">
+          <div>
+            <h3>2026년도 5차(27-1기) 승무직 모집공고</h3>
+            <p>접수기간　<time datetime="2026-11-30">2026.11.30</time> – <time datetime="2026-12-29">2026.12.29</time></p>
+          </div>
+          <a href="https://www.chunilexpress.com/bbs/recruit/board_read.asp?seq=112" class="recruit-action" target="_blank" rel="noopener">모집공고 보기 <span class="link-arrow" aria-hidden="true">↗</span></a>
+        </div>
+        <div class="recruit-guide">
+          <h4>승무직 지원 안내</h4>
+          <p>지원 전 해당 회차의 공고에서 자격 요건과 제출 서류를 확인해 주세요.</p>
+          <dl>
+            <div>
+              <dt>지원 자격</dt>
+              <dd>1종 대형면허를 <strong>2년 이상</strong> 보유하고 버스운전자격증이 있어야 합니다.<br>시외·관광·시내버스 <strong>2년 이상</strong> 또는 화물(8t)·트레일러 <strong>3년 이상</strong>의 운전 경력이 필요합니다.</dd>
+            </div>
+            <div>
+              <dt>서류 준비</dt>
+              <dd>공고 하단에서 입사지원서를 내려받아 최근 1개월 이내 사진을 붙여 1부 제출해 주세요. 면접 때 필요한 증빙서류는 공고에서 확인해 주세요.</dd>
+            </div>
+            <div>
+              <dt>접수 방법</dt>
+              <dd>본사 또는 전국 영업소에서 직접 또는 대리 접수할 수 있습니다. 이메일과 본사 우편 접수도 가능하며, 우편은 마감일까지 도착해야 합니다. 팩스 접수는 불가합니다.</dd>
+            </div>
+            <div>
+              <dt>전형 절차</dt>
+              <dd>
+                <ol class="recruit-steps">
+                  <li>서류전형</li><li>실기테스트</li><li>신체검사</li><li>면접</li><li>연수교육평가</li>
+                </ol>
+              </dd>
+            </div>
+          </dl>
+          <nav class="guide-links" aria-label="승무직 채용 관련 안내">
+            <a class="guide-link" href="https://www.chunilexpress.com/bbs/recruit/board_read.asp?seq=112" target="_blank" rel="noopener">제출 서류와 접수처 확인 <span class="link-arrow" aria-hidden="true">↗</span></a>
+          </nav>
+        </div>
+      </article>
+      <section class="benefits" aria-labelledby="benefits-title">
+        <header>
+          <h3 id="benefits-title">복리후생</h3>
+          <a class="guide-link" href="https://www.chunilexpress.com/recruit/welfare.asp" target="_blank" rel="noopener">전체 제도 보기 <span aria-hidden="true">↗</span></a>
+        </header>
+        <ul>
+          <li>
+            <svg viewBox="0 0 48 48" aria-hidden="true" fill="none">
+              <circle cx="33" cy="16" r="13" fill="var(--brand)"/>
+              <path d="M24 5 40 11V22Q40 35 24 43Q8 35 8 22V11Z M24 15V31 M16 23H32" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+            </svg>
+            <h4>보험과 건강검진</h4>
+            <p>4대 보험에 가입하며 상해보험과 정기·정밀 건강검진을 지원합니다.</p>
+          </li>
+          <li>
+            <svg viewBox="0 0 48 48" aria-hidden="true" fill="none">
+              <circle cx="33" cy="16" r="13" fill="var(--brand)"/>
+              <path d="M4 23 24 6 44 23 M9 20V41H39V20 M19 41V27H29V41" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+            </svg>
+            <h4>주거와 생활 지원</h4>
+            <p>비연고지 근무자에게 사택을 제공합니다. 생활안정자금 대출과 퇴직금 중간정산 제도도 운영합니다.</p>
+          </li>
+          <li>
+            <svg viewBox="0 0 48 48" aria-hidden="true" fill="none">
+              <circle cx="33" cy="16" r="13" fill="var(--brand)"/>
+              <path d="M3 17 24 7 45 17 24 27Z M11 22V33Q24 42 37 33V22 M44 18V32" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+            </svg>
+            <h4>자녀 학자금과 경조사</h4>
+            <p>중·고등학교와 대학교 학자금을 지원합니다. 경조사에는 휴가와 경조사비, 물품을 지원합니다.</p>
+          </li>
+          <li>
+            <svg viewBox="0 0 48 48" aria-hidden="true" fill="none">
+              <circle cx="33" cy="16" r="13" fill="var(--brand)"/>
+              <path d="M13 7H35V18A11 11 0 0 1 13 18Z M13 11H5Q5 23 14 23 M35 11H43Q43 23 34 23 M24 29V40 M14 41H34" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+            </svg>
+            <h4>포상과 사내 활동</h4>
+            <p>장기근속과 무사고 등을 포상하고 모범사원을 추천해 혜택을 제공합니다. 가족 모임과 사내 동호회도 지원합니다.</p>
+          </li>
+        </ul>
+      </section>
+    </section>
+  </main>
 
+  <footer class="site-footer">
+    <div class="site-wrap">
+      <div class="footer-top">
+        <nav class="footer-policy" aria-label="정책 및 방문 안내">
+          <a href="https://www.kobus.co.kr/etc/indlstpl/IndlStpl.do" target="_blank" rel="noopener"><strong>코버스 개인정보처리방침</strong></a>
+          <a href="https://www.kobus.co.kr/etc/svcstpl/SvcStpl.do" target="_blank" rel="noopener">코버스 이용약관</a>
+          <a href="https://www.chunilexpress.com/data/고속버스운송약관.pdf" target="_blank" rel="noopener">운송약관</a>
+          <a href="https://www.chunilexpress.com/introduce/map01.asp" target="_blank" rel="noopener">오시는 길</a>
+        </nav>
+        <details class="footer-related">
+          <summary>관련 사이트 <span aria-hidden="true">+</span></summary>
+          <ul>
+            <li><a href="https://www.chunilexpress.com/" target="_blank" rel="noopener">천일고속 공식 홈페이지</a></li>
+            <li><a href="https://www.chunilexpress.com/serviceinfo/pass02.asp" target="_blank" rel="noopener">천일고속 승차권 예약 안내</a></li>
+          </ul>
+        </details>
+      </div>
+      <div class="footer-main">
+        <div>
+          <p class="footer-brand">천일고속</p>
+          <address>
+            <p>본사 &nbsp; 부산광역시 서구 구덕로 102-1 (충무동1가)</p>
+            <p class="footer-phones">
+              <span>대표전화 &nbsp; <a href="tel:051-254-9115">051-254-9115~6</a></span>
+              <span>채용문의 &nbsp; <a href="tel:051-248-1001">051-248-1001</a></span>
+            </p>
+          </address>
+        </div>
+        <nav class="footer-nav" aria-label="주요 메뉴">
+          <div>
+            <p>기업 안내</p>
+            <div class="footer-nav-links">
+              <a href="#history">회사소개</a><a href="#business">사업소개</a>
+              <a href="#recruit">채용정보</a><a href="#news">천일소식</a>
+            </div>
+          </div>
+          <div>
+            <p>고객 안내</p>
+            <div class="footer-nav-links footer-nav-single">
+              <a href="https://www.chunilexpress.com/bbs/faq/board_list.asp" target="_blank" rel="noopener">자주 묻는 질문</a>
+              <a href="https://www.chunilexpress.com/bbs/qna/certify.asp" target="_blank" rel="noopener">고객의 소리</a>
+            </div>
+          </div>
+        </nav>
+      </div>
+      <div class="footer-end">
+        <p>© 천일고속. 모든 권리 보유.</p>
+        <div class="footer-end-links">
+          <a href="https://www.chunilexpress.com/sitemap/sitemap.asp" target="_blank" rel="noopener">사이트맵</a>
+          <a href="https://www.chunilexpress.com/intranet/auth.asp" target="_blank" rel="noopener">사원공간</a>
+        </div>
+      </div>
+    </div>
+  </footer>
 
-  <script src="https://unpkg.com/lucide@latest"></script>
-  <script src="js/script.js"></script>
+  <script src="js/script.js?v=20261222-land"></script>
 </body>
-
 </html>

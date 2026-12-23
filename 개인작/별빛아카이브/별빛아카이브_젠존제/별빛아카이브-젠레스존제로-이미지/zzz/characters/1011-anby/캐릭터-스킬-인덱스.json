@@ -1,0 +1,117 @@
+{
+  "id": 1011,
+  "slug": "anby",
+  "nameKo": "엔비",
+  "nameFullKo": "엔비 데마라",
+  "sourcePage": "https://zzz.gachabase.net/agents/1011/anby/release/3.4.0/21075041?lang=ko",
+  "assets": {
+    "portrait": "zzz/characters/1011-anby/portrait.webp",
+    "splash": "zzz/characters/1011-anby/splash.webp"
+  },
+  "skillTypes": [
+    {
+      "typeId": 0,
+      "typeKo": "일반 공격",
+      "moves": [
+        {
+          "nameKo": "일반 공격: 볼트 속공",
+          "id": 101100001
+        },
+        {
+          "nameKo": "일반 공격: 낙뢰",
+          "id": 101100002
+        }
+      ],
+      "image": "zzz/characters/1011-anby/skills/0.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 1,
+      "typeKo": "특수 스킬",
+      "moves": [
+        {
+          "nameKo": "특수 스킬: 전광 베기",
+          "id": 101100003
+        },
+        {
+          "nameKo": "강화 특수 스킬: 창뢰 베기",
+          "id": 101100004
+        }
+      ],
+      "image": "zzz/characters/1011-anby/skills/1.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 2,
+      "typeKo": "회피",
+      "moves": [
+        {
+          "nameKo": "회피: 슬라이드 스텝",
+          "id": 101100005
+        },
+        {
+          "nameKo": "대시 공격: 아크 블라스트",
+          "id": 101100006
+        },
+        {
+          "nameKo": "회피 반격: 전광석화",
+          "id": 101100007
+        }
+      ],
+      "image": "zzz/characters/1011-anby/skills/2.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 3,
+      "typeKo": "콤보 스킬",
+      "moves": [
+        {
+          "nameKo": "콤보 스킬: 전자 엔진",
+          "id": 101100008
+        },
+        {
+          "nameKo": "궁극기: 엔진 과부하",
+          "id": 101100009
+        }
+      ],
+      "image": "zzz/characters/1011-anby/skills/3.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 6,
+      "typeKo": "지원 스킬",
+      "moves": [
+        {
+          "nameKo": "빠른 지원: 내려치는 번개",
+          "id": 101100011
+        },
+        {
+          "nameKo": "패링 지원: 번개가 번쩍",
+          "id": 101100012
+        },
+        {
+          "nameKo": "지원 돌격: 회오리 번개",
+          "id": 101100013
+        }
+      ],
+      "image": "zzz/characters/1011-anby/skills/6.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 5,
+      "typeKo": "핵심 스킬",
+      "moves": [
+        {
+          "nameKo": "핵심 패시브: 파동 전압",
+          "id": null
+        },
+        {
+          "nameKo": "추가 능력: 병렬 회로",
+          "id": null
+        }
+      ],
+      "image": "zzz/characters/1011-anby/skills/5.webp",
+      "iconScope": "shared-skill-type"
+    }
+  ]
+}

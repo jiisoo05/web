@@ -1,0 +1,117 @@
+{
+  "id": 1091,
+  "slug": "miyabi",
+  "nameKo": "미야비",
+  "nameFullKo": "호시미 미야비",
+  "sourcePage": "https://zzz.gachabase.net/agents/1091/miyabi/release/3.4.0/21075041?lang=ko",
+  "assets": {
+    "portrait": "zzz/characters/1091-miyabi/portrait.webp",
+    "splash": "zzz/characters/1091-miyabi/splash.webp"
+  },
+  "skillTypes": [
+    {
+      "typeId": 0,
+      "typeKo": "일반 공격",
+      "moves": [
+        {
+          "nameKo": "일반 공격: 바람꽃",
+          "id": 109100001
+        },
+        {
+          "nameKo": "일반 공격: 서리와 달",
+          "id": 109100002
+        }
+      ],
+      "image": "zzz/characters/1091-miyabi/skills/0.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 1,
+      "typeKo": "특수 스킬",
+      "moves": [
+        {
+          "nameKo": "특수 스킬: 깊이 쌓인 눈",
+          "id": 109100003
+        },
+        {
+          "nameKo": "강화 특수 스킬: 흩날리는 눈",
+          "id": 109100004
+        }
+      ],
+      "image": "zzz/characters/1091-miyabi/skills/1.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 2,
+      "typeKo": "회피",
+      "moves": [
+        {
+          "nameKo": "회피: 물새",
+          "id": 109100005
+        },
+        {
+          "nameKo": "대시 공격: 겨울 벌",
+          "id": 109100006
+        },
+        {
+          "nameKo": "회피 반격: 겨울 참새",
+          "id": 109100007
+        }
+      ],
+      "image": "zzz/characters/1091-miyabi/skills/2.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 3,
+      "typeKo": "콤보 스킬",
+      "moves": [
+        {
+          "nameKo": "콤보 스킬: 봄이 온다",
+          "id": 109100008
+        },
+        {
+          "nameKo": "궁극기: 잔설",
+          "id": 109100009
+        }
+      ],
+      "image": "zzz/characters/1091-miyabi/skills/3.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 6,
+      "typeKo": "지원 스킬",
+      "moves": [
+        {
+          "nameKo": "빠른 지원: 꽃소식을 알리는 바람",
+          "id": 109100011
+        },
+        {
+          "nameKo": "패링 지원: 꽃의 뗏목",
+          "id": 109100012
+        },
+        {
+          "nameKo": "지원 돌격: 작별하는 꽃",
+          "id": 109100013
+        }
+      ],
+      "image": "zzz/characters/1091-miyabi/skills/6.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 5,
+      "typeKo": "핵심 스킬",
+      "moves": [
+        {
+          "nameKo": "핵심 패시브: 서늘한 불꽃",
+          "id": null
+        },
+        {
+          "nameKo": "추가 능력: 함께 맞는 눈서리",
+          "id": null
+        }
+      ],
+      "image": "zzz/characters/1091-miyabi/skills/5.webp",
+      "iconScope": "shared-skill-type"
+    }
+  ]
+}

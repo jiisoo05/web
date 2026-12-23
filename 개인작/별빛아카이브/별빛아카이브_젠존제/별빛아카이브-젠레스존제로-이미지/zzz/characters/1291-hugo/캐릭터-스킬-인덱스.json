@@ -1,0 +1,117 @@
+{
+  "id": 1291,
+  "slug": "hugo",
+  "nameKo": "휴고",
+  "nameFullKo": "휴고 블라드",
+  "sourcePage": "https://zzz.gachabase.net/agents/1291/hugo/release/3.4.0/21075041?lang=ko",
+  "assets": {
+    "portrait": "zzz/characters/1291-hugo/portrait.webp",
+    "splash": "zzz/characters/1291-hugo/splash.webp"
+  },
+  "skillTypes": [
+    {
+      "typeId": 0,
+      "typeKo": "일반 공격",
+      "moves": [
+        {
+          "nameKo": "일반 공격: 암연의 사중주",
+          "id": 129100001
+        },
+        {
+          "nameKo": "일반 공격: 암연의 협주곡",
+          "id": 129100002
+        }
+      ],
+      "image": "zzz/characters/1291-hugo/skills/0.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 1,
+      "typeKo": "특수 스킬",
+      "moves": [
+        {
+          "nameKo": "특수 스킬: 혼령 사냥·단죄",
+          "id": 129100003
+        },
+        {
+          "nameKo": "강화 특수 스킬: 혼령 사냥·징벌",
+          "id": 129100004
+        }
+      ],
+      "image": "zzz/characters/1291-hugo/skills/1.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 2,
+      "typeKo": "회피",
+      "moves": [
+        {
+          "nameKo": "회피: 기만의 그림자",
+          "id": 129100005
+        },
+        {
+          "nameKo": "대시 공격: 기만의 그림자·파괴",
+          "id": 129100006
+        },
+        {
+          "nameKo": "회피 반격: 기만의 그림자·베기",
+          "id": 129100007
+        }
+      ],
+      "image": "zzz/characters/1291-hugo/skills/2.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 3,
+      "typeKo": "콤보 스킬",
+      "moves": [
+        {
+          "nameKo": "콤보 스킬: 운명의 트릭",
+          "id": 129100008
+        },
+        {
+          "nameKo": "궁극기: 신을 모독한 자",
+          "id": 129100009
+        }
+      ],
+      "image": "zzz/characters/1291-hugo/skills/3.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 6,
+      "typeKo": "지원 스킬",
+      "moves": [
+        {
+          "nameKo": "빠른 지원: 장송곡",
+          "id": 129100011
+        },
+        {
+          "nameKo": "패링 지원: 죽음은 아직 오지 않았다",
+          "id": 129100012
+        },
+        {
+          "nameKo": "지원 돌격: 역전의 카드",
+          "id": 129100013
+        }
+      ],
+      "image": "zzz/characters/1291-hugo/skills/6.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 5,
+      "typeKo": "핵심 스킬",
+      "moves": [
+        {
+          "nameKo": "핵심 패시브: 종말의 심판",
+          "id": null
+        },
+        {
+          "nameKo": "추가 능력: 종언의 서곡",
+          "id": null
+        }
+      ],
+      "image": "zzz/characters/1291-hugo/skills/5.webp",
+      "iconScope": "shared-skill-type"
+    }
+  ]
+}

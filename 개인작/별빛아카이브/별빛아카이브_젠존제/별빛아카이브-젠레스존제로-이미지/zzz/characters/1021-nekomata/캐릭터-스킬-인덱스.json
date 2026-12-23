@@ -1,0 +1,125 @@
+{
+  "id": 1021,
+  "slug": "nekomata",
+  "nameKo": "네코마타",
+  "nameFullKo": "네코미야 마나",
+  "sourcePage": "https://zzz.gachabase.net/agents/1021/nekomata/release/3.4.0/21075041?lang=ko",
+  "assets": {
+    "portrait": "zzz/characters/1021-nekomata/portrait.webp",
+    "splash": "zzz/characters/1021-nekomata/splash.webp"
+  },
+  "skillTypes": [
+    {
+      "typeId": 0,
+      "typeKo": "일반 공격",
+      "moves": [
+        {
+          "nameKo": "일반 공격: 냥냥 할퀴기",
+          "id": 102100002
+        },
+        {
+          "nameKo": "일반 공격: 적색 칼날",
+          "id": 102100004
+        }
+      ],
+      "image": "zzz/characters/1021-nekomata/skills/0.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 1,
+      "typeKo": "특수 스킬",
+      "moves": [
+        {
+          "nameKo": "특수 스킬: 기습",
+          "id": 102100006
+        },
+        {
+          "nameKo": "강화 특수 스킬: 앙~칼진 기습!",
+          "id": 102100008
+        }
+      ],
+      "image": "zzz/characters/1021-nekomata/skills/1.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 2,
+      "typeKo": "회피",
+      "moves": [
+        {
+          "nameKo": "회피: 안 맞지옹~",
+          "id": 102100009
+        },
+        {
+          "nameKo": "회피: 꼬리 은신술",
+          "id": 102100010
+        },
+        {
+          "nameKo": "대시 공격: 어디 보는 거냐?",
+          "id": 102100011
+        },
+        {
+          "nameKo": "회피 반격: 허영의 발톱",
+          "id": 102100012
+        },
+        {
+          "nameKo": "회피 반격: 관통하는 솜주먹",
+          "id": 102100013
+        }
+      ],
+      "image": "zzz/characters/1021-nekomata/skills/2.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 3,
+      "typeKo": "콤보 스킬",
+      "moves": [
+        {
+          "nameKo": "콤보 스킬: 발톱 휘두르기",
+          "id": 102100014
+        },
+        {
+          "nameKo": "궁극기: 발톱 강습",
+          "id": 102100015
+        }
+      ],
+      "image": "zzz/characters/1021-nekomata/skills/3.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 6,
+      "typeKo": "지원 스킬",
+      "moves": [
+        {
+          "nameKo": "빠른 지원: 발톱 좀 빌릴게",
+          "id": 102100018
+        },
+        {
+          "nameKo": "패링 지원: 스트레스 방어",
+          "id": 102100019
+        },
+        {
+          "nameKo": "지원 돌격: 재빠른 그림자",
+          "id": 102100020
+        }
+      ],
+      "image": "zzz/characters/1021-nekomata/skills/6.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 5,
+      "typeKo": "핵심 스킬",
+      "moves": [
+        {
+          "nameKo": "핵심 패시브: 살금살금 고양이 걸음",
+          "id": null
+        },
+        {
+          "nameKo": "추가 능력: 캣워크",
+          "id": null
+        }
+      ],
+      "image": "zzz/characters/1021-nekomata/skills/5.webp",
+      "iconScope": "shared-skill-type"
+    }
+  ]
+}

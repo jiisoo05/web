@@ -1,0 +1,125 @@
+{
+  "id": 1391,
+  "slug": "ju-fufu",
+  "nameKo": "귤복복",
+  "nameFullKo": "귤복복",
+  "sourcePage": "https://zzz.gachabase.net/agents/1391/ju-fufu/release/3.4.0/21075041?lang=ko",
+  "assets": {
+    "portrait": "zzz/characters/1391-ju-fufu/portrait.webp",
+    "splash": "zzz/characters/1391-ju-fufu/splash.webp"
+  },
+  "skillTypes": [
+    {
+      "typeId": 0,
+      "typeKo": "일반 공격",
+      "moves": [
+        {
+          "nameKo": "일반 공격: 대호칠식·강렬한 발톱",
+          "id": 139100001
+        },
+        {
+          "nameKo": "일반 공격: 「호위」",
+          "id": 139100002
+        }
+      ],
+      "image": "zzz/characters/1391-ju-fufu/skills/0.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 1,
+      "typeKo": "특수 스킬",
+      "moves": [
+        {
+          "nameKo": "특수 스킬: 대호칠식·산에서 내려온 호랑이",
+          "id": 139100003
+        },
+        {
+          "nameKo": "강화 특수 스킬: 대호칠식·개조·산에서 내려온 맹호",
+          "id": 139100004
+        }
+      ],
+      "image": "zzz/characters/1391-ju-fufu/skills/1.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 2,
+      "typeKo": "회피",
+      "moves": [
+        {
+          "nameKo": "회피: 대호칠식·호랑이를 따르는 바람",
+          "id": 139100005
+        },
+        {
+          "nameKo": "대시 공격: 대호칠식·질주하는 호랑이",
+          "id": 139100006
+        },
+        {
+          "nameKo": "대시 공격: 대호칠식·산군의 놀음",
+          "id": 139100007
+        },
+        {
+          "nameKo": "회피 반격: 대호칠식·불타는 산",
+          "id": 139100008
+        }
+      ],
+      "image": "zzz/characters/1391-ju-fufu/skills/2.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 3,
+      "typeKo": "콤보 스킬",
+      "moves": [
+        {
+          "nameKo": "콤보 스킬: 호랑솥·붕괴",
+          "id": 139100009
+        },
+        {
+          "nameKo": "콤보 스킬: 호랑솥·진살",
+          "id": 139100010
+        },
+        {
+          "nameKo": "궁극기: 대호칠식·맹호폭발",
+          "id": 139100011
+        }
+      ],
+      "image": "zzz/characters/1391-ju-fufu/skills/3.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 6,
+      "typeKo": "지원 스킬",
+      "moves": [
+        {
+          "nameKo": "빠른 지원: 뿔난 호랑이",
+          "id": 139100014
+        },
+        {
+          "nameKo": "패링 지원: 굳건한 호랑이",
+          "id": 139100015
+        },
+        {
+          "nameKo": "지원 돌격: 야수의 근성",
+          "id": 139100016
+        }
+      ],
+      "image": "zzz/characters/1391-ju-fufu/skills/6.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 5,
+      "typeKo": "핵심 스킬",
+      "moves": [
+        {
+          "nameKo": "핵심 패시브: 늠름한 호랑이",
+          "id": null
+        },
+        {
+          "nameKo": "추가 능력: 위풍당당",
+          "id": null
+        }
+      ],
+      "image": "zzz/characters/1391-ju-fufu/skills/5.webp",
+      "iconScope": "shared-skill-type"
+    }
+  ]
+}

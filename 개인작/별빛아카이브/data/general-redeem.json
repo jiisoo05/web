@@ -1,0 +1,793 @@
+{
+  "checkedOn": "2026-12-21",
+  "games": {
+    "원신": {
+      "redeemUrl": "https://genshin.hoyoverse.com/ko/gift",
+      "instructions": "모험 등급 10 이상. 서버를 확인하고 입력한 뒤 인게임 우편을 확인하세요.",
+      "source": "https://gachafeed.moe/genshin/codes/",
+      "codes": [
+        {
+          "code": "ULBBS93Q1I7R",
+          "reward": "모라 10,000 · 모험가의 경험 10 · 정제용 광물 5 · 절운고추 치킨 5 · 생선 볶음면 5",
+          "items": [
+            [
+              "gi-mora",
+              10000
+            ],
+            [
+              "gi-adventurer",
+              10
+            ],
+            [
+              "gi-fine",
+              5
+            ],
+            [
+              "gi-chicken",
+              5
+            ],
+            [
+              "gi-fish",
+              5
+            ]
+          ]
+        },
+        {
+          "code": "AmongSnezhnaya",
+          "reward": "모라 20,000 · 영웅의 경험 3 · 베리 아이스크림 1 · 민트 젤리 1",
+          "source": "https://x.com/GenshinImpact/status/2133045064356057271",
+          "official": true,
+          "items": [
+            [
+              "gi-mora",
+              20000
+            ],
+            [
+              "gi-hero",
+              3
+            ],
+            [
+              "gi-ice",
+              1
+            ],
+            [
+              "gi-mint",
+              1
+            ]
+          ]
+        },
+        {
+          "code": "TSARITSASCALLTOARMS",
+          "reward": "원석 40 · 모라 20,000 · 영웅의 경험 3",
+          "items": [
+            [
+              "gi-gem",
+              40
+            ],
+            [
+              "gi-mora",
+              20000
+            ],
+            [
+              "gi-hero",
+              3
+            ]
+          ]
+        },
+        {
+          "code": "GS73XIABBB",
+          "reward": "모라 30,000 · 영웅의 경험 3 · 정제용 마법 광물 5",
+          "note": "GS73XIABBB와 GS73XOQOTQ 중 하나만 쓸 수 있어요.",
+          "items": [
+            [
+              "gi-mora",
+              30000
+            ],
+            [
+              "gi-hero",
+              3
+            ],
+            [
+              "gi-mystic",
+              5
+            ]
+          ]
+        },
+        {
+          "code": "GS73XOQOTQ",
+          "reward": "모라 30,000 · 영웅의 경험 3 · 정제용 마법 광물 5",
+          "note": "GS73XIABBB와 GS73XOQOTQ 중 하나만 쓸 수 있어요.",
+          "items": [
+            [
+              "gi-mora",
+              30000
+            ],
+            [
+              "gi-hero",
+              3
+            ],
+            [
+              "gi-mystic",
+              5
+            ]
+          ]
+        },
+        {
+          "code": "ANASTASYA",
+          "reward": "모라 20,000 · 영웅의 경험 2 · 정제용 마법 광물 2",
+          "items": [
+            [
+              "gi-mora",
+              20000
+            ],
+            [
+              "gi-hero",
+              2
+            ],
+            [
+              "gi-mystic",
+              2
+            ]
+          ]
+        },
+        {
+          "code": "BDDXLL2RKD9S",
+          "reward": "원석 60 · 모험가의 경험 5",
+          "items": [
+            [
+              "gi-gem",
+              60
+            ],
+            [
+              "gi-adventurer",
+              5
+            ]
+          ]
+        },
+        {
+          "code": "QYJWFB784MFL",
+          "reward": "원석 60 · 모험가의 경험 5",
+          "items": [
+            [
+              "gi-gem",
+              60
+            ],
+            [
+              "gi-adventurer",
+              5
+            ]
+          ]
+        },
+        {
+          "code": "PJ2KEBRAYSRM",
+          "reward": "원석 60 · 모험가의 경험 5",
+          "expirationNote": "12월 29일 종료 안내 · 정확한 시각 미공개",
+          "reviewAfter": "2026-12-31T00:00:00+09:00",
+          "items": [
+            [
+              "gi-gem",
+              60
+            ],
+            [
+              "gi-adventurer",
+              5
+            ]
+          ]
+        }
+      ]
+    },
+    "스타레일": {
+      "redeemUrl": "https://hsr.hoyoverse.com/gift",
+      "instructions": "서버를 확인하고 입력한 뒤 인게임 우편을 확인하세요.",
+      "source": "https://timesaver.gg/blog/honkai-star-rail-codes",
+      "codes": [
+        {
+          "code": "7B4VU9SSYEVT",
+          "reward": "성옥 50 · 신용 포인트 10,000",
+          "items": [
+            [
+              "sr-jade",
+              50
+            ],
+            [
+              "sr-credit",
+              10000
+            ]
+          ]
+        },
+        {
+          "code": "AeonAha",
+          "reward": "여행 가이드 3 · 에이언즈 풍선 2",
+          "items": [
+            [
+              "sr-guide",
+              3
+            ],
+            [
+              "sr-balloon",
+              2
+            ]
+          ]
+        },
+        {
+          "code": "4TKSX77Y58QK",
+          "reward": "성옥 30 · 여행 가이드 3 · 응축한 에테르 5 · 유실된 황금 파편 4 · 신용 포인트 20,000",
+          "items": [
+            [
+              "sr-jade",
+              30
+            ],
+            [
+              "sr-guide",
+              3
+            ],
+            [
+              "sr-aether",
+              5
+            ],
+            [
+              "sr-fragment",
+              4
+            ],
+            [
+              "sr-credit",
+              20000
+            ]
+          ]
+        },
+        {
+          "code": "STARRAILGIFT",
+          "reward": "성옥 50 · 신용 포인트 10,000 · 여행 가이드 2 · 해피 워터 5",
+          "items": [
+            [
+              "sr-jade",
+              50
+            ],
+            [
+              "sr-credit",
+              10000
+            ],
+            [
+              "sr-guide",
+              2
+            ],
+            [
+              "sr-soda",
+              5
+            ]
+          ]
+        },
+        {
+          "code": "IFYOUAREREADINGTHIS",
+          "reward": "성옥 수량 미확인 · 연료 1",
+          "items": [
+            [
+              "sr-jade",
+              null
+            ],
+            [
+              "sr-fuel",
+              1
+            ]
+          ]
+        },
+        {
+          "code": "FAREWELL",
+          "reward": "성옥 60 · 연료 1",
+          "items": [
+            [
+              "sr-jade",
+              60
+            ],
+            [
+              "sr-fuel",
+              1
+            ]
+          ]
+        },
+        {
+          "code": "CREATIONNYMPH",
+          "reward": "성옥 60 · 연료 1",
+          "items": [
+            [
+              "sr-jade",
+              60
+            ],
+            [
+              "sr-fuel",
+              1
+            ]
+          ]
+        },
+        {
+          "code": "OMEGA",
+          "reward": "성옥 60 · 연료 1",
+          "items": [
+            [
+              "sr-jade",
+              60
+            ],
+            [
+              "sr-fuel",
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    "젠레스 존 제로": {
+      "redeemUrl": "https://zenless.hoyoverse.com/redemption",
+      "instructions": "로프넷 레벨 5 이상. 서버를 확인하고 입력한 뒤 인게임 우편을 확인하세요.",
+      "source": "https://checkpointguides.com/zenless-zone-zero-codes/",
+      "codes": [
+        {
+          "code": "RETURN2ZZZ",
+          "reward": "폴리크롬 60 · 데니 6,666",
+          "items": [
+            [
+              "zzz-poly",
+              60
+            ],
+            [
+              "zzz-denny",
+              6666
+            ]
+          ]
+        },
+        {
+          "code": "HOLLOWRUN34",
+          "reward": "폴리크롬 20 · 데니 2,222",
+          "items": [
+            [
+              "zzz-poly",
+              20
+            ],
+            [
+              "zzz-denny",
+              2222
+            ]
+          ]
+        },
+        {
+          "code": "LEVELUP34",
+          "reward": "폴리크롬 20 · 데니 2,222",
+          "items": [
+            [
+              "zzz-poly",
+              20
+            ],
+            [
+              "zzz-denny",
+              2222
+            ]
+          ]
+        },
+        {
+          "code": "INKSHIFT34",
+          "reward": "폴리크롬 20 · 데니 2,222",
+          "items": [
+            [
+              "zzz-poly",
+              20
+            ],
+            [
+              "zzz-denny",
+              2222
+            ]
+          ]
+        },
+        {
+          "code": "ZZZ34SUNBRINGER",
+          "reward": "폴리크롬 60 · 데니 6,666",
+          "items": [
+            [
+              "zzz-poly",
+              60
+            ],
+            [
+              "zzz-denny",
+              6666
+            ]
+          ]
+        },
+        {
+          "code": "ZZZHSRCOLLAB",
+          "reward": "폴리크롬 50",
+          "source": "https://www.youtube.com/watch?v=cIBGOOWBMRo",
+          "official": true,
+          "items": [
+            [
+              "zzz-poly",
+              50
+            ]
+          ]
+        },
+        {
+          "code": "ZENLESSGIFT",
+          "reward": "폴리크롬 50 · 정규 조사원 기록 2 · 변조 W-엔진 전원 3 · 방부 알고리즘 모듈 1",
+          "items": [
+            [
+              "zzz-poly",
+              50
+            ],
+            [
+              "zzz-log",
+              2
+            ],
+            [
+              "zzz-power",
+              3
+            ],
+            [
+              "zzz-module",
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    "명조": {
+      "instructions": "연각 레벨 2부터 단말기 → 설정 → 기타 설정 → 리딤코드에서 입력할 수 있어요.",
+      "source": "https://wutheringwaves.wiki.gg/wiki/Redemption_Codes",
+      "codes": [
+        {
+          "code": "WUTHERINGGIFT",
+          "reward": "별의 소리 50 · 클램 코인 10,000 · 특급 공명 촉진제 2 · 중급 소생 흡입제 2 · 중급 에너지 팩 2",
+          "items": [
+            [
+              "wu-astrite",
+              50
+            ],
+            [
+              "wu-credit",
+              10000
+            ],
+            [
+              "wu-potion",
+              2
+            ],
+            [
+              "wu-revival",
+              2
+            ],
+            [
+              "wu-energy",
+              2
+            ]
+          ]
+        }
+      ]
+    },
+    "실버 팰리스": {
+      "redeemUrl": "https://silverpalace.elementagames.com/special/gift/",
+      "source": "https://gachafeed.moe/silverpalace/codes/",
+      "instructions": "서버를 확인하고 입력한 뒤 인게임 우편을 확인하세요.",
+      "codes": [
+        {
+          "code": "SP1214",
+          "reward": "온스 20,000 · 〈만물 연구〉 확장편 2 · 재연의 도금 책갈피 2",
+          "source": "https://silvernia.dev/coupon/sp1214/",
+          "items": [
+            [
+              "sp-ounce",
+              20000
+            ],
+            [
+              "sp-advanced",
+              2
+            ],
+            [
+              "sp-gold",
+              2
+            ]
+          ]
+        },
+        {
+          "code": "SP777",
+          "reward": "온스 20,000 · 〈만물 연구〉 확장편 2 · 재연의 도금 책갈피 2",
+          "source": "https://silvernia.dev/coupon/sp777/",
+          "items": [
+            [
+              "sp-ounce",
+              20000
+            ],
+            [
+              "sp-advanced",
+              2
+            ],
+            [
+              "sp-gold",
+              2
+            ]
+          ]
+        },
+        {
+          "code": "SP888",
+          "reward": "온스 20,000 · 〈만물 연구〉 확장편 2 · 재연의 도금 책갈피 2",
+          "source": "https://silvernia.dev/coupon/sp888/",
+          "items": [
+            [
+              "sp-ounce",
+              20000
+            ],
+            [
+              "sp-advanced",
+              2
+            ],
+            [
+              "sp-gold",
+              2
+            ]
+          ]
+        },
+        {
+          "code": "SILVERGIFT",
+          "reward": "온스 20,000 · 〈만물 연구〉 확장편 2 · 재연의 도금 책갈피 2",
+          "source": "https://silvernia.dev/coupon/silvergift/",
+          "items": [
+            [
+              "sp-ounce",
+              20000
+            ],
+            [
+              "sp-advanced",
+              2
+            ],
+            [
+              "sp-gold",
+              2
+            ]
+          ]
+        },
+        {
+          "code": "JPOOH",
+          "reward": "온스 20,000 · 〈만물 연구〉 확장편 2 · 재연의 도금 책갈피 2",
+          "source": "https://silvernia.dev/coupon/jpooh/",
+          "status": "reported-expired",
+          "items": [
+            [
+              "sp-ounce",
+              20000
+            ],
+            [
+              "sp-advanced",
+              2
+            ],
+            [
+              "sp-gold",
+              2
+            ]
+          ]
+        }
+      ]
+    },
+    "쁘띠플래닛": {
+      "redeemUrl": "https://planet.hoyoverse.com/ko-kr/redeem",
+      "instructions": "아시아 서버를 선택하세요. 튜토리얼을 진행해 메뉴를 연 뒤 인게임 우편에서 보상을 받으세요.",
+      "source": "https://askpetitplanet.com/ko/codes",
+      "codes": [
+        {
+          "code": "9T7BHKY6WLQD",
+          "reward": "코인 50",
+          "source": "https://x.com/PetitPlanetGame/status/2133864853127262304",
+          "expiresAt": "2026-12-25T00:59:00+09:00",
+          "official": true,
+          "items": [
+            [
+              "pp-coin",
+              50
+            ]
+          ]
+        },
+        {
+          "code": "PTPLCOZYGIFT",
+          "reward": "큐리오 바다 호루라기 5",
+          "source": "https://x.com/PetitPlanetGame/status/2131380983488266746",
+          "expiresAt": "2027-01-06T00:59:00+09:00",
+          "official": true,
+          "items": [
+            [
+              "pp-whistle",
+              5
+            ]
+          ]
+        },
+        {
+          "code": "CUPTPL1204",
+          "reward": "코인 100 · 자갈 10 · 석영 1",
+          "source": "https://x.com/PetitPlanetGame/status/2126504562337173864",
+          "expiresAt": "2027-02-25T00:59:00+09:00",
+          "official": true,
+          "items": [
+            [
+              "pp-coin",
+              100
+            ],
+            [
+              "pp-stone",
+              10
+            ],
+            [
+              "pp-quartz",
+              1
+            ]
+          ]
+        },
+        {
+          "code": "PTPL1204GA",
+          "reward": "코인 100 · 나뭇조각 10 · 자갈 8",
+          "source": "https://x.com/PetitPlanet_JP/status/2128441977381556265",
+          "expiresAt": "2027-02-25T00:59:00+09:00",
+          "official": true,
+          "items": [
+            [
+              "pp-coin",
+              100
+            ],
+            [
+              "pp-twig",
+              10
+            ],
+            [
+              "pp-stone",
+              8
+            ]
+          ]
+        },
+        {
+          "code": "PTPL1204MIRALA",
+          "reward": "코인 100 · 나뭇조각 10",
+          "source": "https://x.com/BeMiraculousLB/status/2128995218653377021",
+          "expiresAt": "2027-02-25T00:59:00+09:00",
+          "kind": "파트너 공개",
+          "items": [
+            [
+              "pp-coin",
+              100
+            ],
+            [
+              "pp-twig",
+              10
+            ]
+          ]
+        },
+        {
+          "code": "PTPL1204MUFFIN",
+          "reward": "코인 100 · 나뭇조각 10",
+          "source": "https://x.com/MuffinCorner/status/2128674294838509685",
+          "expiresAt": "2027-02-25T00:59:00+09:00",
+          "kind": "파트너 공개",
+          "items": [
+            [
+              "pp-coin",
+              100
+            ],
+            [
+              "pp-twig",
+              10
+            ]
+          ]
+        },
+        {
+          "code": "PTPL1204WINX",
+          "reward": "코인 100 · 원목 10",
+          "source": "https://x.com/WinxClubonX/status/2128885874418983079",
+          "expiresAt": "2027-02-25T00:59:00+09:00",
+          "kind": "파트너 공개",
+          "items": [
+            [
+              "pp-coin",
+              100
+            ],
+            [
+              "pp-wood",
+              10
+            ]
+          ]
+        },
+        {
+          "code": "PTPL1204SMURFS",
+          "reward": "코인 100 · 열목 10",
+          "source": "https://x.com/SmurfsMovie/status/2128768965606248461",
+          "expiresAt": "2027-02-25T00:59:00+09:00",
+          "kind": "파트너 공개",
+          "items": [
+            [
+              "pp-coin",
+              100
+            ],
+            [
+              "pp-hardwood",
+              10
+            ]
+          ]
+        },
+        {
+          "code": "PTPL1204CHIITAN",
+          "reward": "코인 100 · 석영 2",
+          "source": "https://x.com/chiitan7407/status/2128685843099607274",
+          "kind": "파트너 공개",
+          "items": [
+            [
+              "pp-coin",
+              100
+            ],
+            [
+              "pp-quartz",
+              2
+            ]
+          ]
+        },
+        {
+          "code": "PTPL1204LOOPY",
+          "reward": "코인 100 · 철광석 2",
+          "source": "https://x.com/ZM_Loopy/status/2128761231444213846",
+          "kind": "파트너 공개",
+          "items": [
+            [
+              "pp-coin",
+              100
+            ],
+            [
+              "pp-iron",
+              2
+            ]
+          ]
+        },
+        {
+          "code": "PTPL1204COZY",
+          "reward": "루아 60",
+          "source": "https://www.youtube.com/watch?v=E7tJ0gpIn1I",
+          "items": [
+            [
+              "pp-lua",
+              60
+            ]
+          ]
+        },
+        {
+          "code": "PTPL1204LIFESIM",
+          "reward": "코인 100 · 나뭇조각 10 · 자갈 8",
+          "items": [
+            [
+              "pp-coin",
+              100
+            ],
+            [
+              "pp-twig",
+              10
+            ],
+            [
+              "pp-stone",
+              8
+            ]
+          ]
+        },
+        {
+          "code": "PTPL1204PLANET",
+          "reward": "코인 100 · 조개껍데기 조각 10",
+          "items": [
+            [
+              "pp-coin",
+              100
+            ],
+            [
+              "pp-shell",
+              10
+            ]
+          ]
+        },
+        {
+          "code": "PTPL1204LIFE3",
+          "reward": "석영 3",
+          "items": [
+            [
+              "pp-quartz",
+              3
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "id": 1371,
+  "slug": "yixuan",
+  "nameKo": "의현",
+  "nameFullKo": "의현",
+  "sourcePage": "https://zzz.gachabase.net/agents/1371/yixuan/release/3.4.0/21075041?lang=ko",
+  "assets": {
+    "portrait": "zzz/characters/1371-yixuan/portrait.webp",
+    "splash": "zzz/characters/1371-yixuan/splash.webp"
+  },
+  "skillTypes": [
+    {
+      "typeId": 0,
+      "typeKo": "일반 공격",
+      "moves": [
+        {
+          "nameKo": "일반 공격: 운소의 형태",
+          "id": 137100001
+        },
+        {
+          "nameKo": "일반 공격: 드리우는 먹빛 구름",
+          "id": 137100002
+        },
+        {
+          "nameKo": "일반 공격: 현묵진법",
+          "id": 137100003
+        },
+        {
+          "nameKo": "일반 공격: 청명의 뇌동",
+          "id": 137100004
+        }
+      ],
+      "image": "zzz/characters/1371-yixuan/skills/0.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 1,
+      "typeKo": "특수 스킬",
+      "moves": [
+        {
+          "nameKo": "특수 스킬: 잿빛 그림자의 비전",
+          "id": 137100005
+        },
+        {
+          "nameKo": "강화 특수 스킬: 먹빛 흔적의 형체",
+          "id": 137100006
+        },
+        {
+          "nameKo": "강화 특수 스킬: 짙은 구름의 술",
+          "id": 137100007
+        },
+        {
+          "nameKo": "강화 특수 스킬: 먹과 함께 사라져라",
+          "id": 137100008
+        }
+      ],
+      "image": "zzz/characters/1371-yixuan/skills/1.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 2,
+      "typeKo": "회피",
+      "moves": [
+        {
+          "nameKo": "회피: 운무 은신법",
+          "id": 137100009
+        },
+        {
+          "nameKo": "대시 공격: 하늘을 찌르는 기세",
+          "id": 137100010
+        },
+        {
+          "nameKo": "회피: 맑은 하늘과의 동행",
+          "id": 137100011
+        },
+        {
+          "nameKo": "회피 반격: 사수 척결",
+          "id": 137100012
+        }
+      ],
+      "image": "zzz/characters/1371-yixuan/skills/2.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 3,
+      "typeKo": "콤보 스킬",
+      "moves": [
+        {
+          "nameKo": "콤보 스킬: 현묵 속공",
+          "id": 137100013
+        },
+        {
+          "nameKo": "궁극기: 청명과 운영",
+          "id": 137100014
+        },
+        {
+          "nameKo": "궁극기: 천 겹의 부적",
+          "id": 137100015
+        }
+      ],
+      "image": "zzz/characters/1371-yixuan/skills/3.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 6,
+      "typeKo": "지원 스킬",
+      "moves": [
+        {
+          "nameKo": "빠른 지원: 유운의 그림자",
+          "id": 137100017
+        },
+        {
+          "nameKo": "패링 지원: 청천의 경지",
+          "id": 137100018
+        },
+        {
+          "nameKo": "지원 돌격: 천상의 공세",
+          "id": 137100019
+        }
+      ],
+      "image": "zzz/characters/1371-yixuan/skills/6.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 5,
+      "typeKo": "핵심 스킬",
+      "moves": [
+        {
+          "nameKo": "핵심 패시브: 술법의 대가",
+          "id": null
+        },
+        {
+          "nameKo": "추가 능력: 일렁이는 현묵",
+          "id": null
+        }
+      ],
+      "image": "zzz/characters/1371-yixuan/skills/5.webp",
+      "iconScope": "shared-skill-type"
+    }
+  ]
+}

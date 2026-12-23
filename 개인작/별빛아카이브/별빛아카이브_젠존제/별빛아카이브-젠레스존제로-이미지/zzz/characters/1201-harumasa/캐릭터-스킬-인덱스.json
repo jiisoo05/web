@@ -1,0 +1,137 @@
+{
+  "id": 1201,
+  "slug": "harumasa",
+  "nameKo": "하루마사",
+  "nameFullKo": "아사바 하루마사",
+  "sourcePage": "https://zzz.gachabase.net/agents/1201/harumasa/release/3.4.0/21075041?lang=ko",
+  "assets": {
+    "portrait": "zzz/characters/1201-harumasa/portrait.webp",
+    "splash": "zzz/characters/1201-harumasa/splash.webp"
+  },
+  "skillTypes": [
+    {
+      "typeId": 0,
+      "typeKo": "일반 공격",
+      "moves": [
+        {
+          "nameKo": "일반 공격: 구름을 뚫고",
+          "id": 120100001
+        },
+        {
+          "nameKo": "일반 공격: 구름을 뚫고·이동",
+          "id": 120100002
+        },
+        {
+          "nameKo": "일반 공격: 떨어지는 날개",
+          "id": 120100003
+        },
+        {
+          "nameKo": "일반 공격: 갑시와 을시",
+          "id": 120100004
+        }
+      ],
+      "image": "zzz/characters/1201-harumasa/skills/0.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 1,
+      "typeKo": "특수 스킬",
+      "moves": [
+        {
+          "nameKo": "특수 스킬: 천라",
+          "id": 120100005
+        },
+        {
+          "nameKo": "강화 특수 스킬: 지망",
+          "id": 120100006
+        },
+        {
+          "nameKo": "강화 특수 스킬: 지망·순항",
+          "id": 120100007
+        }
+      ],
+      "image": "zzz/characters/1201-harumasa/skills/1.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 2,
+      "typeKo": "회피",
+      "moves": [
+        {
+          "nameKo": "회피: 찰나",
+          "id": 120100008
+        },
+        {
+          "nameKo": "대시 공격: 비상하는 활시위",
+          "id": 120100009
+        },
+        {
+          "nameKo": "회피 반격: 숨겨진 검",
+          "id": 120100010
+        },
+        {
+          "nameKo": "대시 공격: 비상하는 활시위·베기",
+          "id": 120100051
+        }
+      ],
+      "image": "zzz/characters/1201-harumasa/skills/2.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 3,
+      "typeKo": "콤보 스킬",
+      "moves": [
+        {
+          "nameKo": "콤보 스킬: 만남·이별",
+          "id": 120100011
+        },
+        {
+          "nameKo": "궁극기: 잔심",
+          "id": 120100012
+        },
+        {
+          "nameKo": "잔심·산화",
+          "id": 120100013
+        }
+      ],
+      "image": "zzz/characters/1201-harumasa/skills/3.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 6,
+      "typeKo": "지원 스킬",
+      "moves": [
+        {
+          "nameKo": "빠른 지원: 팽팽한 활시위",
+          "id": 120100016
+        },
+        {
+          "nameKo": "패링 지원: 방어 태세",
+          "id": 120100017
+        },
+        {
+          "nameKo": "지원 돌격: 방어 태세·베기",
+          "id": 120100018
+        }
+      ],
+      "image": "zzz/characters/1201-harumasa/skills/6.webp",
+      "iconScope": "shared-skill-type"
+    },
+    {
+      "typeId": 5,
+      "typeKo": "핵심 스킬",
+      "moves": [
+        {
+          "nameKo": "핵심 패시브: 여명",
+          "id": null
+        },
+        {
+          "nameKo": "추가 능력: 오버클럭",
+          "id": null
+        }
+      ],
+      "image": "zzz/characters/1201-harumasa/skills/5.webp",
+      "iconScope": "shared-skill-type"
+    }
+  ]
+}
