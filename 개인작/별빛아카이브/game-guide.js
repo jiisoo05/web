@@ -13,7 +13,7 @@ function portraitRarityAttr(character, game=currentGame) {
   return rank?' data-portrait-rarity="'+rank+'" title="'+(game==='젠레스 존 제로'?(rank==='5'?'S급':'A급'):rank+'성')+'"':'';
 }
 const rankBasis = {
-  '스타레일':'4.7 · 혼돈의 기억, 허구 이야기, 종말의 환영',
+  '스타레일':'4.8 출시 초기 · 엘렌/아스트라 야오 참고 평가, 기존 4.7 실전 기록 유지',
   '원신':'원신 7.3 · 기존 캐릭터는 7.2 실전 기록 참고 · 7.3 신규 2명은 편집 기준',
   '명조':'4.0 전반 · 안나 출시 초기 평가 / 기존 3.8 실전 기록 유지',
   '젠레스 존 제로':'3.4 전반 · 시유 방어전 격변 구간과 위험한 강습전 일반 시련'
@@ -81,7 +81,7 @@ function showRankNote(){
   const notes=Object.entries(conditions).map(([name,note])=>
     '<li><strong>'+escapeHTML(name)+'</strong> · '+escapeHTML(note)+'</li>').join('');
   document.querySelector('#rankNote').innerHTML=
-    '<strong>'+escapeHTML(rankBasis[currentGame])+'</strong> · '+(currentGame==='명조'?'2026. 12. 22':'2026. 12. 16')+' 기준<br>'+
+    '<strong>'+escapeHTML(rankBasis[currentGame])+'</strong> · '+(currentGame==='스타레일'?'2026. 12. 23':currentGame==='명조'?'2026. 12. 22':'2026. 12. 16')+' 기준<br>'+
     '역할과 추천 파티에서의 기여도를 종합한 참고용 티어입니다. 같은 티어 안의 순서는 성능 차이를 의미하지 않습니다.'+
     '<details class="book-links"><summary>캐릭터별 평가 조건</summary><ul>'+notes+'</ul>'+
     (hold?'<p>정규 순위 보류 · '+escapeHTML(hold)+'</p>':'')+'</details>'+

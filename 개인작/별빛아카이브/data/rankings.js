@@ -2311,3 +2311,10 @@ const rankings = {
 rankings["명조"].rows.splice(rankings["명조"].rows.findIndex(x=>x[1]===1),0,["안나",0.5,"증폭기","용융"]); rankings["명조"].conditions["안나"]="출시 초기 0.5 편집 참고. 4.0 출시 공략에서 조화 유지·파동 지원 효과와 추천 회전을 확인했습니다. 명함·대체 무기 실전 표본은 아직 부족해 등급을 유지합니다."; rankings["명조"].links.push({"label":"4.0 안나 초기 공략 (시뮬레이션/편집)","url":"https://www.wuwabuild.com/resonators/anna/build"});
 
 rankings["명조"].links.push({label:"4.0 출시 공략 · Mobalytics",url:"https://mobalytics.gg/wuthering-waves/characters/anna-build-guide"});
+
+// 4.8 출시 초기; 실전 표본은 아직 부족.
+for (const row of [["엘렌",0.5,"파멸","얼음"],["아스트라 야오",0.5,"화합","양자"]]) {const r=rankings["스타레일"].rows; if(!r.some(x=>x[0]===row[0])) r.splice(r.findIndex(x=>x[1]===1),0,row);}
+rankings["스타레일"].hold="";
+rankings["스타레일"].conditions["엘렌"]="4.8 출시 초기 0.5티어 참고: 아스트라 연계와 명함 일반 공격 중심 조합 기준. 실전 엔드 콘텐츠 표본 추가 확인 예정.";
+rankings["스타레일"].conditions["아스트라 야오"]="4.8 출시 초기 0.5티어 참고: 일반 공격 중심 조합 지원. 다른 공격 유형에서는 상대 기여도가 달라집니다. 무료 수령과 티어 평가는 별개입니다.";
+rankings["스타레일"].links.push({label:"4.8 공식 업데이트",url:"https://www.hoyolab.com/article/47911800"});

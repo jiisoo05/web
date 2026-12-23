@@ -74,3 +74,5 @@ const prereleaseTiers = {
 };
 
 prereleaseTiers["명조"]=prereleaseTiers["명조"].filter(x=>x.name!=="안나");
+
+prereleaseTiers["스타레일"]=prereleaseTiers["스타레일"].filter(x=>!["엘렌","아스트라 야오"].includes(x.name));

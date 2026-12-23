@@ -364,9 +364,9 @@
      </footer>
 
 
-     <script src="./data/starrail-guides.js?v=20261223-review"></script>
+     <script src="./data/starrail-guides.js?v=20261223-hsr48"></script>
      <script src="./data/game-images.js?v=20261223-anna-portrait"></script>
-     <script src="./data/rankings.js?v=20261223-review"></script>
+     <script src="./data/rankings.js?v=20261223-hsr48"></script>
      <script src="./data/genshin-guides.js"></script>
      <script src="./data/wuwa-guides.js?v=20261223-anna-portrait"></script>
      <script src="./data/zzz-guides.js"></script>
@@ -381,14 +381,14 @@
      <script src="./silver-palace.js?v=20261223-rarity"></script>
      <script src="./petit-planet.js?v=20261221-review"></script>
      <script src="./data/game-help.js?v=20261222-anna"></script>
-     <script src="./data/preview-tiers.js?v=20261223-rarity"></script>
+     <script src="./data/preview-tiers.js?v=20261223-hsr48"></script>
      <script src="./data/wuwa-main-echoes.js?v=20261223-review"></script>
      <script src="./data/guide-review.js?v=1"></script>
-     <script src="./game-guide.js?v=20261223-rail-rarity"></script>
-     <script src="./data/rail-details.js?v=20261220-guide-audit"></script>
+     <script src="./game-guide.js?v=20261223-hsr48"></script>
+     <script src="./data/rail-details.js?v=20261223-hsr48"></script>
      <script src="./rail-copy.js"></script>
      <script src="./data/rail-material-icons.js?v=1"></script>
-     <script src="./rail-view.js?v=20261223-rail-rarity"></script>
+     <script src="./rail-view.js?v=20261223-hsr48"></script>
      <script src="./data/training.js?v=20261223-review"></script>
      <script src="./guide-extras.js?v=20261223-rarity"></script>
      <script src="./data/genshin-73.js?v=20261223-rarity"></script>
@@ -1190,7 +1190,7 @@ const gameCharacters = {
                                    <span class="detail-tag">${safePath}</span>
                                    ${safeElement ? `<span class="detail-tag">${safeElement}</span>` : ""}
                                    ${character.build ? `<span class="detail-tag">★${character.rarity} · ${escapeHTML(character.build.role)}</span>` : ""}
-                                   ${character.build && character.build.status !== "기존 출시" ? `<span class="detail-tag">${escapeHTML(detail?.status?.includes("4.8") ? "출시 전 참고 · "+detail.status : character.build.status)}</span>` : ""}
+                                   ${character.build && character.build.status !== "기존 출시" ? `<span class="detail-tag">${escapeHTML(character.build.status)}</span>` : ""}
                               </div>
                               <h1>${safeName}</h1>
                               <p class="detail-description">${guide ? escapeHTML(characterGuideOverview(character,guide) || guide.role) : safeDescription}</p>

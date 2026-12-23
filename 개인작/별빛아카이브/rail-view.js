@@ -95,7 +95,7 @@ function railGuide(d, b) {
     (d.more.length?fold('기타 스킬 및 행적 이미지',skills(d.more)):''));
   const g=d.growth;
   const growth=card('육성 정보',trainingTable(d)+line('육성 기준',g.priority)+line('추가 능력 개방',g.traceOrder)+line('투자 순서',g.howToInvest)+railMaterialDetails(g));
-  return stats+equipment+teams+growth+combat;
+  return stats+equipment+teams+growth+combat+(d.eidolons?.length?card('성혼 효과',skills(d.eidolons)):'');
 }
 
 function detailedTargets(d,b) {
