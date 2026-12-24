@@ -93,3 +93,12 @@
 .pp-rate-box table{width:100%;max-width:460px;margin:12px 0;font-size:12px;border-collapse:collapse}
 .pp-rate-box caption{text-align:left;font-weight:700;padding-bottom:5px}
 .pp-rate-box th,.pp-rate-box td{padding:4px;border-bottom:1px solid var(--border);text-align:left}
+
+.pp-event[hidden]{display:none!important}
+.pp-event{margin:16px 0 0;padding:18px 22px;border:1px solid var(--border);border-radius:17px;background:var(--card-soft);line-height:1.6}
+.pp-event-label{color:var(--sea);font-size:14px;font-weight:750}
+.pp-event h2{font-size:clamp(18px,2.5vw,22px);margin:6px 0}
+.pp-event p{font-size:16px;color:var(--text-sub);margin:0 0 12px}
+.pp-event-links{display:flex;gap:10px;flex-wrap:wrap}
+.pp-event-links a{display:inline-flex;min-height:40px;align-items:center;padding:6px 13px;border:1px solid var(--sea);border-radius:10px;color:var(--sea);font-weight:700;font-size:14px}
+.pp-event-links a:first-child{background:var(--sea);color:var(--ink)}

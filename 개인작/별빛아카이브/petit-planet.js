@@ -293,3 +293,13 @@
     url.hash='';history.replaceState(history.state,'',url);
   };
 })();
+
+// Hide the time-limited official reward automatically, even if a visitor leaves the tab open.
+(() => {
+  const panel = document.getElementById('pp-archibao-event');
+  if (!panel) return;
+  const deadline = Date.parse('2026-12-25T11:00:00+09:00');
+  const update = () => { panel.hidden = Date.now() >= deadline; };
+  update();
+  const timer = setInterval(() => { update(); if (panel.hidden) clearInterval(timer); }, 15000);
+})();

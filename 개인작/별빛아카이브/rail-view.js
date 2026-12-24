@@ -49,6 +49,8 @@ function railMaterialDetails(g) {
     buildLine(x.name,railText(x.where.join(' · ')))+'</div>').join('');
   return railMaterialTotals(g)+buildLine('집계 기준',railText(g.scope))+
     (stages?details('단계별 돌파 재료','<div class="build-pair">'+stages+'</div>'):buildLine('단계별 돌파 재료','출시 전 미확정'))+
+    ((g.traceStages||[]).length?details('스킬별 레벨업 재료',g.traceStages.map(group=>details(group.label,group.rows.map(row=>railMaterialTable(row.label,row.materials)).join(''))).join('')):'')+
+    ((g.traceNodes||[]).length?details('추가 능력 및 스탯 행적 개방 재료','<div class="build-pair">'+g.traceNodes.map(row=>railMaterialTable(row.label,row.materials)).join('')+'</div>'):'')+
     (locations?details('먼저 모을 재료와 획득처',locations):'');
 }
 

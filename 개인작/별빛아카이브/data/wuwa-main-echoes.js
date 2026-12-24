@@ -306,4 +306,4 @@ const wuwaMainEchoes = {
   }
 };
 
-wuwaMainEchoes["6000244"]={"name":"폴레모스","cost":4,"image":"https://wuwabase.com/images/echoes/6000244.webp","description":"소환해 공중에서 용융 피해를 주고 강하합니다. 15초 안에 반주를 발동하면 다음 변주 캐릭터 공격력이 15초간 10% 증가합니다. 에코 재사용 20초.","source":"https://wikidock.com/wuwa/en/echoes/6000244"};
+wuwaMainEchoes["6000244"]={"name":"폴레모스","cost":4,"image":"./images/wuwa/anna/polemos.webp","description":"소환해 공중에서 용융 피해를 주고 강하합니다. 15초 안에 반주를 발동하면 다음 변주 캐릭터 공격력이 15초간 10% 증가합니다. 에코 재사용 20초.","source":"https://wikidock.com/wuwa/en/echoes/6000244"};
