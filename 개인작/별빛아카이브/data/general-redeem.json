@@ -567,6 +567,21 @@
       "source": "https://askpetitplanet.com/ko/codes",
       "codes": [
         {
+          "code": "PTPL1204",
+          "reward": "큐리오 바다 호루라기 10",
+          "source": "https://www.hoyolab.com/article/47284542",
+          "expiresAt": "2027-01-03T11:00:00+09:00",
+          "official": true,
+          "kind": "특별방송 공개",
+          "note": "출시 전 특별방송에서 공지된 시즌 큐리오 교환 재화입니다. 사용 후 게임 내 우편함에서 30일 이내 수령하세요.",
+          "items": [
+            [
+              "pp-whistle",
+              10
+            ]
+          ]
+        },
+        {
           "code": "9T7BHKY6WLQD",
           "reward": "코인 50",
           "source": "https://x.com/PetitPlanetGame/status/2133864853127262304",

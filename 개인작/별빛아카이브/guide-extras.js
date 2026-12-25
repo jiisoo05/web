@@ -13,7 +13,7 @@ function loadExtra(key) {
       job.resolve = resolve;
       job.reject = error=>{extras.delete(key);reject(error);};
       const loader = document.createElement('script');
-      loader.src = './data/extra-' + key + '.js' + (['genshin','wuwa','zzz'].includes(key) ? '?v=20261222-review' : '');
+      loader.src = './data/extra-' + key + '.js' + (key==='wuwa' ? '?v=20261225-anna-materials' : ['genshin','zzz'].includes(key) ? '?v=20261222-review' : '');
       loader.onerror = job.reject;
       document.head.append(loader);
     });
