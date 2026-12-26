@@ -567,6 +567,32 @@
       "source": "https://askpetitplanet.com/ko/codes",
       "codes": [
         {
+          "code": "QB6TGE3Q4R4V",
+          "reward": "루아 40",
+          "source": "https://x.com/PetitPlanet_KR/status/2136265670518042894",
+          "expiresAt": "2027-01-01T00:59:00+09:00",
+          "official": true,
+          "items": [
+            [
+              "pp-lua",
+              40
+            ]
+          ]
+        },
+        {
+          "code": "9ANAGW395R5Z",
+          "reward": "루아 60",
+          "source": "https://x.com/PetitPlanet_KR/status/2136649478505664919",
+          "expiresAt": "2027-02-15T00:59:00+09:00",
+          "official": true,
+          "items": [
+            [
+              "pp-lua",
+              60
+            ]
+          ]
+        },
+        {
           "code": "PTPL1204",
           "reward": "큐리오 바다 호루라기 10",
           "source": "https://www.hoyolab.com/article/47284542",
