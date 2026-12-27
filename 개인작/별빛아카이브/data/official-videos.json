@@ -65,14 +65,10 @@
     "channel": "UCmry1hfaRHI_iTfxUMhC8mA",
     "redeemUrl": "https://zenless.hoyoverse.com/redemption",
     "broadcast": {
-      "id": "A9v-nLGi_Xc",
-      "title": "3.4 버전 「긴 나날의 끝자락」 특별 방송",
-      "startsAt": "2026-11-20T19:30:00+09:00",
-      "expiresAt": "2026-11-23T01:00:00+09:00",
-      "codes": [
-        "SUNCHASER"
-      ],
-      "source": "https://zenless.hoyoverse.com/ko-kr/news/167399"
+      "title": "3.5 버전 「우리들의 시대에」 특별 방송",
+      "startsAt": "2026-12-30T20:30:00+09:00",
+      "codes": [],
+      "source": "https://zenless.hoyoverse.com/ko-kr/news/168478"
     },
     "latest": {
       "id": "qWE87piYb1A",
