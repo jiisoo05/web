@@ -447,7 +447,7 @@ Object.assign(kafkaPreview,{
 });
 
 // Only these traits/dates have been announced by the publisher. Other forecast
-// values and quantitative rankings are displayed inside a collapsed spoiler.
+// values and quantitative rankings remain labeled as pre-release estimates.
 const previewOfficialMetadata={
   "원신":{
     "평말":{officialTypes:["element"],publicMeta:"공식 소개 공개 · 가진낭시진군 (평 할머니)"},
@@ -470,3 +470,51 @@ const previewOfficialMetadata={
 for(const [game,entries] of Object.entries(prereleaseTiers))for(const entry of entries){
  Object.assign(entry,previewOfficialMetadata[game]?.[entry.name]||{});
 }
+
+// 2026-12-28: watch list is intentionally separate from revealed previews.
+// A rumor never qualifies for a live tier or a released character guide.
+const hsrRumor="https://www.buffgo.com/blog/hsr-leak";
+const hsrRumor2="https://www.playerauctions.com/honkai-star-rail-guide/news/hsr-leaks/";
+const hsrPv="https://www.youtube.com/watch?v=1xrJcXMjxzs";
+const wwRumor="https://www.gamsgo.com/ko/blog/wuwa-amethyst-leaks";
+const zzzRumor="https://www.buffgo.com/blog/zzz-leak";
+function rumorCandidate({name,meta,role="전투 역할 미정",why,links,art,portrait,path="미정",element="미정",partyPending}){
+ const defaultArt=previewPortrait("unrevealed.svg",links[0].url,"신규 공식 일러스트 미확인 · 대체 아이콘");
+ return {name,meta:"2026.12.28 확인 · "+meta,role,why,watchOnly:true,tier:null,path,element,typeIcons:{},speculativeTypes:[...(path!=="미정"?["path"]:[]),...(element!=="미정"?["element"]:[])],roles:[],
+ portrait:portrait||art||defaultArt,
+ evidence:"비공식 보도·커뮤니티 로드맵을 바탕으로 기록했습니다. 플레이어블 여부, 일정 및 전투 기능은 미확정이며 동일 유출자의 재인용일 수 있습니다.",
+ revisit:"공식 캐릭터 소개·정식 버전 공지와 실제 전투 자료 확인 후 공개 예정 목록으로 이동합니다.",
+ partyPending:partyPending||"전투 정보가 부족하여 파티 추천은 보류합니다.",
+ previewBuild:[["무기·분류·속성","확정 정보가 없습니다. 표시된 예상 분류도 변동 가능합니다."],["스킬·장비·육성","정식 계수와 장비·재료가 확인되지 않아 세팅과 종결 스탯 추천을 보류합니다."]],
+ links};
+}
+const hsrNews=(...extra)=>[previewLink("5.x 비공식 로드맵",hsrRumor),previewLink("후속 출시설 비교",hsrRumor2),...extra];
+const hsrRumorArt=file=>previewPortrait("rumor-"+file+".webp",hsrRumor,"비공식 보도에 인용된 기존 PV 이미지 · 정식 출시 일러스트 아님");
+const oldHsr=(file)=>({src:"./별빛아카이브_스타레일/images/characters/"+file+".webp",credit:"기존 출시 캐릭터 아이콘 · 신규 형태 이미지 미공개",url:hsrRumor});
+prereleaseTiers["스타레일"].push(
+ rumorCandidate({name:"베르타 3세",meta:"5.1 출시설",why:"공개 영상에 등장한 인물로 5.1 플레이어블 후보로 거론됩니다. 폴카 카카몬드와 관련되거나 함께 출시된다는 소문이 있지만 관계와 별개 캐릭터 여부는 확정되지 않았습니다.",art:hsrRumorArt("berta"),links:hsrNews(previewLink("공식 스토리 영상",hsrPv))}),
+ rumorCandidate({name:"폴카 카카몬드",meta:"5.1 동반 출시설 · 근거 약함",why:"베르타 3세와 함께 로드맵에 언급됩니다. 인물의 관계·실제 플레이어블 여부 및 전투 기믹이 불명확합니다.",links:hsrNews()}),
+ rumorCandidate({name:"옵시디언",meta:"5.2 출시설",role:"지속 피해 파티 생존 지원설",why:"전략투자부 인물의 플레이어블 출시에 관한 소문입니다. 카프카 신규 형태와 지속 피해 파티를 구성한다는 가설이 있으나 확정 스킬은 없습니다.",art:hsrRumorArt("obsidian"),links:hsrNews(previewLink("공식 스토리 영상",hsrPv)),partyPending:"카프카 신규 형태와 지속 피해 조합설만 있습니다. 실제 생존 지원과 지속 피해 발동 조건은 미확인입니다."}),
+ rumorCandidate({name:"카프카 신규 형태",meta:"5.2 출시설",role:"지속 피해 딜러설",why:"기존 카프카의 다른 전투 형태가 등장한다는 로드맵입니다. 지속 피해 및 종말 운명의 길과 관련된 해석이 있으나 스킬·운명의 길·속성은 확정되지 않았습니다.",art:hsrRumorArt("kafka-future"),links:hsrNews(previewLink("공식 스토리 영상",hsrPv))}),
+ rumorCandidate({name:"단항 신규 형태",meta:"5.3 출시설",role:"추가 공격 딜러설",why:"기존 단항과 별개의 신규 형태가 추가된다는 소문입니다. 추가 공격 중심이라는 초기 주장이 있지만 조합과 실제 역할은 확인되지 않았습니다.",portrait:oldHsr("단항"),links:hsrNews()}),
+ rumorCandidate({name:"Xuan Quan",meta:"5.3 출시설 · 한글명 확인 중",role:"생존 지원설",why:"공개 영상에 등장한 인물로, 신규 생존 지원 캐릭터 후보로 거론됩니다. 공식 한국어 플레이어블 소개 및 전투 데이터는 확인되지 않았습니다.",art:hsrRumorArt("xuan-quan"),links:hsrNews(previewLink("공식 스토리 영상",hsrPv))}),
+ rumorCandidate({name:"Mar. 7th 신규 형태",meta:"5.4 출시설",why:"또 다른 Mar. 7th 형태가 초기 로드맵에서 언급됩니다. 기존 출시 형태와 구분되며 무기·속성·운명의 길은 미확정입니다.",portrait:oldHsr("Mar. 7th"),links:hsrNews()}),
+ rumorCandidate({name:"스티븐 로이드",meta:"5.5~5.7 장기 출시설",why:"천재 클럽 관련 인물로 후속 플레이어블 후보에 이름이 올랐으나 정확한 순서 및 신규 전투 외형을 확인할 근거가 부족합니다.",links:hsrNews()}),
+ rumorCandidate({name:"카스토리스 신규 형태",meta:"5.5~5.7 장기 출시설",why:"카스토리스의 추가 형태가 장기 로드맵에 언급됩니다. 기존 카스토리스의 스킬과 해당 신규 형태를 동일시하지 않습니다.",portrait:oldHsr("카스토리스"),links:hsrNews()}),
+ rumorCandidate({name:"개척자 추가 형태",meta:"5.5~5.7 장기 출시설 · 근거 약함",why:"공식 공개된 개척자·종말과는 별개로 추가 형태가 거론되지만, 새로운 운명의 길인지조차 확인되지 않았습니다.",links:hsrNews()})
+);
+prereleaseTiers["명조"].push(
+ rumorCandidate({name:"아메시스트",meta:"4.1 출시설",role:"협동 공격 / 기록 재현 기믹설",why:"비공식 정보에서 잔상과 기록한 공격을 다시 발동하는 기믹이 언급됩니다. 무기·속성·공명 모드와 정확한 역할은 공식 미공개입니다.",links:[previewLink("4.1 테스트 루머",wwRumor),previewLink("국내 커뮤니티 관찰","https://gall.dcinside.com/mgallery/board/view/?id=wutheringwaves&no=3105089&page=1")],partyPending:"안나·루시엘과 연계된다는 가설은 있으나 공명 모드와 실제 스킬 조건이 미확정입니다."}),
+ rumorCandidate({name:"산화 신규 형태",meta:"후속 버전 출시설 · 근거 약함",why:"기존 산화의 별도 형태가 등장한다는 장기 소문입니다. 공식 소개 및 새 캐릭터의 전투 정보는 아직 확인되지 않았습니다.",links:[previewLink("비공식 픽업 전망","https://www.gamsgo.com/ko/blog/%EB%AA%85%EC%A1%B0-%ED%94%BD%EC%97%85-%EC%9C%A0%EC%B6%9C")]}),
+ rumorCandidate({name:"카카루 신규 형태",meta:"후속 버전 출시설 · 근거 약함",why:"기존 카카루의 신규 형태를 거론하는 로드맵입니다. 버전과 신규 무기, 속성, 역할 모두 미정입니다.",links:[previewLink("비공식 픽업 전망","https://www.gamsgo.com/ko/blog/%EB%AA%85%EC%A1%B0-%ED%94%BD%EC%97%85-%EC%9C%A0%EC%B6%9C")]})
+);
+const zzzNews=[previewLink("3.6~3.7 비공식 로드맵",zzzRumor),previewLink("후속 에이전트 전망","https://www.gamsgo.com/ko/blog/zzz-upcoming-banners")];
+prereleaseTiers["젠레스 존 제로"].push(
+ rumorCandidate({name:"미스티 (지니)",meta:"3.6 출시설",role:"대기형 지원설",why:"기존 스토리에서 등장한 AI 관련 인물입니다. 비공식 자료에서는 아군을 지원하는 특성이 거론되지만 정식 속성과 특성은 미공개입니다.",art:previewPortrait("rumor-misty.webp",zzzRumor,"비공식 보도 내 기존 스토리 이미지 · 출시 일러스트 아님"),links:[...zzzNews,previewLink("공식 스토리 자료","https://zenless.hoyoverse.com/ko-kr/news/163799")],partyPending:"선브링어와의 조합설이 있으나 정확한 지원 조건 및 대체 파티원은 미정입니다."}),
+ rumorCandidate({name:"뮤니 허먼드",meta:"3.6 출시설 · 한글명 미확정",why:"휴기 허먼드와 관련된 인물로 두 캐릭터의 연계 공격 가능성이 언급됩니다. 실제 특성, 속성 및 연계 조건은 공식 미공개입니다.",links:zzzNews}),
+ rumorCandidate({name:"셀레네 플린트",meta:"3.6 출시설 · 한글명 미확정",why:"플린트 공방 관련 인물로 비공식 후보 목록에 등장합니다. 정확한 출시 순서와 전투 방식은 미확정입니다.",links:zzzNews}),
+ rumorCandidate({name:"렉스 플린트",meta:"3.x 후속 등장설 · 플레이어블 미확정",why:"비공식 인물 자료에서 연구원으로 소개되지만 NPC 등장과 플레이어블 출시는 별개입니다.",links:zzzNews}),
+ rumorCandidate({name:"둘시 로페트",meta:"3.x 후속 등장설 · 한글명 미확정",why:"빅토리아 하우스키핑 관련 인물 자료에서 거론됩니다. 획득 가능 여부와 전투 기능은 확인되지 않았습니다.",links:zzzNews}),
+ rumorCandidate({name:"나루메아",meta:"3.7 콜라보 소문 · 공식 미발표",why:"그랑블루 판타지 리링크 콜라보 및 플레이어블 등장설입니다. 다른 작품의 기존 일러스트를 공식 젠레스 존 제로 출시 이미지로 사용하지 않습니다.",links:zzzNews}),
+ rumorCandidate({name:"니콜 신규 형태",meta:"장기 희망·추측 · 근거 매우 약함",why:"커뮤니티에서 S급 니콜을 기대하고 있으나 신뢰할 만한 출시 일정이나 키트 정보가 없다고 보도된 상태입니다. 확정 신캐가 아닙니다.",links:[previewLink("출시설 근거 확인",zzzRumor)]})
+);

@@ -153,6 +153,29 @@
       card.append(art,body);previews.append(card);
     }
   }
+  if(previews){
+    const watch=el("section","forecast-watch"); watch.setAttribute("aria-labelledby","sp-watch-title");
+    const heading=el("h4","watch-heading","추후 등장 · 출시 미확정 관찰 목록");heading.id="sp-watch-title";
+    const intro=el("p","prerelease-note","공식 플레이어블 출시 소개가 없는 후보입니다. 스토리 등장과 실제 출시는 별개입니다.");
+    const fold=el("details","forecast-spoiler forecast-watch-spoiler"),summary=el("summary");
+    summary.append(el("span","spoiler-tag","유출 정보입니다"),el("span","spoiler-action","클릭해서 확인하기"));
+    const body=el("div","forecast-spoiler-body"),grid=el("div","prerelease-grid");
+    const rows=[
+      ["분홍 머리 인물 (이름 미정)","1.2 등장설 · 근거 제한적","비공식 후속 버전 포스터 해석에서 언급된 인물입니다. 이름과 플레이어블 여부가 확인되지 않아 추정 이미지를 실제 캐릭터 일러스트로 사용하지 않습니다.","https://begchi.com/36526"],
+      ["펠리아나 여왕","스토리 인물 · 출시설 미확정","실버 팰리스의 기존 스토리 인물로 플레이어블 가능성이 거론되지만 공식 출시 안내와 전투 데이터는 없습니다.","https://www.gamsgo.com/ko/blog/silver-palace-banner-leaks"]
+    ];
+    for(const [name,meta,desc,url] of rows){
+      const card=el("article","prerelease-card");
+      const img=el("img","prerelease-portrait");img.src="./images/preview-tiers/unrevealed.svg";img.alt="공식 출시 일러스트 미확인";img.loading="lazy";
+      const head=el("div","prerelease-card-head");head.append(el("h4","",name),el("span","prerelease-badge","출시 미확정"));
+      const notice=el("p","spoiler-warning","비공식 유출·추측 · 2026.12.28 확인");
+      const types=el("span","forecast-type-row");types.append(el("span","forecast-type-chip","전투 유형 미정"),el("span","forecast-type-chip","속성 미정"));
+      const party=el("section","forecast-party");party.append(el("h5","","예상 파티 · 미정"),el("p","forecast-party-note","전투 정보가 부족하므로 스킬·동료·장비 추천은 보류합니다."));
+      const evidence=el("details","book-links");evidence.append(el("summary","","평가 근거와 비교 조건"),el("p","","정식 소개, 스킬, 획득 일정이 확인되면 출시 예정 목록으로 이동합니다."),link(url,"비공식 출시설 출처"));
+      card.append(img,head,notice,el("p","prerelease-meta",meta),types,el("p","",desc),party,evidence);grid.append(card);
+    }
+    body.append(grid);fold.append(summary,body);watch.append(heading,intro,fold);previews.parentNode.append(watch);
+  }
   const setupHref=key=>"./setup-check.html?game=silver-palace&character="+encodeURIComponent(key);
   const render = (key) => {
     const c = data.guides[key];
