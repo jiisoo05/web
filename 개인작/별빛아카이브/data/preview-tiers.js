@@ -338,8 +338,8 @@ prereleaseTiers["원신"] = [
       ["전용 및 대체 무기","전용 5성 창(정식 이름 미확정): 테스트 90레벨 기초 공격력 674 / 치확 22.1%, 1재련 E·Q 발동 시 공격력 20%와 조건부 원소 피해 20%, 에너지 회복 및 파티 지원. 페보니우스 장창은 원충과 입자 지원, 천공의 마루는 높은 기초 공격력·원충, 식재는 공격력 확보, 천암장창은 리월 편성에서 공격력·치확 확보. 낚시 무기 어획도 원충 대안입니다."],
       ["성유물 · 주옵션","신규 Empyrean Sojourn(공식 한글명 미확정) 4세트 시험 효과: 원충 20%, 착용자 스킬·폭발 피해 25%, 각성 파티원 원소 피해 30% 조건부 지원. 왕실의 의식 4세트 대체 가능(파티 내 중복 주의). 시계 원충 또는 공격력%, 성배 공격력% 또는 물 원소 피해, 왕관 치확/치피 또는 공격력%."],
       ["예상 파티 및 대체","호두 / 야란 / 평말 / 종려: 지속 물 부착·증발·보호막. 소 / 한운 / 파루잔 / 평말: 낙하 피해 지원과 바람 버프. 감우 / 신학 / 에스코피에 / 평말: 빙결·얼음 피해 지원이나 빙결 면역 적에는 효율 확인. 명함에서는 정화 스택 공유가 각성 동료 한정이라 비리월 딜러에게 같은 효율을 기대하면 안 됩니다."],
-      ["필수·종결 스탯 (임시)","테스트 기준 전투 중 공격력 2,500에서 원소 피해 지원 상한 40% 도달(100당 1.6%). 페보니우스 기준 비전투 공격력 1,700~1,900, 원충 150~165%, 치확 60~75%, 치피 155~180%는 참고 세팅이지 필수·종결 확정값이 아닙니다. 원소폭발 매 회전 사용 → 전투 중 공격력 2,500 → 치확/치피 순서로 점검합니다. HP는 주요 버프 기준이 아닙니다."],
-      ["육성 재료 · 테스트 자료","돌파 후보: 순수한 청금석 1/9/9/6, 유리백합 168, 단단한/날카로운/역전의 화살촉 18/30/36, 신규 보스 재료 46, 모라 420,000. 특성 하나 1→10: 근면 책 3/21/38, 화살촉 6/22/31, 신규 주간 보스 재료 6, 지식의 왕관 1, 모라 1,652,500. 출시 전 재료 변경 가능하며 신규 보스 획득처와 확정 수량은 공식 안내 후 확인합니다."],
+      ["필수·종결 스탯 (임시)","세 가지 형상을 6초 내 발동하거나 Q 사용 시 10초 동안 버프가 유지됩니다. 테스트 기준 전투 중 공격력 2,500에서 원소 피해 지원 상한 40% 도달(100당 1.6%). 페보니우스 기준 비전투 공격력 1,700~1,900, 원충 150~165%, 치확 60~75%, 치피 155~180%는 참고 세팅이지 필수·종결 확정값이 아닙니다. 원소폭발 매 회전 사용 → 전투 중 공격력 2,500 → 치확/치피 순서로 점검합니다. HP는 주요 버프 기준이 아닙니다."],
+      ["육성 재료 · 테스트 자료","돌파 후보: 순수한 청금석 1/9/9/6, 유리백합 168, 견고한/날카로운/역전의 화살촉 18/30/36, 신규 보스 재료 46, 모라 420,000. 특성 하나 1→10: 근면 책 3/21/38, 화살촉 6/22/31, 신규 주간 보스 재료 6, 지식의 왕관 1, 모라 1,652,500. 출시 전 재료 변경 가능하며 신규 보스 획득처와 확정 수량은 공식 안내 후 확인합니다."],
       ["운명의 자리 · 테스트판","1돌 정화 피해·공격력 강화, 2돌 정화 피해가 기존의 150%로 증가하고 비각성 동료에게도 스택 공유, 3돌 E 레벨 +3, 4돌 형상 발동 시 방어력 감소 30%, 5돌 Q 레벨 +3, 6돌 정화 직후 파티원 치피 100% 및 평말의 제한적 물 원소 일반 공격 강화. 정식 수치 확인 전 돌파 추천은 보류합니다."]
     ],
     links:[
@@ -351,3 +351,97 @@ prereleaseTiers["원신"] = [
     ]
   }
 ];
+
+// 2026-12-28: official reveals and separate watch-list candidates.
+const previewPortrait=(file,url,credit="공식 한국어 공개 영상 썸네일")=>({src:"./images/preview-tiers/"+file,credit,url});
+const previewTeam=(names,roles)=>names.map((name,i)=>({name,role:roles[i]}));
+const previewLink=(label,url)=>({label,url});
+const qingUrl="https://www.youtube.com/watch?v=uEKlrD_gsik";
+prereleaseTiers["원신"].push({
+ name:"청평",rarity:4,path:"법구",element:"얼음",typeIcons:{},speculativeTypes:["path"],tier:null,roles:["서브 딜러","서포터"],
+ meta:"7.4 해등절 출시 예상 · 2027년 1월 27일경 · 등급/무기 테스트판",role:"서브 딜러 / 버퍼 · 리월 각성",
+ portrait:previewPortrait("qingping.webp",qingUrl),
+ why:"바둑을 두는 리월의 기사입니다. 공식 소개로 외형이 공개됐으며, 테스트에서는 얼음 법구 4성으로 바둑판 안에서 아군 공격에 반응해 백돌과 버프를 만드는 대기형 지원 캐릭터입니다.",
+ evidence:"공식 12월 22일 소개와 7.4 베타 해설을 비교했습니다. 정식 희귀도, 기원 일정은 미확정이며 해등절 무료 선택 가능성도 아직 확정되지 않았습니다.",
+ revisit:"백돌 생성 간격, 각성 조건, 명함/6돌 비교 및 나선비경에서 파티 기여도 확인.",
+ party:previewTeam(["소","평말","청평","한운"],["낙하 딜러","피해 지원","각성 / 서브 딜러","낙하 지원 / 회복"]),partyNote:"리월 각성 낙하 공격 조합. 호두·야란·청평·종려 또는 감우·청평·향릉·베넷도 후보이며 반응 유지 여부를 확인해야 합니다.",
+ previewBuild:[
+ ["스킬 · 테스트판","E로 19×19 바둑판을 생성하고 영역 내 공격에 반응해 백돌을 놓습니다. 백돌 4개로 얼음 피해를 발동하며, 무작위 공격 관련 버프를 쌓습니다. Q는 바둑판 효과와 백돌 생성을 지원합니다. E 우선, Q 다음, 일반 공격 후순위."],
+ ["추천 무기","페보니우스 비전: 팀 원소 에너지 지원과 본인 원충. 음유시인의 악장은 개인 피해, 만국 항해용해도 등 제작 무기는 대체 후보입니다. 팀 원소 폭발이 끊기는 경우 원충을 우선합니다."],
+ ["성유물","신규 Empyrean Sojourn(공식 한글명 미정) 4세트는 각성 파티 피해 지원, 황금 극단 4세트는 대기 중 E 피해 강화 대안. 시간의 모래 원충/공격력%, 성배 얼음 피해, 왕관 치확/치피."],
+ ["스탯 · 육성","원충을 매 회전 Q에 필요한 만큼 확보한 뒤 치확·치피·공격력을 챙깁니다. 출시에 따른 최종 수치는 보류. 테스트 재료: 서늘한 빙옥 1/9/9/6, 침옥 168, 신병/사관/위관 휘장 18/30/36, 신규 보스 46, 모라 420,000. 특성 하나: 번영 책 3/21/38, 휘장 6/22/31, 신규 주간 보스 6, 왕관 1, 모라 1,652,500."],
+ ["추가 능력","각성 조합에서 치확·피해·원충 버프 공유가 핵심입니다. 운명의 자리별 효과와 계수는 테스트판 변경 여부를 확인 후 확정합니다."]
+ ],
+ links:[previewLink("공식 한국 소개",qingUrl),previewLink("테스트 스킬·재료·돌파","https://www.icy-veins.com/genshin-impact/qingping-profile-talents-constellations"),previewLink("테스트 장비","https://www.icy-veins.com/genshin-impact/qingping-guide-best-builds"),previewLink("테스트 파티","https://www.icy-veins.com/genshin-impact/qingping-team-guide")]
+});
+const giRumor="https://www.fmkorea.com/10683104327",giRoadmap="https://www.gamsgo.com/ko/blog/genshin-7-5-banner",giUnknown="https://namu.moe/w/원신/업데이트";
+function watchGenshin({name,art,artUrl,credit,element="미정",role,why,meta,links=[],party,partyNote}){
+ return {name,watchOnly:true,tier:null,path:"미정",element,typeIcons:{},speculativeTypes:element==="미정"?[]:["element"],roles:[],meta,role,why,
+  portrait:previewPortrait(art||"unrevealed.svg",artUrl||giRumor,credit||"공식 외형 미확인 · 대체 아이콘"),
+  evidence:"향후 플레이어블 출시 여부·버전·전투 정보는 공식 확정되지 않았습니다. 공식 스토리 등장과 유출 루머는 별개입니다.",
+  revisit:"공식 캐릭터 발표 및 실제 테스트 자료 공개 시 무기, 원소, 스킬, 재료, 파티를 검증합니다.",
+  ...(party?{party,partyNote,partyStatus:"가설 · 미검증"}:{partyPending:"스킬 구조와 파티 조건 미공개. 확정 근거가 생기기 전에는 추천 파티를 제시하지 않습니다."}),
+  previewBuild:[["무기·원소","무기 미정. "+(element==="미정"?"원소 미정.":element+" 원소설은 비공식 정보입니다.")],["스킬·성유물·육성","정식 전투 정보와 테스트 데이터가 없어 장비·스탯·재료 추천을 보류합니다."]],
+  links:[...links,previewLink("후속 버전 소문 · 일정 미확정",giRumor),previewLink("출시 후보 분석",giRoadmap)]};
+}
+prereleaseTiers["원신"].push(
+ watchGenshin({name:"노이",art:"noy.webp",artUrl:"https://www.youtube.com/watch?v=bvnc0HKUfig",credit:"원신 공식 스네즈나야 소개 (기존 모습)",element:"바람",role:"메인 딜러 / 지원 가능성 · 비공식",meta:"스토리 등장 확인 · 7.5/7.6 출시설",why:"공식 스네즈나야 소개에 등장합니다. 비공식 자료에서 바람 원소와 두 가지 운용 방식이 거론되지만 버전과 실제 역할은 미확정입니다.",links:[previewLink("공식 노이 소개","https://www.youtube.com/watch?v=bvnc0HKUfig")]}),
+ watchGenshin({name:"K.K.",role:"메인 딜러설 · 미확정",meta:"7.5/7.6 출시설 · 외형 미공개",why:"후속 캐릭터 후보로 거론되지만 최신 공식 외형, 무기, 원소, 스킬은 확인되지 않았습니다. 구 디자인을 출시 이미지로 사용하지 않습니다."}),
+ watchGenshin({name:"엔죠",art:"enjou.webp",artUrl:"https://x.com/GenshinImpact/status/1768126019700236398",credit:"2024 공식 화이트데이 일러스트 · 기존 심연 봉독자 모습",role:"미정 · NPC의 플레이어블 출시설",meta:"7.6 출시설 · 4성설 미확정",why:"연하궁에서 만났던 심연 교단의 엔죠입니다. 공식 기존 모습은 공개됐으나 인간형 신캐 디자인과 전투 원소는 미확정입니다.",links:[previewLink("공식 기존 등장 영상","https://www.youtube.com/watch?v=Jy2ue6lBY5Q"),previewLink("공식 이벤트 일러스트 보도","https://www.siliconera.com/enjou-appears-in-genshin-impact-white-day-2024-artwork/")]}),
+ watchGenshin({name:"폴라",role:"서포터설 · 미확정",meta:"후속 버전 출시설 · 외형 미공개",why:"공주로 언급되는 비공식 후보입니다. K.K.·노이와 조합된다는 소문은 있으나 스킬과 파티 조건이 공개되지 않았습니다."}),
+ watchGenshin({name:"데인슬레이프",art:"dain.webp",artUrl:"https://www.hoyolab.com/article/79100",credit:"기존 데인슬레이프 공개 일러스트 (일본어 소개 재게시)",role:"미정 · 기존 스토리 인물",meta:"7.x 후반 출시설 · 정확한 일정 미정",why:"가지의 수호자 데인슬레이프입니다. 공식적으로 오래전부터 등장했지만 이후 플레이어블 전투 정보와 원소·무기는 아직 확인되지 않았습니다.",links:[previewLink("공식 성우 공개","https://www.hoyolab.com/article/79100"),previewLink("후속 버전 관찰","https://namu.moe/w/원신/업데이트")]} )
+);
+
+const wuwaRoadmap="https://www.gamsgo.com/ko/blog/wuwa-simulsys-preview";
+const wuwaPv="https://www.youtube.com/watch?v=cZp_pTUPUNw";
+function wuwaFuture({name,file,video,caption,slot,path="미정",element="미정",why,party,partyNote}){
+ const url="https://www.youtube.com/watch?v="+video;
+ return {name,tier:null,path,element,typeIcons:{},speculativeTypes:[...(path!=="미정"?["path"]:[]),...(element!=="미정"?["element"]:[])],roles:[],meta:"신 연방 공식 공개 · "+slot+" (비공식 일정)",role:"전투 역할 미확정",portrait:previewPortrait(file+".webp",url,"쿠로게임즈 공식 한국 소개 영상"),
+ why:caption+" — "+why,evidence:"2026년 11월 18일 공식 일러스트·영상 확인. 4.x 출시 순서, 등급과 전투 기능은 정식 발표 전까지 바뀔 수 있습니다.",revisit:"개별 공명자 공식 소개에서 무기·속성·스킬과 공명 체인, 전용 무기 및 주 에코를 확인합니다.",
+ ...(party?{party,partyNote,partyStatus:"가설 · 미검증"}:{partyPending:"전투 기믹과 공명 모드가 미공개이므로 정확한 파티 추천은 보류합니다."}),
+ previewBuild:[["무기 · 속성", (path==="미정"?"무기 미정":path+"설 (비공식)")+" / "+(element==="미정"?"속성 미정":element+"설 (비공식)")],["스킬 · 에코 · 육성","공식 정보 미공개. 전용 무기·공명 효율·치확·치피·주 에코·화음 세트는 성능 자료 공개 후 반영합니다."]],
+ links:[previewLink("공식 캐릭터 소개",url),previewLink("공식 신 연방 PV",wuwaPv),previewLink("4.x 비공식 로드맵",wuwaRoadmap)]};
+}
+prereleaseTiers["명조"].push(
+ wuwaFuture({name:"케언",file:"cairn",video:"5wWw4gYKBWI",caption:"죄악의 피와 정화의 비",slot:"4.1 출시설",why:"신 연방 트레일러에서 공개된 남성 공명자. 무기 종류와 속성은 공식적으로 밝혀지지 않았습니다."}),
+ wuwaFuture({name:"I.YA",file:"iya",video:"oh-2B6mQSm8",caption:"UFO와 순진",slot:"4.2 출시설",path:"증폭기",element:"회절",why:"신 연방 공식 이미지가 공개된 공명자입니다. 회절 증폭기설이 있으나 실제 역할이나 공명 모드는 아직 확인되지 않았습니다."}),
+ wuwaFuture({name:"고르디아",file:"gordia",video:"6axOehpKjdo",caption:"침묵과 서슬",slot:"4.2 출시설",why:"군복풍 디자인과 독특한 장비를 든 공식 모습이 공개되었습니다. 외형상의 장비가 실제 무기 분류라는 근거는 없습니다."}),
+ wuwaFuture({name:"시뮤시스",file:"simulsys",video:"I4GrsH-S-zA",caption:"썩은 뼈와 낡은 꿈",slot:"4.3 출시설",element:"인멸",why:"인멸·에코 피해 중심 딜러라는 비공식 전망이 있으나 무기와 스킬 계수는 확인되지 않았습니다.",party:previewTeam(["시뮤시스","구원","파수인"],["에코 딜러 가설","에코 지원 후보","회복 / 버프 후보"]),partyNote:"에코 피해 딜러설이 맞을 경우의 가설입니다. 실제 테스트나 파티 추천으로 확정된 조합은 아닙니다."}),
+ wuwaFuture({name:"에이프릴",file:"april",video:"BY5iJroHYCk",caption:"진실과 허상",slot:"4.3 출시설",why:"신 연방 공명자 7인 중 한 명으로 공식 소개됐습니다. 희귀도, 속성, 전투 기능은 별도 발표되지 않았습니다."})
+);
+const lucielPreview=prereleaseTiers["명조"].find(c=>c.name==="루시엘");
+Object.assign(lucielPreview,{
+ meta:"4.0 후반 · 2027년 1월 14일 예정 · 회절 / 권총",typeIcons:{},
+ why:"회복과 파티 피해 지원을 한 자리에서 맡는 조화 대응 공명자입니다. 공명 스킬로 이동·회복 후 흑석 영역에서 모비 주니어에 탑승해 협동 공격과 피해 지원을 수행합니다.",
+ party:previewTeam(["에이메스","안나","루시엘"],["주력 딜러","조화 / 일반 공격 지원","회복 / 버퍼"]),
+ partyNote:"에이메스·안나 조합의 기존 모니에 자리를 바꾸는 비교 후보입니다. 방어 무시 피해와 조화 모드를 확인하세요.",
+ previewBuild:[["핵심 스킬","공명 스킬로 파티 회복, 흑석 영역에서 모비 주니어와 협동 공격. HP 소모 및 빚어낸 심장·모비 주니어의 지킴으로 운용합니다. 공명 회로와 공명 해방 중심으로 확인."],["추천 무기","전용 5성 권총 미야오. 화려한 악곡은 공명 효율과 회전 유지용 대체 무기입니다."],["주 에코 · 화음 세트","회복/공명 효율 기반 서포트 세트와 새 조화 지원 효과를 비교합니다. 4코 치료 효과 또는 HP%, 3코 공명 효율 2개, 1코 HP% 후보. 테스트 빌드의 메인 에코 효과는 출시 후 확인합니다."],["스탯","테스트판 공명 효율 250~260% 목표. 260%에서 조건부 공격력 버프 최대치에 접근하며, HP와 치료 효과도 점검합니다. 발동 조건이지 무조건 종결 스탯은 아닙니다."],["육성","정식 재료 표와 주 에코, 스킬 레벨별 수치를 출시 후 확인합니다."]],
+ links:[...lucielPreview.links,previewLink("루시엘 스킬/공명 체인","https://wuwabase.com/database/characters/lucielle/"),previewLink("테스트 공명 효율 및 장비","https://tradee.gg/ko/blog/wuthering-waves/lucielle-build-guide")]
+});
+
+const cecOfficial="https://zenless.hoyoverse.com/ko-kr/character?id=167498";
+const hugOfficial="https://zenless.hoyoverse.com/ko-kr/character?id=167500";
+const cecBeta="https://zzz.gachabase.net/agents/1671/1671/beta?lang=en";
+const hugBeta="https://zzz.gachabase.net/agents/1691/1691/beta?lang=en";
+prereleaseTiers["젠레스 존 제로"].push(
+ {name:"세실리아 로레이",rarity:"S",path:"지원",element:"바람",typeIcons:{path:"./images/preview-tiers/icons/zzz-support.webp",element:"./images/preview-tiers/icons/zzz-wind.webp"},tier:null,roles:["서포터","서브 딜러"],meta:"3.5 전반 예상 · 1월 13일경 · v3.5.3 테스트",role:"공격형 지원 / 대기 중 협동 공격",portrait:previewPortrait("cecilia.webp",cecBeta,"HoYoverse 게임 일러스트 · Gachabase 테스트"),
+ why:"망상의 천사 보컬 코치이자 과거 가수였던 세실리아입니다. 테스트판 핵심 능력은 초기 치확을 파티 공격력에 전환하고 그로기 피해 배율과 바람 관련 효과를 강화합니다.",
+ evidence:"공식 프로필과 v3.5.3 D21468887 데이터를 대조했습니다. ZZZ Analytics에 3.5.3 초기 시연 기록이 있으나 출시 전 조건이라 확정 티어는 보류합니다.",revisit:"12월 30일 공식 방송 이후 획득 일정, 전용 W-엔진 효과, 치확 기준과 세베리안 조합의 실전 성능을 검증합니다.",
+ party:previewTeam(["세베리안","록시","세실리아 로레이"],["강공 메인 딜러","격파 지원","공격력 / 피해 지원"]),partyNote:"바람 강공 중심. 노르마로 격파 자리를 바꾸거나 시그리드·록시·세실리아도 비교 후보입니다.",
+ previewBuild:[["핵심 스킬 · 최신 테스트","v3.5.3 기준 기본 공격력 지원 200, 초기 치확 50% 초과 1%p당 공격력 지원 20 추가(추가 최대 1,000). 추가 능력은 강공 또는 같은 진영 동료가 필요하며 강화 특수 스킬 명중으로 그로기 피해 배율 +20%/50초. 바람 관련 상태 유지 및 비바람 다음 동료의 오염 속성 전환 지원."],["W-엔진","전용 Lost Pearl of the Ocean's Heart (공식 한국어명 미정) 치확 중심. 테스트 신규 A급 Perfect Audience, 호전적인 꽝꽝이 등 지원 엔진을 대안으로 비교합니다."],["디스크","달빛 기사의 칭송 4세트(지원 E/Q 조건 파티 피해 18%) + 우드페커 일렉트로 2세트(치확 8%) 후보. 4번 치확, 5번 바람 피해/공격력%, 6번 에너지 자동 회복."],["스탯·육성","초기 치확 100%는 공격력 추가 버프 상한 조건. 핵심 스킬 → 특수 스킬 → 일반/콤보 순. 지원 인증 배지, 바람 칩과 핵심 재료는 공식 출시판 확인 후 수치 추가."],["형상 시네마","테스트 M1 바람 관련 피해 및 공격력 버프 강화, M2 모든 속성 저항 무시, M4 파티 피해 지원, M6 협동 공격 강화. 최종 수치·추천 돌파는 보류."]],
+ links:[previewLink("공식 에이전트 프로필",cecOfficial),previewLink("3.5.3 테스트 데이터",cecBeta),previewLink("비공식 전투 비교","https://zzz.analytics.moe/wiki/agents/cecilia"),previewLink("테스트 장비/파티","https://tradee.gg/blog/zenless-zone-zero/cecilia-build-guide")]},
+ {name:"휴기 허먼드",rarity:"S",path:"명파",element:"얼음",typeIcons:{path:"./images/preview-tiers/icons/zzz-rupture.webp",element:"./images/preview-tiers/icons/zzz-ice.webp"},tier:null,roles:["메인 딜러"],meta:"3.5 후반 예상 · 2월 초 · v3.5.3 테스트",role:"HP 기반 명파 메인 딜러",portrait:previewPortrait("hugie.webp",hugBeta,"HoYoverse 게임 일러스트 · Gachabase 테스트"),
+ why:"리두 타임스 기자입니다. 공중 전투에서 자신의 HP를 사용해 콤보를 모으고, 강력한 마무리 공격을 하는 얼음 관입 피해 딜러로 확인됩니다.",
+ evidence:"공식 프로필과 v3.5.3 D21468887에 기반합니다. 공개된 커뮤니티 전투 기록은 베타 4건으로 적어 정규 순위를 결정하지 않습니다.",revisit:"정식 출시 후 HP 기준, 그로기 구간 콤보 회전, W-엔진별 치확 초과 및 위험한 강습전 성능 확인.",
+ party:previewTeam(["휴기 허먼드","노르마","루시아"],["명파 딜러","격파 / 콤보","관입력·HP 지원"]),partyNote:"노르마 대신 귤복복·다이아린·리카온을 비교합니다. 지원 또는 격파 동료의 추가 능력 조건을 충족하세요.",
+ previewBuild:[["핵심 스킬 · 최신 테스트","HP 1당 관입력 0.1; 얼음 스킬은 방어력을 무시하는 관입 피해. 공중 연계로 콤보 저장, 강화 특수 스킬 마무리, 궁극기로 강화 콤보 획득. 지원 또는 격파/동일 진영 동료 조건 시 얼음 피해 +20%. 낮은 HP에서는 보호막·대기 회복 효과."],["추천 W-엔진","전용 명파 W-엔진(공식 이름 미확정): HP·치피 및 강화 특수 스킬 얼음 관입 피해. 이드하리 전용 엔진(HP 감소 조건), Cauldron of Clarity, Radiowave Journey 등 명파 엔진 후보."],["디스크","운규 이야기 4세트 + HP 또는 치피 2세트. 4번 치피/HP%, 5번 얼음 피해/HP%, 6번 HP%. 치확 과포화 방지."],["필수·종결 스탯","v3.5.3 테스트 초기 HP 11,500 초과 400당 치확 +2%p, 19,500에서 +40%p 상한. 초기 HP 19,500은 버프 발동 목표이지 종결 확정값이 아닙니다. HP와 관입력, 실전 치확 100% 이내, 치피 순으로 비교."],["육성","명파 인증 배지, 얼음 칩, 핵심 재료 후보 확인. 핵심 → 특수 → 콤보 순으로 투자하고 정식 출시 수치 확인."]],
+ links:[previewLink("공식 에이전트 프로필",hugOfficial),previewLink("3.5.3 테스트 데이터",hugBeta),previewLink("베타 전투 자료","https://zzz.analytics.moe/wiki/agents/hugie"),previewLink("테스트 장비/스탯","https://www.icy-veins.com/zenless-zone-zero/hugie-guide-best-builds"),previewLink("한국어 파티 분석","https://tradee.gg/ko/blog/zenless-zone-zero/hugie-build-guide")]}
+);
+const kafkaPreview=prereleaseTiers["젠레스 존 제로"].find(c=>c.name==="카프카");
+Object.assign(kafkaPreview,{
+ typeIcons:{},role:"메인 딜러 · 이상 / 혼돈",
+ party:previewTeam(["카프카","비비안","유즈하"],["전기 이상 딜러","에테르 이상 서브딜","이상 지원"]),
+ partyNote:"대체 후보: 버니스·유즈하, 비비안·레미엘. 동일 적·투자 조건에서 속성 부착과 혼돈 주기를 확인합니다.",
+ previewBuild:[["핵심 스킬","감전 지속 시간을 연장하고 기존 속성 이상 상태를 이용한 극성 혼돈으로 피해를 냅니다. 강화 특수 스킬 연속 사용으로 즉흥 연주 스택을 축적한 후 일반 공격 홀드."],["전용 및 대체 W-엔진","거미가 남긴 악장(공식 전용), 감전 립글로스·우림의 식객 등 이상 엔진 비교."],["디스크","카오스 재즈 4세트 + 에너지 자동 회복 2세트 후보. 4번 이상 마스터리, 5번 전기 피해/관통률, 6번 에너지 자동 회복. 이상 장악력과 실제 속성 축적 속도 확인."],["스탯 및 육성","출시 전 참고 이상 마스터리 410~446, 엔진에 따라 변동. 초기 에너지 자동 회복을 이상 장악력으로 전환하므로 초기 수치와 전투 중 에너지 수급은 구분합니다. 이상 인증 배지·전기 칩·핵심 재료는 공식 출시판 확인."]],
+ links:[...kafkaPreview.links,previewLink("3.4 게임 데이터 (픽업 전)","https://zzz.gachabase.net/agents/1651/kafka/release?lang=en"),previewLink("사전 육성/대체 파티","https://tradee.gg/ko/blog/zenless-zone-zero/kafka-build-guide")]
+});

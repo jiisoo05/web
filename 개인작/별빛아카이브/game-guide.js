@@ -57,13 +57,19 @@ function registerPreviews(){
 function forecastTypes(character,compact=false){
   const x=character.forecast, e=escapeHTML;
   if(!x?.typeIcons) return '';
-  return '<span class="forecast-type-row'+(compact?' forecast-type-compact':'')+'">'+[['path',x.path],['element',x.element]].map(([k,label])=>'<span class="forecast-type-chip"><span class="forecast-type-icon"><img src="'+e(x.typeIcons[k])+'" alt="" loading="lazy"></span>'+e(label)+'</span>').join('')+'</span>';
+  const rosterInfo=previewGames[currentGame]?.extra?.find(g=>g[0]==='분류 아이콘')?.[1]||[];
+  return '<span class="forecast-type-row'+(compact?' forecast-type-compact':'')+'">'+[['path',x.path],['element',x.element]].map(([k,label])=>{
+    const icon=x.typeIcons[k]||rosterInfo.find(i=>i.name===label||i.name===label+' 속성')?.image;
+    const unknown=!label||label==='미정';
+    const prefix=k==='path'?(currentGame==='젠레스 존 제로'?'특성 ':currentGame==='스타레일'?'운명의 길 ':'무기 '):(currentGame==='원신'?'원소 ':'속성 ');
+    return '<span class="forecast-type-chip">'+(icon?'<span class="forecast-type-icon"><img src="'+e(icon)+'" alt="" loading="lazy"></span>':'')+e(unknown?prefix+'미정':label)+(x.speculativeTypes?.includes(k)?' <small>예상</small>':'')+'</span>';
+  }).join('')+'</span>';
 }
 function forecastParty(character){
   const x=character.forecast,e=escapeHTML;
-  if(!x?.party?.length)return '';
+  if(!x?.party?.length)return x?.partyPending?'<section class="forecast-party" aria-label="예상 파티"><h5>예상 파티 <span>미정</span></h5><p class="forecast-party-note">'+e(x.partyPending)+'</p></section>':'';
   const game=currentGame, roster=gameCharacters[game]||[];
-  return '<section class="forecast-party" aria-label="예상 파티"><h5>예상 파티 <span>초기 테스트</span></h5><div class="forecast-party-grid">'+x.party.map(member=>{
+  return '<section class="forecast-party" aria-label="예상 파티"><h5>예상 파티 <span>'+e(x.partyStatus||'초기 테스트')+'</span></h5><div class="forecast-party-grid'+(x.party.length===3?' forecast-party-three':'')+'">'+x.party.map(member=>{
     const c=roster.find(item=>item.name===member.name);
     const photo=c?.image?'<img src="'+e(c.image)+'" alt="" loading="lazy">':'';
     return '<div class="forecast-party-unit'+(c?.name===character.name?' forecast-party-self':'')+'"><span class="forecast-party-avatar mini-avatar"'+(c?portraitRarityAttr(c,game):'')+'>'+photo+'</span><strong>'+e(member.name)+'</strong><small>'+e(member.role)+'</small></div>';
@@ -74,10 +80,10 @@ function forecastCard(character,detail=false){
   const image=detail?'':'<img class="prerelease-portrait'+(x.portrait?'':' rail-preview')+'" src="'+e(character.image)+'" alt="'+e(x.name)+'" loading="lazy">';
   return '<article class="prerelease-card">'+image+
     '<div class="prerelease-card-head"><h4>'+e(detail?'출시 전 전망':x.name)+'</h4>'+
-    '<span class="prerelease-badge">'+(x.tier==null?'평가 보류':'예상 '+e(x.tier)+'티어')+'</span></div>'+
+    '<span class="prerelease-badge">'+(x.watchOnly?'출시 미확정':x.tier==null?'평가 보류':'예상 '+e(x.tier)+'티어')+'</span></div>'+
     '<p class="prerelease-meta">'+e(x.meta)+'</p>'+forecastTypes(character)+'<strong>'+e(x.role)+'</strong><p>'+e(x.why)+'</p>'+forecastParty(character)+
     (x.acquisition?'<p class="archive-source-state"><strong>획득 안내</strong> · '+e(x.acquisition)+'</p>':'')+
-    (detail && x.previewBuild?.length ? '<div class="prerelease-build"><p class="archive-source-state"><strong>주의</strong> · 출시 전 테스트 자료이며, 모든 수치와 명칭은 변경될 수 있습니다.</p>'+x.previewBuild.map(([label,value])=>'<section class="detail-info-card"><h3>'+e(label)+'</h3><p>'+e(value)+'</p></section>').join('')+'</div>':'')+
+    (detail && x.previewBuild?.length ? '<div class="prerelease-build"><p class="archive-source-state"><strong>주의</strong> · 공식 공개 내용과 출시 전 가설·테스트 자료를 구분합니다. 미확정 수치와 명칭은 변경될 수 있습니다.</p>'+x.previewBuild.map(([label,value])=>'<section class="detail-info-card"><h3>'+e(label)+'</h3><p>'+e(value)+'</p></section>').join('')+'</div>':'')+
     '<details class="book-links"><summary>평가 근거와 비교 조건</summary><p>'+e(x.evidence)+'</p>'+
     '<p><strong>출시 후 확인할 내용</strong> · '+e(x.revisit)+'</p>'+guideLinks(x.portrait?[...x.links,{label:'이미지 출처 · '+x.portrait.credit,url:x.portrait.url}]:x.links)+'</details></article>';
 }
@@ -89,7 +95,7 @@ function showPrereleaseTiers(){
     '<section class="prerelease-tiers" aria-labelledby="prerelease-tier-title">'+
     '<h3 id="prerelease-tier-title">출시 전 예상 티어</h3>'+
     '<p class="prerelease-note">캐릭터별 확인일 기준 · 공식 소개와 공개 자료를 구분하여 표시합니다. 비공식 테스트판의 내용은 변경될 수 있으며, 명확한 비교 근거가 없는 캐릭터는 평가를 보류합니다. 정식 티어는 출시 후 실전 기록을 확인해 결정합니다.</p>'+
-    '<div class="prerelease-grid">'+entries.map(c=>forecastCard(c)).join('')+'</div></section>'
+    '<div class="prerelease-grid">'+entries.filter(c=>!c.forecast.watchOnly).map(c=>forecastCard(c)).join('')+'</div>'+(entries.some(c=>c.forecast.watchOnly)?'<h4 class="watch-heading">추후 등장·출시 미확정 관찰 목록</h4><p class="prerelease-note">아직 플레이어블 출시가 확정되지 않은 캐릭터입니다. 외형 공개와 전투 정보 공개는 별개입니다.</p><div class="prerelease-grid">'+entries.filter(c=>c.forecast.watchOnly).map(c=>forecastCard(c)).join('')+'</div>':'')+'</section>'
   );
 }
 function showRankNote(){

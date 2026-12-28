@@ -187,3 +187,8 @@
 .forecast-party-unit small{font-size:12px}
 #characterDetailPage .forecast-party-grid{max-width:520px;gap:14px}
 #characterDetailPage .forecast-party-unit .forecast-party-avatar{width:min(100%,76px)}
+
+/* Three-person action game teams and clearly separated unconfirmed candidates. */
+.forecast-party-grid.forecast-party-three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.forecast-type-chip small{font-size:11px;color:var(--text-sub);font-weight:500}
+.watch-heading{font-size:17px;margin:24px 0 8px;color:var(--ink)}
