@@ -77,16 +77,12 @@
                     <div class="game-selector">
 
                          <button class="game-tab" data-game="원신" type="button">
-                              <span class="game-tab-icon"> <img
-                                        src="https://i.namu.wiki/i/1t29vu_UAwMwOuN9paANoQmH9DMS4f658rH53In5nWB9sFPtU7llWzlUC-6rnV422G6icrM0puM0qH2WhHsVCA.webp"
-                                        alt="원신로고" width="30" height="30"></span>
+                              <img class="pp-game-icon" src="./images/app-icons/genshin.png" width="38" height="38" alt="">
                               <span>원신</span>
                          </button>
 
                          <button class="game-tab active" data-game="스타레일" type="button">
-                              <span class="game-tab-icon"><img
-                                        src="https://i.namu.wiki/i/5g4Q-tDWNycSVtWcSIBk2drqSm_e4d01rWoXHwDyBH944HSShaRlBv1FD5rlYzMaohNcJxe7Lw0JAaQKeQDscg.webp"
-                                        alt="스타레일 로고" width="36" height="20"></span>
+                              <img class="pp-game-icon" src="./images/app-icons/starrail.png" width="38" height="38" alt="">
                               <span>
                                    스타레일
                                    <span class="selected-game-label">현재 선택된 게임</span>
@@ -94,22 +90,17 @@
                          </button>
 
                          <button class="game-tab" data-game="명조" type="button">
-                              <span class="game-tab-icon"><img
-                                        src="https://i.namu.wiki/i/cAEcJZC7aRPHtw48y63AzdJNnc4x_H1g7xHD-FpzChwu6CllvsyqW7x_YGYTtvdeoif99Dlp3p4IXfg3KbP9jA.webp"
-                                        alt="명조 로고" width="38" height="25"></span>
+                              <img class="pp-game-icon" src="./images/app-icons/wuwa.png" width="38" height="38" alt="">
                               <span>명조</span>
                          </button>
 
                          <button class="game-tab" data-game="젠레스 존 제로" type="button">
-                              <span class="game-tab-icon"><img
-                                        src="https://upload.wikimedia.org/wikipedia/en/9/92/Zenless_Zone_Zero_logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original"
-                                        alt="젠레스 존 제로 로고" width="30" height="30"></span>
+                              <img class="pp-game-icon" src="./images/app-icons/zzz.png" width="38" height="38" alt="">
                               <span>젠레스 존 제로</span>
                          </button>
 
                          <button class="game-tab" data-game="실버 팰리스" type="button">
-                              <span class="game-tab-icon sp-logo-frame"><img
-                                        src="./images/silver-palace/game-logo.png" alt="" width="36" height="30"></span>
+                              <img class="pp-game-icon" src="./images/app-icons/silver.png" width="38" height="38" alt="">
                               <span>실버 팰리스</span>
                          </button>
 
@@ -1515,7 +1506,7 @@ const gameCharacters = {
           ========================= */
 
           document.querySelectorAll(".game-tab").forEach(button => {
-               const logo = button.querySelector(".game-tab-icon img");
+               const logo = button.querySelector(".pp-game-icon");
                const usePortrait = () => {
                     logo.classList.add("game-portrait");
                     const fallback = gameCharacters[button.dataset.game]?.[0]?.image;
