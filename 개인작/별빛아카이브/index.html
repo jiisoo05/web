@@ -378,10 +378,10 @@
      <script src="./silver-palace.js?v=20261223-rarity"></script>
      <script src="./petit-planet.js?v=20261224-event"></script>
      <script src="./data/game-help.js?v=20261228-anna"></script>
-     <script src="./data/preview-tiers.js?v=20261223-hsr48"></script>
+     <script src="./data/preview-tiers.js?v=20261228-hsr50"></script>
      <script src="./data/wuwa-main-echoes.js?v=20261224-details"></script>
      <script src="./data/guide-review.js?v=20261228"></script>
-     <script src="./game-guide.js?v=20261223-hsr48"></script>
+     <script src="./game-guide.js?v=20261228-hsr50"></script>
      <script src="./data/rail-details.js?v=20261228"></script>
      <script src="./rail-copy.js"></script>
      <script src="./data/rail-material-icons.js?v=1"></script>
@@ -1196,7 +1196,7 @@ const gameCharacters = {
                          ${character.forecast ? "" : archiveReviewCard(currentGame,character.name)}
                          ${detail ? detailedTargets(detail,character.build) : character.build ? buildTargets(character.build) : ""}
                          ${character.forecast ? forecastCard(character,true) : ""}
-                         ${preview && character.forecast && !guide ? "" : preview ? renderGameGuide(character,guide) : detail && !character.guide ? railGuide(detail, character.build) : character.build && !character.guide ? renderBuild(character) : `
+                         ${character.forecast && !guide && !detail && !character.build ? "" : preview ? renderGameGuide(character,guide) : detail && !character.guide ? railGuide(detail, character.build) : character.build && !character.guide ? renderBuild(character) : `
                          ${character.guide?.stats?.length ? `<section class="detail-info-card detail-stats-full"><h2>부위별 추천 주옵션</h2>${renderGuideStats(character.guide.stats)}</section>` : ""}
                          ${renderLocalSkillImages(character)}
                          <div class="detail-recommendations">

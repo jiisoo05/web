@@ -71,9 +71,9 @@
       "source": "https://zenless.hoyoverse.com/ko-kr/news/168478"
     },
     "latest": {
-      "id": "qWE87piYb1A",
-      "title": "〈리두 투어·Vlog 버전〉",
-      "publishedAt": "2026-12-26T03:59:59+00:00",
+      "id": "AToSQwNKeuQ",
+      "title": "카프카 캐릭터 플레이 「거미줄을 찾아서」 | 젠레스 존 제로",
+      "publishedAt": "2026-12-28T04:00:01+00:00",
       "short": false
     }
   },
@@ -116,6 +116,7 @@
         "PTPL1204"
       ],
       "source": "https://planet.hoyoverse.com/en-us/?shareCode=9CLG1G8N"
-    }
+    },
+    "redeemUrl": "https://planet.hoyoverse.com/ko-kr/redeem"
   }
 }

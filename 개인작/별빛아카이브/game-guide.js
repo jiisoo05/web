@@ -58,9 +58,10 @@ function forecastCard(character,detail=false){
   const image=detail?'':'<img class="prerelease-portrait'+(x.portrait?'':' rail-preview')+'" src="'+e(character.image)+'" alt="'+e(x.name)+'" loading="lazy">';
   return '<article class="prerelease-card">'+image+
     '<div class="prerelease-card-head"><h4>'+e(detail?'출시 전 전망':x.name)+'</h4>'+
-    '<span class="prerelease-badge">예상 '+e(x.tier)+'티어</span></div>'+
+    '<span class="prerelease-badge">'+(x.tier==null?'평가 보류':'예상 '+e(x.tier)+'티어')+'</span></div>'+
     '<p class="prerelease-meta">'+e(x.meta)+'</p><strong>'+e(x.role)+'</strong><p>'+e(x.why)+'</p>'+
     (x.acquisition?'<p class="archive-source-state"><strong>획득 안내</strong> · '+e(x.acquisition)+'</p>':'')+
+    (detail && x.previewBuild?.length ? '<div class="prerelease-build"><p class="archive-source-state"><strong>주의</strong> · 출시 전 테스트 자료이며, 모든 수치와 명칭은 변경될 수 있습니다.</p>'+x.previewBuild.map(([label,value])=>'<section class="detail-info-card"><h3>'+e(label)+'</h3><p>'+e(value)+'</p></section>').join('')+'</div>':'')+
     '<details class="book-links"><summary>평가 근거와 비교 조건</summary><p>'+e(x.evidence)+'</p>'+
     '<p><strong>출시 후 확인할 내용</strong> · '+e(x.revisit)+'</p>'+guideLinks(x.portrait?[...x.links,{label:'이미지 출처 · '+x.portrait.credit,url:x.portrait.url}]:x.links)+'</details></article>';
 }
@@ -71,7 +72,7 @@ function showPrereleaseTiers(){
   panel.innerHTML=!entries.length?'':(
     '<section class="prerelease-tiers" aria-labelledby="prerelease-tier-title">'+
     '<h3 id="prerelease-tier-title">출시 전 예상 티어</h3>'+
-    '<p class="prerelease-note">2026. 12. 17 기준 · 공식 소개와 공개 체험 자료를 바탕으로 별빛 아카이브가 추천 조합에서의 성능을 예상했습니다. 정식 티어는 출시 후 실전 기록을 확인해 결정합니다.</p>'+
+    '<p class="prerelease-note">캐릭터별 확인일 기준 · 공식 소개와 공개 자료를 구분하여 표시합니다. 비공식 테스트판의 내용은 변경될 수 있으며, 명확한 비교 근거가 없는 캐릭터는 평가를 보류합니다. 정식 티어는 출시 후 실전 기록을 확인해 결정합니다.</p>'+
     '<div class="prerelease-grid">'+entries.map(c=>forecastCard(c)).join('')+'</div></section>'
   );
 }
