@@ -15,7 +15,7 @@
      <link rel="stylesheet" href="./css/starlight.css?v=20261223-rail-rarity">
      <link rel="stylesheet" href="./css/setup-check.css?v=3">
      <link rel="stylesheet" href="./css/rail-guide.css?v=20261220-material-icons">
-     <link rel="stylesheet" href="./css/game-guide.css?v=20261228-upcoming">
+     <link rel="stylesheet" href="./css/game-guide.css?v=20261228-spoiler">
      <link rel="stylesheet" href="./css/guide-extras.css">
      <link rel="stylesheet" href="./css/guide-review.css?v=1">
      <link rel="stylesheet" href="./css/official-videos.css?v=1">
@@ -380,10 +380,10 @@
      <script src="./silver-palace.js?v=20261228-frames"></script>
      <script src="./petit-planet.js?v=20261224-event"></script>
      <script src="./data/game-help.js?v=20261228-anna"></script>
-     <script src="./data/preview-tiers.js?v=20261228-upcoming"></script>
+     <script src="./data/preview-tiers.js?v=20261228-spoiler"></script>
      <script src="./data/wuwa-main-echoes.js?v=20261224-details"></script>
      <script src="./data/guide-review.js?v=20261228"></script>
-     <script src="./game-guide.js?v=20261228-upcoming"></script>
+     <script src="./game-guide.js?v=20261228-spoiler"></script>
      <script src="./data/rail-details.js?v=20261228"></script>
      <script src="./rail-copy.js"></script>
      <script src="./data/rail-material-icons.js?v=1"></script>
@@ -536,7 +536,7 @@ const gameCharacters = {
 
           function updatePathFilter(rows = characters) {
                const filter = document.getElementById("pathFilter");
-               const categories = [...new Set(rows.map(character => character.path))];
+               const categories = [...new Set(rows.filter(character => !character.forecast?.watchOnly).map(character => forecastPublicField(character,"path") || "미정"))];
                filter.innerHTML = '<option value="전체">모든 분류</option>' +
                     categories.map(category => `<option value="${escapeHTML(category)}">${escapeHTML(category)}</option>`).join("");
           }
@@ -1156,8 +1156,8 @@ const gameCharacters = {
                const guide = gameBooks[currentGame]?.characters[character.name];
                const detail = currentGame === "스타레일" && typeof railDetails !== "undefined" && railDetails[character.name];
                const safeName = escapeHTML(character.name);
-               const safePath = escapeHTML(character.path);
-               const safeElement = escapeHTML(character.element);
+               const safePath = escapeHTML(forecastPublicField(character,"path") || (character.forecast ? "유출 정보 별도" : ""));
+               const safeElement = escapeHTML(forecastPublicField(character,"element"));
                const safeDescription = escapeHTML(detail ? railText(detail.summary) : character.description || "");
                const safeLightCone = escapeHTML(character.lightCone || "");
                const safeRelic = escapeHTML(character.relic || "");
@@ -1274,10 +1274,10 @@ const gameCharacters = {
                     }
                ];
 
-               if (characters.some(c => c.forecast)) tiersToShow.push({tier:"미정", title:"출시 예정", description:currentGame + " · 정식 평가 전"});
+               if (characters.some(c => c.forecast && !c.forecast.watchOnly)) tiersToShow.push({tier:"미정", title:"출시 예정", description:currentGame + " · 정식 평가 전"});
                overview.innerHTML = tiersToShow.map(group => {
                     const tierCharacters = characters.filter(
-                         character => character.tier === group.tier
+                         character => character.tier === group.tier && !character.forecast?.watchOnly
                     );
 
                     return `
@@ -1296,7 +1296,7 @@ const gameCharacters = {
                     <button
                       class="character-card"
                       data-character="${escapeHTML(character.name)}"
-                      aria-label="${escapeHTML([character.name, character.path, character.element].filter(Boolean).join(', '))} 상세 정보 열기"
+                      aria-label="${escapeHTML([character.name, forecastPublicField(character,"path"), forecastPublicField(character,"element")].filter(Boolean).join(', '))} 상세 정보 열기"
                     >
 
                          <span class="character-avatar"${portraitRarityAttr(character)}>
@@ -1309,7 +1309,7 @@ const gameCharacters = {
 
                       <span class="character-caption">
                         <span class="character-name">${escapeHTML(character.name)}</span>
-                        <span class="character-path">${character.forecast?.typeIcons ? forecastTypes(character,true) : escapeHTML([character.path, character.element].filter(Boolean).join(" · "))}</span>
+                        <span class="character-path">${forecastPublicTypes(character,true)}</span>
                       </span>
                     </button>
                   `).join("")
@@ -1352,16 +1352,16 @@ const gameCharacters = {
 
                for (const tier of [0, 0.5, 1, 2, 3, 4, 5, "미정"]) {
                     const tierCharacters = characters.filter(character => {
-                         const matchesTier = character.tier === tier;
+                         const matchesTier = character.tier === tier && !character.forecast?.watchOnly;
 
-                         const matchesName = [character.name,character.alias,character.element].join(" ").toLowerCase().replace(/[\s·•]/g,"").includes(search.replace(/[\s·•]/g,""));
+                         const matchesName = [character.name,character.alias,forecastPublicField(character,"element")].join(" ").toLowerCase().replace(/[\s·•]/g,"").includes(search.replace(/[\s·•]/g,""));
 
                          const matchesPath =
                               selectedPath === "전체" ||
-                              character.path === selectedPath;
+                              (forecastPublicField(character,"path") || "미정") === selectedPath;
 
                          const roles = (characterRoles[currentGame] || {})[character.name] || [];
-                         const matchesRole = selectedRole === "전체" || roles.includes(selectedRole);
+                         const matchesRole = selectedRole === "전체" || (!character.forecast && roles.includes(selectedRole));
                          return matchesTier && matchesName && matchesPath && matchesRole;
                     });
 
@@ -1395,7 +1395,7 @@ const gameCharacters = {
                       ${escapeHTML(character.name)}
                     </span>
                     <span class="mini-path">
-                      ${character.forecast?.typeIcons ? forecastTypes(character,true) : escapeHTML([character.path,character.element].filter(Boolean).join(" · "))}
+                      ${forecastPublicTypes(character,true)}
                     </span>
                   </span>
                 </button>

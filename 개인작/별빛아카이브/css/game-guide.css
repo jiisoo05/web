@@ -192,3 +192,23 @@
 .forecast-party-grid.forecast-party-three{grid-template-columns:repeat(3,minmax(0,1fr))}
 .forecast-type-chip small{font-size:11px;color:var(--text-sub);font-weight:500}
 .watch-heading{font-size:17px;margin:24px 0 8px;color:var(--ink)}
+
+/* Spoilers are opt-in; official character identification remains visible. */
+.prerelease-tiers .forecast-watch{margin:32px 0 4px;padding-top:24px;border-top:1px solid var(--accent-border)}
+.prerelease-tiers .watch-heading{margin:0 0 14px;font-size:18px;letter-spacing:.025em;line-height:1.45}
+.prerelease-tiers .forecast-watch>.prerelease-note{margin:0 0 18px;line-height:1.65;letter-spacing:.01em}
+.forecast-hidden-label{display:inline-block;color:var(--text-sub);font-size:12px;font-weight:500;line-height:1.4;margin:4px 0}
+.forecast-official-links{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 14px}
+.forecast-spoiler{margin:16px 0 0;border:1px solid var(--accent-border);border-radius:10px;background:var(--card-soft);overflow:hidden}
+.forecast-spoiler>summary{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;padding:13px 14px;list-style:none;cursor:pointer;font-size:14px;line-height:1.55;color:var(--ink)}
+.forecast-spoiler>summary::-webkit-details-marker{display:none}
+.forecast-spoiler>summary::after{content:"＋";margin-left:auto;font-size:18px;color:var(--text-sub)}
+.forecast-spoiler[open]>summary::after{content:"−"}
+.forecast-spoiler>summary:focus-visible{outline:2px solid var(--blue-dark);outline-offset:-3px}
+.forecast-spoiler[open]>summary{border-bottom:1px solid var(--accent-border)}
+.spoiler-tag{font-weight:800;color:var(--ink);background:var(--blue-pale);border:1px solid var(--accent-border);border-radius:5px;padding:3px 8px}
+.spoiler-action{color:var(--text-sub);font-size:13px}
+.forecast-spoiler-body{padding:14px}
+.forecast-spoiler-body .spoiler-warning{font-size:13px;color:var(--text-sub);line-height:1.55;margin:0 0 12px}
+.forecast-watch-spoiler .prerelease-grid{margin-top:0}
+.forecast-guide-button{margin-top:14px;display:inline-flex;border:1px solid var(--accent-border);border-radius:8px;padding:8px 12px;color:var(--ink);background:var(--card-soft);font-weight:700;cursor:pointer}

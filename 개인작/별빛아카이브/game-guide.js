@@ -2,6 +2,7 @@ const gameBooks = {'원신':genshinBook,'명조':wuwaBook,'젠레스 존 제로'
 // Character rarity is independent of the competitive tier.
 function portraitRarity(character, game=currentGame) {
   if (!character) return '';
+  if (character.forecast && !character.forecast.officialRarity) return '';
   const name=character.name;
   const normalized=v=>String(v??'').replace(/[\s·•_]/g,'');
   const guide=game==='스타레일' ? (starRailGuides[name] ?? Object.entries(starRailGuides).find(([n])=>normalized(n)===normalized(name))?.[1]) : gameBooks[game]?.characters[name];
@@ -54,11 +55,11 @@ function registerPreviews(){
   }
 }
 // Preview status and team composition stay independent of the live ranking.
-function forecastTypes(character,compact=false){
+function forecastTypes(character,compact=false,onlyKeys=null){
   const x=character.forecast, e=escapeHTML;
   if(!x?.typeIcons) return '';
   const rosterInfo=previewGames[currentGame]?.extra?.find(g=>g[0]==='분류 아이콘')?.[1]||[];
-  return '<span class="forecast-type-row'+(compact?' forecast-type-compact':'')+'">'+[['path',x.path],['element',x.element]].map(([k,label])=>{
+  return '<span class="forecast-type-row'+(compact?' forecast-type-compact':'')+'">'+[['path',x.path],['element',x.element]].filter(([k])=>!onlyKeys||onlyKeys.includes(k)).map(([k,label])=>{
     const icon=x.typeIcons[k]||rosterInfo.find(i=>i.name===label||i.name===label+' 속성')?.image;
     const unknown=!label||label==='미정';
     const prefix=k==='path'?(currentGame==='젠레스 존 제로'?'특성 ':currentGame==='스타레일'?'운명의 길 ':'무기 '):(currentGame==='원신'?'원소 ':'속성 ');
@@ -75,27 +76,61 @@ function forecastParty(character){
     return '<div class="forecast-party-unit'+(c?.name===character.name?' forecast-party-self':'')+'"><span class="forecast-party-avatar mini-avatar"'+(c?portraitRarityAttr(c,game):'')+'>'+photo+'</span><strong>'+e(member.name)+'</strong><small>'+e(member.role)+'</small></div>';
   }).join('')+'</div><p class="forecast-party-note">'+e(x.partyNote||'테스트판 조합이며 정식 출시 후 변경될 수 있습니다.')+'</p></section>';
 }
-function forecastCard(character,detail=false){
-  const e=escapeHTML, x=character.forecast;
+// Keep unreleased estimates out of the public-facing label and accessible name.
+function forecastOfficialKeys(character){
+  const x=character.forecast;
+  if(!x||x.watchOnly)return [];
+  return x.officialTypes||[];
+}
+function forecastPublicField(character,key){
+  return !character.forecast||forecastOfficialKeys(character).includes(key)?character[key]:'';
+}
+function forecastPublicTypes(character,compact=false){
+  if(!character.forecast)return escapeHTML([character.path,character.element].filter(Boolean).join(' · '));
+  const keys=forecastOfficialKeys(character);
+  return (keys.length?forecastTypes(character,compact,keys):'')+'<span class="forecast-hidden-label">유출 정보 별도</span>';
+}
+function forecastPublicMeta(character){
+  const x=character.forecast;
+  return x.publicMeta||'공식 캐릭터 소개 공개 · 세부 전투 정보는 별도 확인';
+}
+function forecastSpoilerContent(character,detail=false){
+  const e=escapeHTML,x=character.forecast;
+  const imageSources=x.portrait?[...x.links,{label:'이미지 출처 · '+x.portrait.credit,url:x.portrait.url}]:x.links;
+  return '<p class="spoiler-warning">아래는 비공식 테스트·유출·예상 정보입니다. 정식 출시 전 변경될 수 있습니다.</p>'+
+    '<p class="prerelease-meta">'+e(x.meta)+'</p>'+
+    '<span class="prerelease-badge">'+(x.watchOnly?'출시 미확정':x.tier==null?'평가 보류':'예상 '+e(x.tier)+'티어')+'</span>'+
+    forecastTypes(character)+'<strong>'+e(x.role)+'</strong><p>'+e(x.why)+'</p>'+forecastParty(character)+
+    (x.acquisition?'<p class="archive-source-state"><strong>획득 안내</strong> · '+e(x.acquisition)+'</p>':'')+
+    (detail && x.previewBuild?.length ? '<div class="prerelease-build">'+x.previewBuild.map(([label,value])=>'<section class="detail-info-card"><h3>'+e(label)+'</h3><p>'+e(value)+'</p></section>').join('')+'</div>':'')+
+    '<details class="book-links"><summary>평가 근거와 비교 조건</summary><p>'+e(x.evidence)+'</p>'+
+    '<p><strong>출시 후 확인할 내용</strong> · '+e(x.revisit)+'</p>'+guideLinks(imageSources)+'</details>'+
+    (!detail?'<button type="button" class="forecast-guide-button" data-character="'+e(character.name)+'">상세 공략 보기</button>':'');
+}
+function forecastCard(character,detail=false,revealedWatch=false){
+  const e=escapeHTML,x=character.forecast;
   const image=detail?'':'<img class="prerelease-portrait'+(x.portrait?'':' rail-preview')+'" src="'+e(character.image)+'" alt="'+e(x.name)+'" loading="lazy">';
+  const official=(x.links||[]).filter(l=>typeof l!=='string'&&/^공식/.test(l.label));
+  const content=forecastSpoilerContent(character,detail);
   return '<article class="prerelease-card">'+image+
     '<div class="prerelease-card-head"><h4>'+e(detail?'출시 전 전망':x.name)+'</h4>'+
-    '<span class="prerelease-badge">'+(x.watchOnly?'출시 미확정':x.tier==null?'평가 보류':'예상 '+e(x.tier)+'티어')+'</span></div>'+
-    '<p class="prerelease-meta">'+e(x.meta)+'</p>'+forecastTypes(character)+'<strong>'+e(x.role)+'</strong><p>'+e(x.why)+'</p>'+forecastParty(character)+
-    (x.acquisition?'<p class="archive-source-state"><strong>획득 안내</strong> · '+e(x.acquisition)+'</p>':'')+
-    (detail && x.previewBuild?.length ? '<div class="prerelease-build"><p class="archive-source-state"><strong>주의</strong> · 공식 공개 내용과 출시 전 가설·테스트 자료를 구분합니다. 미확정 수치와 명칭은 변경될 수 있습니다.</p>'+x.previewBuild.map(([label,value])=>'<section class="detail-info-card"><h3>'+e(label)+'</h3><p>'+e(value)+'</p></section>').join('')+'</div>':'')+
-    '<details class="book-links"><summary>평가 근거와 비교 조건</summary><p>'+e(x.evidence)+'</p>'+
-    '<p><strong>출시 후 확인할 내용</strong> · '+e(x.revisit)+'</p>'+guideLinks(x.portrait?[...x.links,{label:'이미지 출처 · '+x.portrait.credit,url:x.portrait.url}]:x.links)+'</details></article>';
+    '<span class="prerelease-badge">'+(x.watchOnly?'출시 미확정':'공식 공개')+'</span></div>'+
+    (!x.watchOnly?'<p class="prerelease-meta">'+e(forecastPublicMeta(character))+'</p>'+forecastPublicTypes(character):'')+
+    (!x.watchOnly&&official.length?'<div class="forecast-official-links book-links">'+guideLinks(official)+'</div>':'')+
+    (revealedWatch?content:'<details class="forecast-spoiler"><summary><span class="spoiler-tag">유출 정보입니다</span><span class="spoiler-action">클릭해서 확인하기</span></summary><div class="forecast-spoiler-body">'+content+'</div></details>')+
+    '</article>';
 }
 function showPrereleaseTiers(){
   const panel=document.getElementById('prereleaseTierPanel');
   const entries=gameCharacters[currentGame].filter(c=>c.forecast && c.tier==='미정');
+  const announced=entries.filter(c=>!c.forecast.watchOnly),watch=entries.filter(c=>c.forecast.watchOnly);
   panel.hidden=!entries.length;
   panel.innerHTML=!entries.length?'':(
     '<section class="prerelease-tiers" aria-labelledby="prerelease-tier-title">'+
-    '<h3 id="prerelease-tier-title">출시 전 예상 티어</h3>'+
-    '<p class="prerelease-note">캐릭터별 확인일 기준 · 공식 소개와 공개 자료를 구분하여 표시합니다. 비공식 테스트판의 내용은 변경될 수 있으며, 명확한 비교 근거가 없는 캐릭터는 평가를 보류합니다. 정식 티어는 출시 후 실전 기록을 확인해 결정합니다.</p>'+
-    '<div class="prerelease-grid">'+entries.filter(c=>!c.forecast.watchOnly).map(c=>forecastCard(c)).join('')+'</div>'+(entries.some(c=>c.forecast.watchOnly)?'<h4 class="watch-heading">추후 등장·출시 미확정 관찰 목록</h4><p class="prerelease-note">아직 플레이어블 출시가 확정되지 않은 캐릭터입니다. 외형 공개와 전투 정보 공개는 별개입니다.</p><div class="prerelease-grid">'+entries.filter(c=>c.forecast.watchOnly).map(c=>forecastCard(c)).join('')+'</div>':'')+'</section>'
+    '<h3 id="prerelease-tier-title">출시 예정 캐릭터</h3>'+
+    '<p class="prerelease-note">공식 공개 정보만 먼저 표시합니다. 유출 및 출시 전 테스트 정보는 직접 펼쳐서 확인할 수 있습니다. 정식 티어는 출시 후 실전 기록으로 결정합니다.</p>'+
+    (announced.length?'<div class="prerelease-grid">'+announced.map(c=>forecastCard(c)).join('')+'</div>':'')+
+    (watch.length?'<section class="forecast-watch" aria-labelledby="forecast-watch-title"><h4 id="forecast-watch-title" class="watch-heading">추후 등장 · 출시 미확정 관찰 목록</h4><p class="prerelease-note">아직 플레이어블 출시가 확정되지 않은 캐릭터의 정보는 아래에 따로 숨겨두었습니다.</p><details class="forecast-spoiler forecast-watch-spoiler"><summary><span class="spoiler-tag">유출 정보입니다</span><span class="spoiler-action">클릭해서 확인하기</span></summary><div class="forecast-spoiler-body"><div class="prerelease-grid">'+watch.map(c=>forecastCard(c,false,true)).join('')+'</div></div></details></section>':'')+'</section>'
   );
 }
 function showRankNote(){

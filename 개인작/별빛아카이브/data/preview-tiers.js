@@ -445,3 +445,28 @@ Object.assign(kafkaPreview,{
  previewBuild:[["핵심 스킬","감전 지속 시간을 연장하고 기존 속성 이상 상태를 이용한 극성 혼돈으로 피해를 냅니다. 강화 특수 스킬 연속 사용으로 즉흥 연주 스택을 축적한 후 일반 공격 홀드."],["전용 및 대체 W-엔진","거미가 남긴 악장(공식 전용), 감전 립글로스·우림의 식객 등 이상 엔진 비교."],["디스크","카오스 재즈 4세트 + 에너지 자동 회복 2세트 후보. 4번 이상 마스터리, 5번 전기 피해/관통률, 6번 에너지 자동 회복. 이상 장악력과 실제 속성 축적 속도 확인."],["스탯 및 육성","출시 전 참고 이상 마스터리 410~446, 엔진에 따라 변동. 초기 에너지 자동 회복을 이상 장악력으로 전환하므로 초기 수치와 전투 중 에너지 수급은 구분합니다. 이상 인증 배지·전기 칩·핵심 재료는 공식 출시판 확인."]],
  links:[...kafkaPreview.links,previewLink("3.4 게임 데이터 (픽업 전)","https://zzz.gachabase.net/agents/1651/kafka/release?lang=en"),previewLink("사전 육성/대체 파티","https://tradee.gg/ko/blog/zenless-zone-zero/kafka-build-guide")]
 });
+
+// Only these traits/dates have been announced by the publisher. Other forecast
+// values and quantitative rankings are displayed inside a collapsed spoiler.
+const previewOfficialMetadata={
+  "원신":{
+    "평말":{officialTypes:["element"],publicMeta:"공식 소개 공개 · 가진낭시진군 (평 할머니)"},
+    "청평":{officialTypes:["element"],publicMeta:"공식 소개 공개 · 리월의 바둑 기사"}
+  },
+  "스타레일":{
+    "반디·끝빛":{publicMeta:"공식 캐릭터 소개 공개"},
+    "실향객":{publicMeta:"공식 캐릭터 소개 공개"},
+    "개척자·종말":{publicMeta:"공식 캐릭터 소개 공개"}
+  },
+  "명조":{
+    "루시엘":{officialTypes:["path","element"],officialRarity:true,publicMeta:"4.0 후반 · 2027년 1월 14일 합류 예정"}
+  },
+  "젠레스 존 제로":{
+    "카프카":{officialTypes:["path","element"],officialRarity:true,publicMeta:"3.4 후반 · 2027년 1월 1일 합류 예정"},
+    "세실리아 로레이":{officialTypes:["path","element"],officialRarity:true,publicMeta:"공식 에이전트 파일 공개 · 채널 일정 미확정"},
+    "휴기 허먼드":{officialTypes:["path","element"],officialRarity:true,publicMeta:"공식 에이전트 파일 공개 · 채널 일정 미확정"}
+  }
+};
+for(const [game,entries] of Object.entries(prereleaseTiers))for(const entry of entries){
+ Object.assign(entry,previewOfficialMetadata[game]?.[entry.name]||{});
+}
