@@ -2,7 +2,7 @@
 @media(min-width:571px) and (max-width:1000px){.game-selector{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .game-selector .game-tab[data-game="실버 팰리스"]{grid-column:auto}
 .pp-orbit{font-size:28px}
-.planet-mode :is(.hero-box,#tier-overview-section,#full-tier-section,#official-video-section,#setupCheckEntry),#planet[hidden]{display:none!important}
+.planet-mode :is(.hero-box,#tier-overview-section,#full-tier-section,#setupCheckEntry),#planet[hidden]{display:none!important}
 .planet-mode .hero{padding-bottom:0}
 #planet{padding:12px 0 60px;color:var(--text);word-break:keep-all;overflow-wrap:anywhere;--sea:#166c68;--mint:#e1f5ef;--ink:#fff}
 [data-theme=dark] #planet{--sea:#8ae2cd;--mint:#173c3e;--ink:#102928}

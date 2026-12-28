@@ -245,6 +245,26 @@
     "name": "조개껍데기 조각",
     "game": "쁘띠플래닛",
     "icon": "./images/redeem-rewards/pp-shell.webp"
+  },
+  "sr-glowstick": {
+    "name": "≪복슬복슬호≫ 다기능 응원봉",
+    "game": "스타레일",
+    "icon": "./images/redeem-rewards/sr-glowstick.webp"
+  },
+  "zzz-energy-module": {
+    "name": "W-엔진 에너지 모듈",
+    "game": "젠레스 존 제로",
+    "icon": "./images/redeem-rewards/zzz-energy-module.webp"
+  },
+  "pp-green-firework": {
+    "name": "초록색 폭죽 막대",
+    "game": "쁘띠플래닛",
+    "icon": "./images/redeem-rewards/pp-green-firework.webp"
+  },
+  "pp-normal-whistle": {
+    "name": "바다 호루라기",
+    "game": "쁘띠플래닛",
+    "icon": "./images/redeem-rewards/pp-normal-whistle.webp"
   }
 };
   window.archiveBroadcastRewards = {
@@ -285,6 +305,14 @@
       [
         "sp-strands",
         1
+      ]
+    ]
+  },
+  "쁘띠플래닛": {
+    "PTPL1204": [
+      [
+        "pp-whistle",
+        10
       ]
     ]
   }

@@ -26,7 +26,7 @@
           catch (error) { document.documentElement.dataset.theme = "light"; }
      </script>
 
-     <link rel="stylesheet" href="./css/petit-planet.css?v=20261224-details">
+     <link rel="stylesheet" href="./css/petit-planet.css?v=20261228-video">
 </head>
 
 <body>
@@ -376,9 +376,9 @@
      <script src="./data/genshin-guides.js"></script>
      <script src="./data/wuwa-guides.js?v=20261224-details"></script>
      <script src="./data/zzz-guides.js"></script>
-     <script src="./data/redeem-rewards.js?v=1"></script>
+     <script src="./data/redeem-rewards.js?v=20261228"></script>
      <script src="./official-videos.js?v=3"></script>
-     <script src="./general-redeem.js?v=2"></script>
+     <script src="./general-redeem.js?v=20261228"></script>
      <script src="./catalog.js?v=20261217-forecast-setup"></script>
      <script src="./data/silver-palace.js?v=5"></script>
      <script src="./data/silver-palace-four.js?v=2"></script>
@@ -386,19 +386,19 @@
      <script src="./data/silver-palace-detective.js?v=1"></script>
      <script src="./silver-palace.js?v=20261223-rarity"></script>
      <script src="./petit-planet.js?v=20261224-event"></script>
-     <script src="./data/game-help.js?v=20261222-anna"></script>
+     <script src="./data/game-help.js?v=20261228-anna"></script>
      <script src="./data/preview-tiers.js?v=20261223-hsr48"></script>
      <script src="./data/wuwa-main-echoes.js?v=20261224-details"></script>
-     <script src="./data/guide-review.js?v=1"></script>
+     <script src="./data/guide-review.js?v=20261228"></script>
      <script src="./game-guide.js?v=20261223-hsr48"></script>
-     <script src="./data/rail-details.js?v=20261224-details"></script>
+     <script src="./data/rail-details.js?v=20261228"></script>
      <script src="./rail-copy.js"></script>
      <script src="./data/rail-material-icons.js?v=1"></script>
      <script src="./rail-view.js?v=20261224-details"></script>
      <script src="./data/training.js?v=20261223-review"></script>
      <script src="./guide-extras.js?v=20261223-rarity"></script>
      <script src="./data/genshin-73.js?v=20261223-rarity"></script>
-     <script src="./data/genshin-73-verified.js?v=20261221-review"></script>
+     <script src="./data/genshin-73-verified.js?v=20261228"></script>
      <script>
           /* =========================
              1. 캐릭터 데이터
@@ -570,6 +570,7 @@ const gameCharacters = {
                window.showSilverPalace?.(gameName === "실버 팰리스");
                if (gameName === "쁘띠플래닛") {
                     window.showPlanet(true);
+                    window.showOfficialVideos?.(gameName);
                     return;
                }
                if (gameName === "실버 팰리스") {

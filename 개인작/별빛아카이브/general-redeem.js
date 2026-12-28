@@ -83,8 +83,9 @@
   window.showGeneralRedeem = next => {
     if(next!==game){
       game=next;
-      if(game==="쁘띠플래닛") document.getElementById("planet").before(section);
-      else document.getElementById("official-video-section").after(section);
+      const planet=document.getElementById("planet"), video=document.getElementById("official-video-section");
+      if(game==="쁘띠플래닛") { planet.before(video,section); }
+      else { planet.after(video,section); }
     }
     render();
     if(location.hash==="#general-redeem")details.open=true;

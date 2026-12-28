@@ -1,5 +1,5 @@
 {
-  "checkedOn": "2026-12-21",
+  "checkedOn": "2026-12-28",
   "games": {
     "원신": {
       "redeemUrl": "https://genshin.hoyoverse.com/ko/gift",
@@ -72,7 +72,10 @@
               "gi-hero",
               3
             ]
-          ]
+          ],
+          "source": "https://genshin.hoyoverse.com/ko/news/detail/167688",
+          "official": true,
+          "expiresAt": "2027-01-16T00:59:00+09:00"
         },
         {
           "code": "GS73XIABBB",
@@ -182,6 +185,40 @@
       "source": "https://timesaver.gg/blog/honkai-star-rail-codes",
       "codes": [
         {
+          "code": "STARRAILZZZERO",
+          "reward": "여행 가이드 3 · ≪복슬복슬호≫ 다기능 응원봉 2",
+          "items": [
+            [
+              "sr-guide",
+              3
+            ],
+            [
+              "sr-glowstick",
+              2
+            ]
+          ],
+          "source": "https://www.hoyolab.com/article/47913275?reply=1",
+          "official": true,
+          "note": "콜라보 코드. 이벤트 마감과 코드 만료 시각은 별개입니다."
+        },
+        {
+          "code": "5A5VAMGNBAV3",
+          "reward": "성옥 50 · 신용 포인트 10,000",
+          "items": [
+            [
+              "sr-jade",
+              50
+            ],
+            [
+              "sr-credit",
+              10000
+            ]
+          ],
+          "source": "https://www.hoyolab.com/article/47943107",
+          "kind": "커뮤니티 제보",
+          "note": "12월 24일 공개 목록 기준. 계정별 제한·조기 종료 가능."
+        },
+        {
           "code": "7B4VU9SSYEVT",
           "reward": "성옥 50 · 신용 포인트 10,000",
           "items": [
@@ -193,7 +230,10 @@
               "sr-credit",
               10000
             ]
-          ]
+          ],
+          "status": "reported-expired",
+          "note": "12월 28일 복수 커뮤니티 목록에서 만료 보고. 공식 만료 시각 미공개.",
+          "source": "https://gachafeed.moe/hsr/codes/"
         },
         {
           "code": "AeonAha",
@@ -207,7 +247,10 @@
               "sr-balloon",
               2
             ]
-          ]
+          ],
+          "status": "reported-expired",
+          "note": "12월 28일 복수 커뮤니티 목록에서 만료 보고. 공식 만료 시각 미공개.",
+          "source": "https://gachafeed.moe/hsr/codes/"
         },
         {
           "code": "4TKSX77Y58QK",
@@ -320,6 +363,23 @@
       "instructions": "로프넷 레벨 5 이상. 서버를 확인하고 입력한 뒤 인게임 우편을 확인하세요.",
       "source": "https://checkpointguides.com/zenless-zone-zero-codes/",
       "codes": [
+        {
+          "code": "SEASUNBRINGER",
+          "reward": "W-엔진 에너지 모듈 1 · 데니 20,000",
+          "items": [
+            [
+              "zzz-energy-module",
+              1
+            ],
+            [
+              "zzz-denny",
+              20000
+            ]
+          ],
+          "source": "https://www.hoyolab.com/article/47962195",
+          "official": true,
+          "note": "동남아 공식 캠페인 코드로 한국/아시아 서버 적용 여부는 아직 미확인입니다."
+        },
         {
           "code": "RETURN2ZZZ",
           "reward": "폴리크롬 60 · 데니 6,666",
@@ -464,6 +524,27 @@
       "instructions": "서버를 확인하고 입력한 뒤 인게임 우편을 확인하세요.",
       "codes": [
         {
+          "code": "SHIBUYA",
+          "reward": "온스 20,000 · 〈만물 연구〉 확장편 2 · 재연의 도금 책갈피 2",
+          "items": [
+            [
+              "sp-ounce",
+              20000
+            ],
+            [
+              "sp-advanced",
+              2
+            ],
+            [
+              "sp-gold",
+              2
+            ]
+          ],
+          "source": "https://silvernia.dev/coupon/shibuya/",
+          "kind": "커뮤니티 제보",
+          "note": "12월 24~26일 교환 성공 제보. 만료일 미공개·계정별 제한 가능."
+        },
+        {
           "code": "SP1214",
           "reward": "온스 20,000 · 〈만물 연구〉 확장편 2 · 재연의 도금 책갈피 2",
           "source": "https://silvernia.dev/coupon/sp1214/",
@@ -566,6 +647,41 @@
       "instructions": "아시아 서버를 선택하세요. 튜토리얼을 진행해 메뉴를 연 뒤 인게임 우편에서 보상을 받으세요.",
       "source": "https://askpetitplanet.com/ko/codes",
       "codes": [
+        {
+          "code": "EB6BZW2FK4YV",
+          "reward": "바다 호루라기 1 · 루아 60",
+          "items": [
+            [
+              "pp-normal-whistle",
+              1
+            ],
+            [
+              "pp-lua",
+              60
+            ]
+          ],
+          "source": "https://x.com/PetitPlanetGame/status/2128465523084038300",
+          "official": true,
+          "expiresAt": "2027-02-25T00:59:00+09:00",
+          "note": "글로벌 공식 공지 및 실제 수령 제보 기준. 초기 한국어 공지에는 호루라기 10개로 표기돼 실제 우편 수량을 확인해 주세요."
+        },
+        {
+          "code": "PEPXMAS1225",
+          "reward": "루아 20 · 초록색 폭죽 막대 2",
+          "items": [
+            [
+              "pp-lua",
+              20
+            ],
+            [
+              "pp-green-firework",
+              2
+            ]
+          ],
+          "source": "https://petitplanetwiki.net/codes/",
+          "kind": "커뮤니티 제보",
+          "note": "12월 24~26일 실제 교환 성공 제보. 공식 만료일 미공개."
+        },
         {
           "code": "QB6TGE3Q4R4V",
           "reward": "루아 40",
