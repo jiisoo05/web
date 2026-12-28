@@ -62,11 +62,11 @@ function forecastTypes(character,compact=false){
 function forecastParty(character){
   const x=character.forecast,e=escapeHTML;
   if(!x?.party?.length)return '';
-  const roster=gameCharacters['스타레일'];
+  const game=currentGame, roster=gameCharacters[game]||[];
   return '<section class="forecast-party" aria-label="예상 파티"><h5>예상 파티 <span>초기 테스트</span></h5><div class="forecast-party-grid">'+x.party.map(member=>{
     const c=roster.find(item=>item.name===member.name);
     const photo=c?.image?'<img src="'+e(c.image)+'" alt="" loading="lazy">':'';
-    return '<div class="forecast-party-unit'+(c?.name===character.name?' forecast-party-self':'')+'"><span class="forecast-party-avatar mini-avatar"'+(c?portraitRarityAttr(c,'스타레일'):'')+'>'+photo+'</span><strong>'+e(member.name)+'</strong><small>'+e(member.role)+'</small></div>';
+    return '<div class="forecast-party-unit'+(c?.name===character.name?' forecast-party-self':'')+'"><span class="forecast-party-avatar mini-avatar"'+(c?portraitRarityAttr(c,game):'')+'>'+photo+'</span><strong>'+e(member.name)+'</strong><small>'+e(member.role)+'</small></div>';
   }).join('')+'</div><p class="forecast-party-note">'+e(x.partyNote||'테스트판 조합이며 정식 출시 후 변경될 수 있습니다.')+'</p></section>';
 }
 function forecastCard(character,detail=false){
