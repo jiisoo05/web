@@ -53,13 +53,29 @@ function registerPreviews(){
     }
   }
 }
+// Preview status and team composition stay independent of the live ranking.
+function forecastTypes(character,compact=false){
+  const x=character.forecast, e=escapeHTML;
+  if(!x?.typeIcons) return '';
+  return '<span class="forecast-type-row'+(compact?' forecast-type-compact':'')+'">'+[['path',x.path],['element',x.element]].map(([k,label])=>'<span class="forecast-type-chip"><span class="forecast-type-icon"><img src="'+e(x.typeIcons[k])+'" alt="" loading="lazy"></span>'+e(label)+'</span>').join('')+'</span>';
+}
+function forecastParty(character){
+  const x=character.forecast,e=escapeHTML;
+  if(!x?.party?.length)return '';
+  const roster=gameCharacters['스타레일'];
+  return '<section class="forecast-party" aria-label="예상 파티"><h5>예상 파티 <span>초기 테스트</span></h5><div class="forecast-party-grid">'+x.party.map(member=>{
+    const c=roster.find(item=>item.name===member.name);
+    const photo=c?.image?'<img src="'+e(c.image)+'" alt="" loading="lazy">':'';
+    return '<div class="forecast-party-unit'+(c?.name===character.name?' forecast-party-self':'')+'"><span class="forecast-party-avatar mini-avatar"'+(c?portraitRarityAttr(c,'스타레일'):'')+'>'+photo+'</span><strong>'+e(member.name)+'</strong><small>'+e(member.role)+'</small></div>';
+  }).join('')+'</div><p class="forecast-party-note">'+e(x.partyNote||'테스트판 조합이며 정식 출시 후 변경될 수 있습니다.')+'</p></section>';
+}
 function forecastCard(character,detail=false){
   const e=escapeHTML, x=character.forecast;
   const image=detail?'':'<img class="prerelease-portrait'+(x.portrait?'':' rail-preview')+'" src="'+e(character.image)+'" alt="'+e(x.name)+'" loading="lazy">';
   return '<article class="prerelease-card">'+image+
     '<div class="prerelease-card-head"><h4>'+e(detail?'출시 전 전망':x.name)+'</h4>'+
     '<span class="prerelease-badge">'+(x.tier==null?'평가 보류':'예상 '+e(x.tier)+'티어')+'</span></div>'+
-    '<p class="prerelease-meta">'+e(x.meta)+'</p><strong>'+e(x.role)+'</strong><p>'+e(x.why)+'</p>'+
+    '<p class="prerelease-meta">'+e(x.meta)+'</p>'+forecastTypes(character)+'<strong>'+e(x.role)+'</strong><p>'+e(x.why)+'</p>'+forecastParty(character)+
     (x.acquisition?'<p class="archive-source-state"><strong>획득 안내</strong> · '+e(x.acquisition)+'</p>':'')+
     (detail && x.previewBuild?.length ? '<div class="prerelease-build"><p class="archive-source-state"><strong>주의</strong> · 출시 전 테스트 자료이며, 모든 수치와 명칭은 변경될 수 있습니다.</p>'+x.previewBuild.map(([label,value])=>'<section class="detail-info-card"><h3>'+e(label)+'</h3><p>'+e(value)+'</p></section>').join('')+'</div>':'')+
     '<details class="book-links"><summary>평가 근거와 비교 조건</summary><p>'+e(x.evidence)+'</p>'+

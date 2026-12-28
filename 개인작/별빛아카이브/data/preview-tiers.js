@@ -133,7 +133,30 @@ prereleaseTiers["스타레일"].push(...[
         "스탯·육성",
         "격파 특수효과, 속도, 치확/치피가 우선입니다. 신규 장신구 테스트 효과의 격파 100%/160%는 장비 발동 조건이며 종결 스탯이 아닙니다. 재료와 종결 수치는 정식 출시 후 검증합니다."
       ]
-    ]
+    ],
+    "typeIcons": {
+      "path": "./images/preview-tiers/icons/finality.webp",
+      "element": "./images/preview-tiers/icons/fire.webp"
+    },
+    "party": [
+      {
+        "name": "반디·끝빛",
+        "role": "메인 딜러"
+      },
+      {
+        "name": "개척자·종말",
+        "role": "연계 지원"
+      },
+      {
+        "name": "달리아",
+        "role": "격파 지원"
+      },
+      {
+        "name": "영사",
+        "role": "생존 지원"
+      }
+    ],
+    "partyNote": "영사가 없다면 갤러거를 대체 후보로 검토합니다."
   },
   {
     "name": "실향객",
@@ -186,7 +209,30 @@ prereleaseTiers["스타레일"].push(...[
         "스탯·육성",
         "속도 120은 테스트판 자신의 피해 증가 행적 발동 조건입니다. 치확 +100% 행적(지정 아군 생존 조건)이 있으므로 본인의 치확 추가 투자는 신중히 검토합니다. 최종 속도·치피·에너지 회복효율 및 육성 재료는 미확정."
       ]
-    ]
+    ],
+    "typeIcons": {
+      "path": "./images/preview-tiers/icons/harmony.webp",
+      "element": "./images/preview-tiers/icons/physical.webp"
+    },
+    "party": [
+      {
+        "name": "히메코 • 노바",
+        "role": "메인 딜러"
+      },
+      {
+        "name": "실향객",
+        "role": "스킬 지원"
+      },
+      {
+        "name": "로빈 • 서머레토",
+        "role": "피해 지원"
+      },
+      {
+        "name": "히아킨",
+        "role": "생존 지원"
+      }
+    ],
+    "partyNote": "일반 전투 스킬 중심의 초기 테스트 추천 파티입니다. 종말 시간 역행 조합은 추가 파츠와 비교 자료 확인 후 보완합니다."
   },
   {
     "name": "개척자·종말",
@@ -240,6 +286,29 @@ prereleaseTiers["스타레일"].push(...[
         "스탯·육성",
         "속도·에너지 회복효율·치명타·격파 특수효과의 조합을 비교할 예정입니다. 바커 공의 속도 120은 장신구 발동 조건이지 종결 기준이 아닙니다. 정확한 해금 및 육성 수치는 정식 공지 후 반영합니다."
       ]
-    ]
+    ],
+    "typeIcons": {
+      "path": "./images/preview-tiers/icons/finality.webp",
+      "element": "./images/preview-tiers/icons/wind.webp"
+    },
+    "party": [
+      {
+        "name": "반디·끝빛",
+        "role": "메인 딜러"
+      },
+      {
+        "name": "개척자·종말",
+        "role": "연계 지원"
+      },
+      {
+        "name": "달리아",
+        "role": "격파 지원"
+      },
+      {
+        "name": "영사",
+        "role": "생존 지원"
+      }
+    ],
+    "partyNote": "반디와의 연계 중심 예시이며, 다른 종말 파티와의 궁합은 출시 후 확인합니다."
   }
 ]);
