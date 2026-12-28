@@ -497,7 +497,7 @@ prereleaseTiers["스타레일"].push(
  rumorCandidate({name:"옵시디언",meta:"5.2 출시설",role:"지속 피해 파티 생존 지원설",why:"전략투자부 인물의 플레이어블 출시에 관한 소문입니다. 카프카 신규 형태와 지속 피해 파티를 구성한다는 가설이 있으나 확정 스킬은 없습니다.",art:hsrRumorArt("obsidian"),links:hsrNews(previewLink("공식 스토리 영상",hsrPv)),partyPending:"카프카 신규 형태와 지속 피해 조합설만 있습니다. 실제 생존 지원과 지속 피해 발동 조건은 미확인입니다."}),
  rumorCandidate({name:"카프카 신규 형태",meta:"5.2 출시설",role:"지속 피해 딜러설",why:"기존 카프카의 다른 전투 형태가 등장한다는 로드맵입니다. 지속 피해 및 종말 운명의 길과 관련된 해석이 있으나 스킬·운명의 길·속성은 확정되지 않았습니다.",art:hsrRumorArt("kafka-future"),links:hsrNews(previewLink("공식 스토리 영상",hsrPv))}),
  rumorCandidate({name:"단항 신규 형태",meta:"5.3 출시설",role:"추가 공격 딜러설",why:"기존 단항과 별개의 신규 형태가 추가된다는 소문입니다. 추가 공격 중심이라는 초기 주장이 있지만 조합과 실제 역할은 확인되지 않았습니다.",portrait:oldHsr("단항"),links:hsrNews()}),
- rumorCandidate({name:"Xuan Quan",meta:"5.3 출시설 · 한글명 확인 중",role:"생존 지원설",why:"공개 영상에 등장한 인물로, 신규 생존 지원 캐릭터 후보로 거론됩니다. 공식 한국어 플레이어블 소개 및 전투 데이터는 확인되지 않았습니다.",art:hsrRumorArt("xuan-quan"),links:hsrNews(previewLink("공식 스토리 영상",hsrPv))}),
+ rumorCandidate({name:"현전",meta:"5.3 출시설 · 공식 한국어 이름 확인",role:"생존 지원설",why:"공식 한국어 영상에서 현전이라는 이름으로 등장했습니다. 신규 생존 지원 캐릭터 후보로 거론되지만 플레이어블 출시와 전투 데이터는 확인되지 않았습니다.",art:hsrRumorArt("xuan-quan"),links:hsrNews(previewLink("공식 스토리 영상",hsrPv))}),
  rumorCandidate({name:"Mar. 7th 신규 형태",meta:"5.4 출시설",why:"또 다른 Mar. 7th 형태가 초기 로드맵에서 언급됩니다. 기존 출시 형태와 구분되며 무기·속성·운명의 길은 미확정입니다.",portrait:oldHsr("Mar. 7th"),links:hsrNews()}),
  rumorCandidate({name:"스티븐 로이드",meta:"5.5~5.7 장기 출시설",why:"천재 클럽 관련 인물로 후속 플레이어블 후보에 이름이 올랐으나 정확한 순서 및 신규 전투 외형을 확인할 근거가 부족합니다.",links:hsrNews()}),
  rumorCandidate({name:"카스토리스 신규 형태",meta:"5.5~5.7 장기 출시설",why:"카스토리스의 추가 형태가 장기 로드맵에 언급됩니다. 기존 카스토리스의 스킬과 해당 신규 형태를 동일시하지 않습니다.",portrait:oldHsr("카스토리스"),links:hsrNews()}),
