@@ -396,7 +396,7 @@ const wuwaRoadmap="https://www.gamsgo.com/ko/blog/wuwa-simulsys-preview";
 const wuwaPv="https://www.youtube.com/watch?v=cZp_pTUPUNw";
 function wuwaFuture({name,file,video,caption,slot,path="미정",element="미정",why,party,partyNote}){
  const url="https://www.youtube.com/watch?v="+video;
- return {name,tier:null,path,element,typeIcons:{},speculativeTypes:[...(path!=="미정"?["path"]:[]),...(element!=="미정"?["element"]:[])],roles:[],meta:"신 연방 공식 공개 · "+slot+" (비공식 일정)",role:"전투 역할 미확정",portrait:previewPortrait(file+".webp",url,"쿠로게임즈 공식 한국 소개 영상"),
+ return {name,watchOnly:true,tier:null,path,element,typeIcons:{},speculativeTypes:[...(path!=="미정"?["path"]:[]),...(element!=="미정"?["element"]:[])],roles:[],meta:"신 연방 PV 외형 공개 · "+slot+" (공식 플레이어블 일정 미확정)",role:"전투 역할 미확정",portrait:previewPortrait(file+".webp",url,"쿠로게임즈 공식 한국 소개 영상 · 플레이어블 출시 일정 미확정"),
  why:caption+" — "+why,evidence:"2026년 11월 18일 공식 일러스트·영상 확인. 4.x 출시 순서, 등급과 전투 기능은 정식 발표 전까지 바뀔 수 있습니다.",revisit:"개별 공명자 공식 소개에서 무기·속성·스킬과 공명 체인, 전용 무기 및 주 에코를 확인합니다.",
  ...(party?{party,partyNote,partyStatus:"가설 · 미검증"}:{partyPending:"전투 기믹과 공명 모드가 미공개이므로 정확한 파티 추천은 보류합니다."}),
  previewBuild:[["무기 · 속성", (path==="미정"?"무기 미정":path+"설 (비공식)")+" / "+(element==="미정"?"속성 미정":element+"설 (비공식)")],["스킬 · 에코 · 육성","공식 정보 미공개. 전용 무기·공명 효율·치확·치피·주 에코·화음 세트는 성능 자료 공개 후 반영합니다."]],
