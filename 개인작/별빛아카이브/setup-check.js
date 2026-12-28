@@ -223,6 +223,7 @@ if (typeof document !== "undefined") (() => {
         $("character-role").textContent=current.role;
         $("preview").hidden=!current.preview;
         const portrait=$("portrait");
+        silverUnframePortrait(portrait);
         portrait.hidden=!current.image;
         delete portrait.dataset.portraitRarity;
         portrait.removeAttribute("title");
@@ -230,8 +231,9 @@ if (typeof document !== "undefined") (() => {
             portrait.dataset.portraitRarity=["5","S"].includes(String(current.rarity))?"5":"4";
             portrait.title=game.value==="젠레스 존 제로"?current.rarity+"급":current.rarity+"성";
         }
-        portrait.onload=()=>{portrait.hidden=false;};
-        portrait.onerror=()=>{portrait.hidden=true;};
+        const frame=isSilverPalace&&current.image?silverFramePortrait(portrait,current.image):portrait;
+        portrait.onload=()=>{portrait.hidden=false;frame.hidden=false;};
+        portrait.onerror=()=>{portrait.hidden=true;frame.hidden=true;};
         if(current.image)portrait.src=current.image;
         else portrait.removeAttribute("src");
         $("example").hidden=current.name!=="은랑LV.999" || game.value!=="스타레일";

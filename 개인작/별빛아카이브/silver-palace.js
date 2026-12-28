@@ -22,7 +22,7 @@
       const key=Object.keys(data.guides).find(k=>photos(k)===path || data.guides[k].portraits?.some(([p])=>p===path));
       if(key) { i.dataset.portraitRarity=String(data.guides[key].rarity||5); i.title=i.dataset.portraitRarity+"성"; }
     }
-    return i;
+    return (path.startsWith("portraits/") || /^upcoming\/[^/]+-portrait\.webp$/.test(path)) ? silverFramePortrait(i,path) : i;
   };
   const link = (href, text) => {
     const a = el("a", "", text);

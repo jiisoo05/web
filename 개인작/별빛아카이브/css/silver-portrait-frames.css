@@ -1,0 +1,25 @@
+/* Stable face framing from original images, independent of transparent canvas size. */
+.sp-portrait-frame{
+  position:relative;display:block;aspect-ratio:1;width:100%;min-width:0;overflow:hidden;
+  border:1px solid var(--accent-border);border-radius:12px;background:var(--blue-pale);
+  box-sizing:border-box;flex:none;
+}
+.sp-portrait-frame[hidden]{display:none!important}
+.sp-portrait-frame[data-portrait-rarity]{background:var(--portrait-fill);border-color:var(--portrait-edge)}
+#silverPalacePanel .sp-portrait-frame>img,.setup-profile .sp-portrait-frame>#setup-portrait{
+  position:absolute;max-width:none;max-height:none;min-width:0;min-height:0;
+  width:var(--sp-img-width,100%);height:var(--sp-img-height,100%);left:var(--sp-img-left,0%);top:var(--sp-img-top,0%);
+  object-fit:fill;object-position:center;border:0;border-radius:0;background:none!important;aspect-ratio:auto;
+}
+#silverPalacePanel .sp-portrait-uncropped>img,.setup-profile .sp-portrait-uncropped>#setup-portrait{object-fit:contain}
+#silverPalacePanel .sp-character{align-content:start;grid-template-rows:90px auto auto auto;align-items:start}
+#silverPalacePanel .sp-character>.sp-portrait-frame{width:min(100%,90px);align-self:start}
+#silverPalacePanel .sp-profile>.sp-portrait-frame,#silverPalacePanel .sp-profile-portraits .sp-portrait-frame{width:100%}
+#silverPalacePanel .sp-profile .sp-portrait-frame>img{grid-area:auto}
+#silverPalacePanel .sp-tile.sp-party>.sp-portrait-frame{width:56px;border-radius:9px}
+#silverPalacePanel .sp-tile:has(>.sp-portrait-frame)>div:not(.sp-slots){flex:1;min-width:120px}
+#silverPalacePanel .sp-alternates .sp-portrait-frame{width:32px;border-radius:5px}
+#silverPalacePanel .sp-upcoming-image{height:auto;aspect-ratio:1;align-self:center}
+#silverPalacePanel .sp-upcoming-image>.sp-portrait-frame{width:100%;border-radius:9px}
+.setup-profile>.sp-portrait-frame{width:76px;height:76px;flex:0 0 76px;border-radius:.75rem}
+@media(max-width:420px){#silverPalacePanel .sp-character{grid-template-rows:auto auto auto auto}}
