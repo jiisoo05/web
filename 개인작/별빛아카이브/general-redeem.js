@@ -39,6 +39,7 @@
     if(entry?.instructions) support.append(make("p",entry.instructions));
     const guide=make("p",entry?"확인일 "+catalog.checkedOn+" · 공개 자료 기준이에요. 만료일 미공개 코드는 조기 종료되거나 계정마다 결과가 다를 수 있어요.":"코드 목록을 불러오는 중이에요.","general-redeem-muted");
     if(loadFailed)guide.textContent="코드 목록을 불러오지 못했어요. 새로고침해 주세요.";
+    const copyGuide=make("p","복사한 코드는 이 브라우저에 기록돼요. 복사함은 게임에서 사용을 완료했다는 뜻은 아니에요.","general-redeem-muted redeem-copy-guide");
     const list=make("ul","","general-redeem-grid");
     const status=make("p","","general-redeem-status");
     status.setAttribute("role","status");
@@ -48,22 +49,9 @@
       const code=make("code",row.code);
       const copy=make("button","복사");
       copy.type="button";
-      copy.setAttribute("aria-label",row.code+" 일반 리딤코드 복사");
-      copy.addEventListener("click",async()=>{
-        if(!usable(row,Date.now())) return render();
-        try{
-          await navigator.clipboard.writeText(row.code);
-          status.textContent=row.code+" 복사 완료";
-          copy.textContent="복사 완료";
-          setTimeout(()=>{copy.textContent="복사";},1400);
-        }catch{
-          const range=document.createRange();
-          range.selectNodeContents(code);
-          const selected=window.getSelection();
-          selected.removeAllRanges();
-          selected.addRange(range);
-          status.textContent="코드를 선택했어요. Ctrl+C로 복사해 주세요.";
-        }
+      window.archiveRedeemCopy.bind({
+        game, code:row.code, row:head, codeNode:code, button:copy, status,
+        isActive:()=>usable(row,Date.now()), onExpired:render
       });
       head.append(code,copy);
       li.append(head);
@@ -78,7 +66,7 @@
       list.append(li);
     }
     if(entry&&!codes.length) guide.textContent="현재 확인된 일반 리딤코드가 없어요. 방송 리딤코드는 공식 영상 영역에서 확인해 주세요.";
-    content.replaceChildren(support,guide,list,status);
+    content.replaceChildren(support,guide,...(codes.length?[copyGuide]:[]),list,status);
   }
   window.showGeneralRedeem = next => {
     if(next!==game){

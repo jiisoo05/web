@@ -40,3 +40,17 @@
 .archive-reward-label {display:grid;line-height:1.23;min-width:0;font-size:.85rem;overflow-wrap:anywhere}
 .archive-reward-label strong {color:var(--blue-dark);font-variant-numeric:tabular-nums}
 .official-code-list .archive-official-rewards {display:block; margin:0 0 .6rem}
+
+/* Copied codes stay distinguishable without hiding rewards or disabling re-copy. */
+.redeem-copied code {
+  text-decoration: line-through;
+  text-decoration-thickness: .1em;
+  color: var(--text-sub);
+}
+.general-redeem-code.redeem-copied button,
+.official-code-list .redeem-copied button {
+  background: var(--card-soft);
+  border-color: var(--border);
+  color: var(--text-sub);
+}
+.redeem-copy-guide { margin-block: .45rem; }

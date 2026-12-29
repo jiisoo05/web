@@ -28,22 +28,6 @@
     };
     const videoLink = v => "https://www.youtube.com/watch?v=" + v.id;
 
-    async function copyCode(code, button, status) {
-        try {
-            await navigator.clipboard.writeText(code);
-            button.textContent = "복사 완료";
-            status.textContent = code + " 복사 완료";
-            setTimeout(() => { button.textContent = "복사"; }, 1600);
-        } catch {
-            const range = document.createRange();
-            range.selectNodeContents(button.previousElementSibling);
-            const selection = getSelection();
-            selection.removeAllRanges();
-            selection.addRange(range);
-            status.textContent = "자동 복사가 안 돼 코드를 선택했어요. Ctrl+C로 복사해 주세요.";
-        }
-    }
-
     function render() {
         const row = catalog?.[activeGame];
         if (!row) return;
@@ -105,12 +89,12 @@
                 const li = El("li");
                 const button = El("button", "", "복사");
                 button.type = "button";
-                button.setAttribute("aria-label", code + " 복사");
-                button.addEventListener("click", () => {
-                    if (Date.now() >= +expires) return render();
-                    copyCode(code, button, live);
+                const codeNode = El("code", "", code);
+                window.archiveRedeemCopy.bind({
+                    game:activeGame, code, row:li, codeNode, button, status:live,
+                    isActive:()=>Date.now() < +expires, onExpired:render
                 });
-                li.append(El("code", "", code), button);
+                li.append(codeNode, button);
                 list.append(li);
                 const rewards=window.renderArchiveRewards?.(window.archiveBroadcastRewards?.[activeGame]?.[code]);
                 if (rewards) {
@@ -120,7 +104,7 @@
                     list.append(rewardRow);
                 }
             }
-            side.append(list);
+            side.append(list, El("p", "redeem-copy-guide", "복사한 코드는 이 브라우저에 기록돼요. 실제 사용 여부는 게임에서 확인해 주세요."));
             if (row.redeemUrl) side.append(link(row.redeemUrl, "공식 코드 입력"));
             if (row.redeemInstructions) side.append(El("p", "", row.redeemInstructions));
             if (broadcast.source) side.append(link(broadcast.source, "코드 출처"));
