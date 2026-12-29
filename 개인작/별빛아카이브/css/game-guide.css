@@ -162,14 +162,26 @@
 }
 
 /* Upcoming character types and four-member forecast team. */
-.forecast-type-row{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:8px 0 12px;color:var(--ink);font-size:14px;font-weight:700}
-.forecast-type-chip{display:inline-flex;align-items:center;gap:5px;padding:3px 8px 3px 4px;border:1px solid var(--accent-border);border-radius:999px;background:var(--card-soft);white-space:nowrap}
-.forecast-type-icon{display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:#26394f;flex:0 0 auto}
-.forecast-type-icon img{display:block;width:18px;height:18px;object-fit:contain}
-.forecast-type-compact{margin:2px 0 0;gap:4px;font-size:12px}
-.forecast-type-compact .forecast-type-chip{padding:1px 5px 1px 2px}
-.forecast-type-compact .forecast-type-icon{width:19px;height:19px}
-.forecast-type-compact .forecast-type-icon img{width:14px;height:14px}
+.forecast-type-row{display:flex;flex-flow:row nowrap;align-items:center;gap:10px;margin:8px 0 12px;color:var(--ink,var(--text));font-size:14px;line-height:1.4;font-weight:600}
+.forecast-type-chip{display:inline-flex;align-items:center;gap:4px;white-space:nowrap}
+.forecast-type-chip+.forecast-type-chip::before{content:"";height:.9em;border-left:1px solid var(--accent-border);margin-right:6px}
+.forecast-type-icon{display:grid;place-items:center;width:18px;height:18px;flex:none;border-radius:50%;background:#354b63}
+.forecast-type-icon img{display:block;width:14px;height:14px;object-fit:contain}
+.forecast-type-chip small{font-size:12px;color:var(--text-sub);font-weight:500}
+
+/* Match the single-line captions of released characters in both tier lists. */
+.forecast-type-compact{margin:0;gap:0;color:inherit;font:inherit}
+.forecast-type-compact .forecast-type-icon{display:none}
+.forecast-type-compact .forecast-type-chip{gap:0}
+.forecast-type-compact .forecast-type-chip+.forecast-type-chip::before{content:"·";height:auto;border:0;margin:0 .3em}
+.forecast-type-compact small{margin-left:.2em;font:inherit}
+.mini-character:has(.forecast-type-compact){min-width:max-content}
+.detail-tags:has(.forecast-type-compact) .detail-tag{margin:0;padding:2px 8px}
+/* Keep the 예상 qualifier visible in the narrower eight-column layout. */
+@media(min-width:1351px){
+ #tierOverview .tier-characters:has(.forecast-type-compact small) .character-card{padding-inline:5px;gap:5px}
+}
+
 .forecast-party{background:var(--card-soft);border:1px solid var(--accent-border);border-radius:12px;margin:12px 0;padding:10px}
 .forecast-party h5{display:flex;gap:7px;align-items:center;margin:0 0 10px;color:var(--ink);font-size:14px;line-height:1.4}
 .forecast-party h5 span{font-size:12px;font-weight:500;color:var(--text-sub)}
@@ -190,7 +202,6 @@
 
 /* Three-person action game teams and clearly separated unconfirmed candidates. */
 .forecast-party-grid.forecast-party-three{grid-template-columns:repeat(3,minmax(0,1fr))}
-.forecast-type-chip small{font-size:11px;color:var(--text-sub);font-weight:500}
 .watch-heading{font-size:17px;margin:24px 0 8px;color:var(--ink)}
 
 /* Spoilers are opt-in; official character identification remains visible. */

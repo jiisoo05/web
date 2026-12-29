@@ -16,7 +16,7 @@
      <link rel="stylesheet" href="./css/starlight.css?v=20261223-rail-rarity">
      <link rel="stylesheet" href="./css/setup-check.css?v=3">
      <link rel="stylesheet" href="./css/rail-guide.css?v=20261220-material-icons">
-     <link rel="stylesheet" href="./css/game-guide.css?v=20261228-rumors">
+     <link rel="stylesheet" href="./css/game-guide.css?v=20261229-compact-types">
      <link rel="stylesheet" href="./css/guide-extras.css">
      <link rel="stylesheet" href="./css/guide-review.css?v=1">
      <link rel="stylesheet" href="./css/official-videos.css?v=1">
@@ -1159,6 +1159,7 @@ const gameCharacters = {
                const safeName = escapeHTML(character.name);
                const safePath = escapeHTML(forecastPublicField(character,"path") || (character.forecast ? "유출 정보 별도" : ""));
                const safeElement = escapeHTML(forecastPublicField(character,"element"));
+               const pairedTypes = character.forecast && safeElement && forecastPublicTypes(character, true);
                const safeDescription = escapeHTML(detail ? railText(detail.summary) : character.description || "");
                const safeLightCone = escapeHTML(character.lightCone || "");
                const safeRelic = escapeHTML(character.relic || "");
@@ -1188,8 +1189,8 @@ const gameCharacters = {
                               <div class="detail-tags">
                                    ${guide?.role ? '<span class="detail-tag">'+escapeHTML(guide.role)+'</span>' : ""}
                                    <span class="detail-tag">${character.tier === "미정" ? "순위 보류" : "티어 " + character.tier}</span>
-                                   <span class="detail-tag">${safePath}</span>
-                                   ${safeElement ? `<span class="detail-tag">${safeElement}</span>` : ""}
+                                   <span class="detail-tag">${pairedTypes || safePath}</span>
+                                   ${safeElement && !pairedTypes ? `<span class="detail-tag">${safeElement}</span>` : ""}
                                    ${character.build ? `<span class="detail-tag">★${character.rarity} · ${escapeHTML(character.build.role)}</span>` : ""}
                                    ${character.build && character.build.status !== "기존 출시" ? `<span class="detail-tag">${escapeHTML(character.build.status)}</span>` : ""}
                               </div>
