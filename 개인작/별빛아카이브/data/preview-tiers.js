@@ -442,8 +442,8 @@ Object.assign(kafkaPreview,{
  typeIcons:{},role:"메인 딜러 · 이상 / 혼돈",
  party:previewTeam(["카프카","비비안","유즈하"],["전기 이상 딜러","에테르 이상 서브딜","이상 지원"]),
  partyNote:"대체 후보: 버니스·유즈하, 비비안·레미엘. 동일 적·투자 조건에서 속성 부착과 혼돈 주기를 확인합니다.",
- previewBuild:[["핵심 스킬","감전 지속 시간을 연장하고 기존 속성 이상 상태를 이용한 극성 혼돈으로 피해를 냅니다. 강화 특수 스킬 연속 사용으로 즉흥 연주 스택을 축적한 후 일반 공격 홀드."],["전용 및 대체 W-엔진","거미가 남긴 악장(공식 전용), 감전 립글로스·우림의 식객 등 이상 엔진 비교."],["디스크","카오스 재즈 4세트 + 에너지 자동 회복 2세트 후보. 4번 이상 마스터리, 5번 전기 피해/관통률, 6번 에너지 자동 회복. 이상 장악력과 실제 속성 축적 속도 확인."],["스탯 및 육성","출시 전 참고 이상 마스터리 410~446, 엔진에 따라 변동. 초기 에너지 자동 회복을 이상 장악력으로 전환하므로 초기 수치와 전투 중 에너지 수급은 구분합니다. 이상 인증 배지·전기 칩·핵심 재료는 공식 출시판 확인."]],
- links:[...kafkaPreview.links,previewLink("3.4 게임 데이터 (픽업 전)","https://zzz.gachabase.net/agents/1651/kafka/release?lang=en"),previewLink("사전 육성/대체 파티","https://tradee.gg/ko/blog/zenless-zone-zero/kafka-build-guide")]
+ previewBuild:[["핵심 스킬","감전 지속 시간을 연장하고 기존 속성 이상 상태를 이용한 극성 혼돈으로 피해를 냅니다. 강화 특수 스킬 연속 사용으로 즉흥 연주 스택을 축적한 후 일반 공격 홀드."],["전용 및 대체 W-엔진","거미가 남긴 악장(공식 전용)은 2027년 1월 1일 13:00~1월 21일 15:59(한국 시간) 한정 변조 예정입니다. 감전 립글로스·우림의 식객 등 이상 엔진은 출시판에서 비교합니다."],["디스크","카오스 재즈 4세트 + 에너지 자동 회복 2세트 후보. 4번 이상 마스터리, 5번 전기 피해/관통률, 6번 에너지 자동 회복. 이상 장악력과 실제 속성 축적 속도 확인."],["스탯 및 육성","출시 전 참고 이상 마스터리 410~446, 엔진에 따라 변동. 초기 에너지 자동 회복을 이상 장악력으로 전환하므로 초기 수치와 전투 중 에너지 수급은 구분합니다. 이상 인증 배지·전기 칩·핵심 재료는 공식 출시판 확인."]],
+ links:[...kafkaPreview.links,previewLink("12월 28일 공식 에이전트 메커니즘 소개","https://zenless.hoyoverse.com/en-us/news/168491"),previewLink("공식 거미가 남긴 악장 W-엔진 프리뷰","https://www.youtube.com/watch?v=f_nPlzcWFT4"),previewLink("공식 카프카 플레이 영상","https://www.youtube.com/watch?v=AToSQwNKeuQ"),previewLink("3.4 게임 데이터 (픽업 전)","https://zzz.gachabase.net/agents/1651/kafka/release?lang=en"),previewLink("사전 육성/대체 파티","https://tradee.gg/ko/blog/zenless-zone-zero/kafka-build-guide")]
 });
 
 // Only these traits/dates have been announced by the publisher. Other forecast
@@ -504,7 +504,18 @@ prereleaseTiers["스타레일"].push(
  rumorCandidate({name:"개척자 추가 형태",meta:"5.5~5.7 장기 출시설 · 근거 약함",why:"공식 공개된 개척자·종말과는 별개로 추가 형태가 거론되지만, 새로운 운명의 길인지조차 확인되지 않았습니다.",links:hsrNews()})
 );
 prereleaseTiers["명조"].push(
- rumorCandidate({name:"아메시스트",meta:"4.1 출시설",role:"협동 공격 / 기록 재현 기믹설",why:"비공식 정보에서 잔상과 기록한 공격을 다시 발동하는 기믹이 언급됩니다. 무기·속성·공명 모드와 정확한 역할은 공식 미공개입니다.",links:[previewLink("4.1 테스트 루머",wwRumor),previewLink("국내 커뮤니티 관찰","https://gall.dcinside.com/mgallery/board/view/?id=wutheringwaves&no=3105089&page=1")],partyPending:"안나·루시엘과 연계된다는 가설은 있으나 공명 모드와 실제 스킬 조건이 미확정입니다."}),
+ {
+  name:"에머시스트",rarity:5,officialRarity:true,path:"대검",element:"응결",typeIcons:{},speculativeTypes:["path","element"],roles:["메인 딜러"],tier:null,
+  meta:"2026.12.29 공식 공개 · 4.1 전반 출시 예상 (정확한 일정 미정)",role:"메인 딜러 예상 · 조화 유지 / 일반 공격",
+  portrait:previewPortrait("amethyst.webp","https://x.com/WW_KR_Official/status/2137746679608881301","쿠로게임즈 공식 5성 공개 일러스트 (Sportskeeda 재게시 이미지)"),
+  why:"공식 소개에서는 현과 결정체로 공명을 수용하거나 방출하는 동시에 제어·소멸시키고, 에너지의 순환을 다루는 존재로 묘사됩니다. 정체와 목적은 아직 공개되지 않았습니다. 대검·응결, 두 형태 전환 및 공격 재현은 비공식 전망이므로 실제 전투 방식과 구분합니다.",
+  evidence:"12월 29일 공식 한국어 소개 및 5성 일러스트를 확인했습니다. 무기·속성·스킬·파티는 공개 전 커뮤니티 자료를 교차 확인한 예상이며 정식 테스트 계수와 클리어 기록이 없습니다. 정확한 출시일과 티어는 보류합니다.",
+  revisit:"공식 공명자 아카이브, 4.1 특별 방송과 공개 테스트에서 실제 무기·속성·공명 모드, 스킬 수치·공명 체인, 무기·에코·육성 재료 및 파티 기여도를 다시 확인합니다.",
+  party:previewTeam(["에머시스트","안나","루시엘"],["일반 공격 딜러 예상","조화 / 일반 공격 지원","회복 / 버퍼"]),
+  partyStatus:"가설 · 미검증",partyNote:"조화 유지·일반 공격 중심이라는 비공식 전망이 맞을 경우의 후보입니다. 루시엘 역시 출시 예정이며 반주 스킬 연계 및 버프 적용 조건은 검증이 필요합니다.",
+  previewBuild:[["공식 소개","5성 공명자 에머시스트(Amethyst)의 이름과 외형이 공개됐습니다. 공명을 제한·해방하는 힘과 에너지의 순환이 소개의 핵심입니다. 스토리 해석과 전투 성능은 별개입니다."],["예상 스킬","비공식 자료에서 두 형태 전환, 분신이 앞선 공격을 재현하는 구조, 반주 스킬 재발동 가능성이 거론됩니다. 스킬명·계수·조건과 지속 시간은 확정되지 않았습니다."],["무기·에코","대검·응결 및 일반 공격 피해 조합이 예상되지만 전용 무기, 주 에코, 화음 이펙트는 미공개입니다. 공식 성능 확인 전 특정 장비를 확정 추천하지 않습니다."],["목표 스탯·육성","치명타 확률/피해 및 공명 효율 등 실제 요구 능력치는 스킬 계수와 회전 조건 확인 후 정합니다. 돌파·공명 사슬·재료도 공식 데이터 공개 이후 추가합니다."]],
+  links:[previewLink("공식 한국어 공개 · 명조 X","https://x.com/WW_KR_Official/status/2137746679608881301"),previewLink("공식 한국어 라운지 안내","https://game.naver.com/lounge/WutheringWaves/temp/365861"),previewLink("공식 공명자 소개 보도 및 일러스트","https://hindi3.sportskeeda.com/esports/wuthering-waves-4-1-drip-marketing-reveals-amethyst-upcoming-playable-character"),previewLink("비공식 4.1 사전 전투 전망","https://www.gamsgo.com/ko/blog/wuthering-waves-4-1-banner")]
+ },
  rumorCandidate({name:"산화 신규 형태",meta:"후속 버전 출시설 · 근거 약함",why:"기존 산화의 별도 형태가 등장한다는 장기 소문입니다. 공식 소개 및 새 캐릭터의 전투 정보는 아직 확인되지 않았습니다.",links:[previewLink("비공식 픽업 전망","https://www.gamsgo.com/ko/blog/%EB%AA%85%EC%A1%B0-%ED%94%BD%EC%97%85-%EC%9C%A0%EC%B6%9C")]}),
  rumorCandidate({name:"카카루 신규 형태",meta:"후속 버전 출시설 · 근거 약함",why:"기존 카카루의 신규 형태를 거론하는 로드맵입니다. 버전과 신규 무기, 속성, 역할 모두 미정입니다.",links:[previewLink("비공식 픽업 전망","https://www.gamsgo.com/ko/blog/%EB%AA%85%EC%A1%B0-%ED%94%BD%EC%97%85-%EC%9C%A0%EC%B6%9C")]})
 );
