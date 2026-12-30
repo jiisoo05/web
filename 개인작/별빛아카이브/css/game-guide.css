@@ -175,12 +175,10 @@
 .forecast-type-compact .forecast-type-chip{gap:0}
 .forecast-type-compact .forecast-type-chip+.forecast-type-chip::before{content:"·";height:auto;border:0;margin:0 .3em}
 .forecast-type-compact small{margin-left:.2em;font:inherit}
-.mini-character:has(.forecast-type-compact){min-width:max-content}
+.tier-row-characters .mini-character:has(.forecast-type-compact){min-width:0}
 .detail-tags:has(.forecast-type-compact) .detail-tag{margin:0;padding:2px 8px}
-/* Keep the 예상 qualifier visible in the narrower eight-column layout. */
-@media(min-width:1351px){
- #tierOverview .tier-characters:has(.forecast-type-compact small) .character-card{padding-inline:5px;gap:5px}
-}
+/* Use the same aligned columns as other characters; the default card width
+   includes room for both 예상 qualifiers. */
 
 .forecast-party{background:var(--card-soft);border:1px solid var(--accent-border);border-radius:12px;margin:12px 0;padding:10px}
 .forecast-party h5{display:flex;gap:7px;align-items:center;margin:0 0 10px;color:var(--ink);font-size:14px;line-height:1.4}

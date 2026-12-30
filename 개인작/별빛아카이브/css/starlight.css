@@ -1591,11 +1591,11 @@ body, .header, .hero-box, .tier-card, .full-tier-panel,
 /* 환락 캐릭터별 로컬 스킬 이미지 */
 .local-skill-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(105px,1fr));gap:14px;margin-top:16px}.local-skill-item{display:flex;flex-direction:column;align-items:center;gap:8px;padding:12px 8px;border:1px solid rgba(150,180,220,.18);border-radius:12px;text-align:center}.local-skill-item img{width:62px;height:62px;object-fit:contain}.local-skill-item span{font-size:12px}
 
-/* 메인 티어표: 8열, 공백 축소, 화면 폭에 따른 반응형 */
+/* 티어 요약 · 전체 티어표: 읽을 수 있는 카드 폭과 일관된 정렬 */
 #tierOverview.tier-overview { gap: 8px; }
 #tierOverview .tier-card-header { padding: 10px 14px; gap: 10px; }
 #tierOverview .tier-characters {
- display: grid; grid-template-columns: repeat(8, minmax(0, 1fr));
+ display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 172px), 1fr));
  gap: 8px; padding: 10px 14px;
 }
 #tierOverview .character-card {
@@ -1603,17 +1603,28 @@ body, .header, .hero-box, .tier-card, .full-tier-panel,
 }
 #tierOverview .character-avatar { width: 38px; height: 38px; flex-shrink: 0; }
 #tierOverview .character-caption { min-width: 0; line-height: 1.35; }
-#tierOverview .character-name { white-space: normal; word-break: keep-all; overflow-wrap: anywhere; }
+#tierOverview .character-name, #tierOverview .character-path,
+.tier-row-characters .mini-name, .tier-row-characters .mini-path {
+ white-space: nowrap; word-break: normal; overflow-wrap: normal;
+}
 #tierOverview .character-path {
- margin-top: 2px; color: #486680; font-size: 11px; font-weight: 550; letter-spacing: -.02em; word-break: keep-all;
+ margin-top: 2px; color: #486680; font-size: 11px; font-weight: 550; letter-spacing: -.02em;
 }
 [data-theme="dark"] #tierOverview .character-path { color: var(--notice-color); }
-@media (max-width: 1350px) { #tierOverview .tier-characters { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
-@media (max-width: 1000px) { #tierOverview .tier-characters { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
-@media (max-width: 650px) { #tierOverview .tier-characters { grid-template-columns: repeat(2, minmax(0, 1fr)); padding: 8px; gap: 7px; } }
+.tier-row-characters {
+ display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 172px), 1fr));
+ gap: 8px; align-items: stretch;
+}
+.tier-row-characters .mini-character { width: 100%; min-width: 0; min-height: 58px; padding: 7px 8px; gap: 7px; }
+.tier-row-characters .mini-character > span:last-child { min-width: 0; }
 
+@media (max-width: 650px) {
+ #tierOverview .tier-characters { padding: 8px; gap: 7px; }
+ .tier-row { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+ .tier-row-label { justify-items: start; }
+}
 @media (max-width: 360px) {
- #tierOverview .character-card { padding-inline: 5px; gap: 5px; }
+ #tierOverview .character-card, .tier-row-characters .mini-character { padding-inline: 5px; gap: 5px; }
  #tierOverview .character-avatar { width: 32px; height: 32px; }
 }
 
