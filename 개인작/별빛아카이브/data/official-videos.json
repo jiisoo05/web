@@ -67,8 +67,12 @@
     "broadcast": {
       "title": "3.5 버전 「우리들의 시대에」 특별 방송",
       "startsAt": "2026-12-30T20:30:00+09:00",
-      "codes": [],
-      "source": "https://zenless.hoyoverse.com/ko-kr/news/168478"
+      "codes": [
+        "WITHCECILIA"
+      ],
+      "source": "https://www.youtube.com/watch?v=0q8zLjK_12Q",
+      "id": "0q8zLjK_12Q",
+      "expiresAt": "2027-01-02T00:59:59+09:00"
     },
     "latest": {
       "id": "AToSQwNKeuQ",
