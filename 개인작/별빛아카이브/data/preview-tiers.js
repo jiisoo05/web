@@ -403,7 +403,6 @@ function wuwaFuture({name,file,video,caption,slot,path="미정",element="미정"
  links:[previewLink("공식 캐릭터 소개",url),previewLink("공식 신 연방 PV",wuwaPv),previewLink("4.x 비공식 로드맵",wuwaRoadmap)]};
 }
 prereleaseTiers["명조"].push(
- wuwaFuture({name:"케언",file:"cairn",video:"5wWw4gYKBWI",caption:"죄악의 피와 정화의 비",slot:"4.1 출시설",why:"신 연방 트레일러에서 공개된 남성 공명자. 무기 종류와 속성은 공식적으로 밝혀지지 않았습니다."}),
  wuwaFuture({name:"I.YA",file:"iya",video:"oh-2B6mQSm8",caption:"UFO와 순진",slot:"4.2 출시설",path:"증폭기",element:"회절",why:"신 연방 공식 이미지가 공개된 공명자입니다. 회절 증폭기설이 있으나 실제 역할이나 공명 모드는 아직 확인되지 않았습니다."}),
  wuwaFuture({name:"고르디아",file:"gordia",video:"6axOehpKjdo",caption:"침묵과 서슬",slot:"4.2 출시설",why:"군복풍 디자인과 독특한 장비를 든 공식 모습이 공개되었습니다. 외형상의 장비가 실제 무기 분류라는 근거는 없습니다."}),
  wuwaFuture({name:"시뮤시스",file:"simulsys",video:"I4GrsH-S-zA",caption:"썩은 뼈와 낡은 꿈",slot:"4.3 출시설",element:"인멸",why:"인멸·에코 피해 중심 딜러라는 비공식 전망이 있으나 무기와 스킬 계수는 확인되지 않았습니다.",party:previewTeam(["시뮤시스","구원","파수인"],["에코 딜러 가설","에코 지원 후보","회복 / 버프 후보"]),partyNote:"에코 피해 딜러설이 맞을 경우의 가설입니다. 실제 테스트나 파티 추천으로 확정된 조합은 아닙니다."}),
@@ -515,6 +514,18 @@ prereleaseTiers["명조"].push(
   partyStatus:"가설 · 미검증",partyNote:"조화 유지·일반 공격 중심이라는 비공식 전망이 맞을 경우의 후보입니다. 루시엘 역시 출시 예정이며 반주 스킬 연계 및 버프 적용 조건은 검증이 필요합니다.",
   previewBuild:[["공식 소개","5성 공명자 에머시스트(Amethyst)의 이름과 외형이 공개됐습니다. 공명을 제한·해방하는 힘과 에너지의 순환이 소개의 핵심입니다. 스토리 해석과 전투 성능은 별개입니다."],["예상 스킬","비공식 자료에서 두 형태 전환, 분신이 앞선 공격을 재현하는 구조, 반주 스킬 재발동 가능성이 거론됩니다. 스킬명·계수·조건과 지속 시간은 확정되지 않았습니다."],["무기·에코","대검·응결 및 일반 공격 피해 조합이 예상되지만 전용 무기, 주 에코, 화음 이펙트는 미공개입니다. 공식 성능 확인 전 특정 장비를 확정 추천하지 않습니다."],["목표 스탯·육성","치명타 확률/피해 및 공명 효율 등 실제 요구 능력치는 스킬 계수와 회전 조건 확인 후 정합니다. 돌파·공명 사슬·재료도 공식 데이터 공개 이후 추가합니다."]],
   links:[previewLink("공식 한국어 공개 · 명조 X","https://x.com/WW_KR_Official/status/2137746679608881301"),previewLink("공식 한국어 라운지 안내","https://game.naver.com/lounge/WutheringWaves/temp/365861"),previewLink("공식 공명자 소개 보도 및 일러스트","https://hindi3.sportskeeda.com/esports/wuthering-waves-4-1-drip-marketing-reveals-amethyst-upcoming-playable-character"),previewLink("비공식 4.1 사전 전투 전망","https://www.gamsgo.com/ko/blog/wuthering-waves-4-1-banner")]
+ },
+ {
+  name:"케언",rarity:5,officialRarity:true,path:"권갑",element:"기류",typeIcons:{},speculativeTypes:["path","element"],roles:["메인 딜러"],tier:null,
+  meta:"2026.12.30 공식 공개 · 4.1 후반 출시 예상 (정확한 일정 미정)",role:"메인 딜러 예상 · 전투 방식 미확정",
+  portrait:previewPortrait("cairn.webp","https://x.com/WW_KR_Official/status/2138107820759285957","쿠로게임즈 공식 5성 공개 일러스트 · 한국어 X"),
+  why:"신 연방 변두리에서 죗값을 치르지 않은 이들을 추적하는 가면 쓴 사냥꾼입니다. 5성 공명자 이름과 일러스트가 공식 공개되었습니다. 최근 비공식 자료는 기류·권갑, 두 전투 상태 및 조화 관련 기믹을 거론하지만, 에코 피해·인멸이라는 초기 전망과도 상충하여 실제 역할은 미정입니다.",
+  evidence:"12월 30일 12시 한국 공식 소개 이미지의 별 5개 및 이름을 확인했습니다. 권갑·기류는 최근 비공식 전망이며, 4.1 후반 일정과 조화 또는 에코 피해 기믹은 정식 확인 전입니다. 비교 가능한 실전 기록이 없어 티어는 평가 보류합니다.",
+  revisit:"공명자 아카이브와 4.1 특별 방송에서 무기·속성, 공명 모드, 실제 스킬 및 계수, 주 에코·화음·전용 무기, 파티 기여도를 검증합니다.",
+  party:previewTeam(["케언","안나","루시엘"],["주력 딜러 가설","조화 지원 후보","회복 / 버퍼 후보"]),
+  partyStatus:"가설 · 미검증",partyNote:"조화 유지 중심 키트일 경우 비교할 후보입니다. 조화 파괴 또는 에코 중심이라면 다른 조합이 필요할 수 있습니다. 출시 전 파티를 근거로 선투자를 권장하지 않습니다.",
+  previewBuild:[["공식 소개","케언(Cairn)은 가면으로 신분과 외모를 숨긴 채 죄인을 뒤쫓는 사냥꾼으로 소개됐습니다. 공식 일러스트에 5성 표시가 있습니다."],["예상 스킬","비공식 자료는 청색·적색 상태 전환과 조화 시스템 연계를 언급합니다. 에코 어빌리티 피해 중심설도 있으나 상충하는 자료가 있어 구체적인 효과·계수·사용 순서를 확정하지 않습니다."],["무기·에코","권갑·기류가 최근 전망입니다. 전용 무기와 신규 에코 및 화음 효과는 미공개입니다. 피해 유형이 확정되기 전 기존 무기·에코를 준비할 필요는 없습니다."],["스탯·육성","공격력 또는 다른 능력치 계수, 치확·치피와 공명 효율 요구값 및 돌파 재료는 미확정입니다. 실제 스킬 기준으로 육성 우선순위와 목표 스탯을 산정할 예정입니다."]],
+  links:[previewLink("공식 한국어 공개 · 명조 X","https://x.com/WW_KR_Official/status/2138107820759285957"),previewLink("공식 한국어 라운지 안내","https://game.naver.com/lounge/WutheringWaves/temp/366013"),previewLink("비공식 파티·전투 전망","https://www.gamsgo.com/ko/blog/wuthering-waves-4-1-banner"),previewLink("상충하는 초기·최신 유출 비교","https://www.buffgo.com/blog/wuwa-leaks")]
  },
  rumorCandidate({name:"산화 신규 형태",meta:"후속 버전 출시설 · 근거 약함",why:"기존 산화의 별도 형태가 등장한다는 장기 소문입니다. 공식 소개 및 새 캐릭터의 전투 정보는 아직 확인되지 않았습니다.",links:[previewLink("비공식 픽업 전망","https://www.gamsgo.com/ko/blog/%EB%AA%85%EC%A1%B0-%ED%94%BD%EC%97%85-%EC%9C%A0%EC%B6%9C")]}),
  rumorCandidate({name:"카카루 신규 형태",meta:"후속 버전 출시설 · 근거 약함",why:"기존 카카루의 신규 형태를 거론하는 로드맵입니다. 버전과 신규 무기, 속성, 역할 모두 미정입니다.",links:[previewLink("비공식 픽업 전망","https://www.gamsgo.com/ko/blog/%EB%AA%85%EC%A1%B0-%ED%94%BD%EC%97%85-%EC%9C%A0%EC%B6%9C")]})
