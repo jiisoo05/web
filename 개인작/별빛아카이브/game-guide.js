@@ -87,7 +87,7 @@ function forecastPublicTypes(character,compact=false){
 function forecastSpoilerContent(character,detail=false){
   const e=escapeHTML,x=character.forecast;
   const imageSources=x.portrait?[...x.links,{label:'이미지 출처 · '+x.portrait.credit,url:x.portrait.url}]:x.links;
-  return '<p class="spoiler-warning">'+(x.watchOnly?'아래는 비공식 유출·추측입니다. 플레이어블 출시 자체도 미확정입니다.':'공식 공개 외 세부 스킬·파티·성능은 출시 전 테스트 및 예상 자료이며 변경될 수 있습니다.')+'</p>'+
+  return '<p class="spoiler-warning">'+(x.officialStory?'공식 세계관 PV 공개 인물입니다. 플레이어블 출시·성능은 미확정이며 스포일러 방지를 위해 이곳에 표시합니다.':x.watchOnly?'아래는 비공식 유출·추측입니다. 플레이어블 출시 자체도 미확정입니다.':'공식 공개 외 세부 스킬·파티·성능은 출시 전 테스트 및 예상 자료이며 변경될 수 있습니다.')+'</p>'+
     '<p class="prerelease-meta">'+e(x.meta)+'</p>'+
     (x.watchOnly&&x.portrait?'<p class="forecast-art-credit">'+e(x.portrait.credit)+'</p>':'')+
     forecastTypes(character)+'<strong>'+e(x.role)+'</strong><p>'+e(x.why)+'</p>'+forecastParty(character)+

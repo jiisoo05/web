@@ -530,6 +530,96 @@ prereleaseTiers["명조"].push(
  rumorCandidate({name:"산화 신규 형태",meta:"후속 버전 출시설 · 근거 약함",why:"기존 산화의 별도 형태가 등장한다는 장기 소문입니다. 공식 소개 및 새 캐릭터의 전투 정보는 아직 확인되지 않았습니다.",links:[previewLink("비공식 픽업 전망","https://www.gamsgo.com/ko/blog/%EB%AA%85%EC%A1%B0-%ED%94%BD%EC%97%85-%EC%9C%A0%EC%B6%9C")]}),
  rumorCandidate({name:"카카루 신규 형태",meta:"후속 버전 출시설 · 근거 약함",why:"기존 카카루의 신규 형태를 거론하는 로드맵입니다. 버전과 신규 무기, 속성, 역할 모두 미정입니다.",links:[previewLink("비공식 픽업 전망","https://www.gamsgo.com/ko/blog/%EB%AA%85%EC%A1%B0-%ED%94%BD%EC%97%85-%EC%9C%A0%EC%B6%9C")]})
 );
+// 2026-12-30 official lore PV character reveal. Story art is not a playable-agent announcement.
+const zzzLorePv="https://www.youtube.com/watch?v=y7pSlvLGSKw";
+const zzzLoreKr="https://game.naver.com/lounge/ZZZ/board/detail/8643251";
+const zzzLoreEn="https://www.hoyolab.com/article/47993426";
+const zzzLoreCast = [
+  [
+    "애슐리 드라그나드",
+    "ashley",
+    "Ashley Dragnard",
+    "01",
+    "크레타 공동",
+    "샛별이 추락한 날",
+    "회색 머리와 뿔, 붉은색 기계 장식이 특징인 인물입니다."
+  ],
+  [
+    "메로우 라멘티아",
+    "merrow",
+    "Merrow Lamentia",
+    "02",
+    "렘니안 공동",
+    "광신과 환영의 바다에 잠겨",
+    "푸른 머리와 물방울·바다를 연상시키는 색감의 인물입니다."
+  ],
+  [
+    "로스비타 페로",
+    "rosvita",
+    "Rosvita Perrault",
+    "03",
+    "솔로브 공동",
+    "만령에 바치는 만가",
+    "붉은 머리와 날카로운 붉은 장식이 강조된 인물입니다."
+  ],
+  [
+    "하이드 가드너",
+    "hyde",
+    "Hyde Gardener",
+    "04",
+    "파파고 공동",
+    "아득한 옛날의 메아리",
+    "짙은 청색 머리와 안경, 흰색 의상 차림의 인물입니다."
+  ],
+  [
+    "리오시아 알프헤임",
+    "lyosia",
+    "Lyosia Alfheim",
+    "05",
+    "푸르세나스 공동",
+    "하얀 성의 ■■",
+    "은빛 머리와 푸른빛 결정 모티프가 두드러지는 인물입니다."
+  ],
+  [
+    "레오나 녹투아",
+    "leona",
+    "Leona Noctua",
+    "06",
+    "하이브 로드 공동",
+    "■■한 하늘의 탑",
+    "밝은 머리와 안경, 노란색 기계 모티프가 강조된 인물입니다."
+  ],
+  [
+    "릴리스 앤티홉",
+    "lilith",
+    "Lilith Antyhope",
+    "07",
+    "하와라 공동",
+    "■■■■의 낙원",
+    "보라색 머리와 뿔, 분홍색·검은색 장식이 특징인 인물입니다."
+  ],
+  [
+    "Ghost",
+    "ghost",
+    "Ghost",
+    "?!&??*",
+    "옛 도시 재건 계획",
+    "E■■OR%##$?",
+    "PV에서 계획을 다루는 인물로, Fairy·Youkai·Jinni와 함께 언급되는 네 AI 중 하나입니다. 새로 공개된 사람 형태가 실제 전투 캐릭터가 될지는 미확정입니다."
+  ]
+];
+prereleaseTiers["젠레스 존 제로"].push(...zzzLoreCast.map(([name,slug,english,episode,hollow,title,visual])=>({
+ name,watchOnly:true,officialStory:true,tier:null,path:"미정",element:"미정",roles:[],typeIcons:{},speculativeTypes:[],
+ meta:"2026.12.30 공식 세계관 PV · Episode_"+episode+" · 출시 미확정",
+ role:"전투 역할 미정 · "+hollow,
+ portrait:previewPortrait("zzz-pv-"+slug+".webp",zzzLoreKr,"HoYoverse 공식 한국어 PV 캐릭터 공개 이미지"),
+ why:english+" · "+hollow+" / "+title+". "+visual+" 공개 이미지의 색감이나 외형은 전투 속성 및 특성의 확정 근거가 아닙니다.",
+ evidence:"3.5 특별 방송에서 공개된 「옛 도시 재건 계획」 및 한국 공식 캐릭터 공개 자료에서 이름·외형·에피소드가 확인됐습니다. 공개 순서는 픽업 순서를 의미하지 않으며 출시 버전·플레이어블 여부·등급·스킬은 공개되지 않았습니다. 개발 중 디자인으로 변경 가능성이 있습니다.",
+ revisit:"개별 에이전트 공식 소개와 픽업 일정이 공개되면 이 목록에서 정식 출시 예정 카드로 이동하고 특성·속성·스킬·장비와 파티를 검증합니다.",
+ partyPending:"전투 기믹과 파티 조건이 공개되지 않았으므로 예상 조합을 보류합니다.",
+ previewBuild:[["공식 공개","Episode_"+episode+" · "+hollow+" · "+title+" / "+english],["등급·특성·속성·W-엔진","모두 미공개입니다. 캐릭터 외형에서 전투 속성이나 등급을 단정할 수 없습니다."],["스킬·디스크·스탯·육성","전투 데이터와 획득 정보가 공개되기 전에는 추천 장비·목표 스탯·육성 재료를 제시하지 않습니다."]],
+ links:[previewLink("한국 공식 캐릭터 공개 (8명)",zzzLoreKr),previewLink("한국 공식 세계관 PV",zzzLorePv),previewLink("글로벌 공식 캐릭터 공개",zzzLoreEn)]
+})));
 const zzzNews=[previewLink("3.6~3.7 비공식 로드맵",zzzRumor),previewLink("후속 에이전트 전망","https://www.gamsgo.com/ko/blog/zzz-upcoming-banners")];
 prereleaseTiers["젠레스 존 제로"].push(
  rumorCandidate({name:"미스티 (지니)",meta:"3.6 출시설",role:"대기형 지원설",why:"기존 스토리에서 등장한 AI 관련 인물입니다. 비공식 자료에서는 아군을 지원하는 특성이 거론되지만 정식 속성과 특성은 미공개입니다.",art:previewPortrait("rumor-misty.webp",zzzRumor,"비공식 보도 내 기존 스토리 이미지 · 출시 일러스트 아님"),links:[...zzzNews,previewLink("공식 스토리 자료","https://zenless.hoyoverse.com/ko-kr/news/163799")],partyPending:"선브링어와의 조합설이 있으나 정확한 지원 조건 및 대체 파티원은 미정입니다."}),
