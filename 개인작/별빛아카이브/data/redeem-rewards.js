@@ -106,6 +106,11 @@
     "game": "젠레스 존 제로",
     "icon": "./images/redeem-rewards/zzz-log.webp"
   },
+  "zzz-senior-log": {
+    "name": "선임 조사원 기록",
+    "game": "젠레스 존 제로",
+    "icon": "./images/redeem-rewards/zzz-senior-log.webp"
+  },
   "zzz-power": {
     "name": "변조 W-엔진 전원",
     "game": "젠레스 존 제로",
@@ -268,6 +273,10 @@
   }
 };
   window.archiveBroadcastRewards = {
+  // Official 3.5 special program: https://game.naver.com/lounge/ZZZ/board/detail/8643093
+  "젠레스 존 제로": {
+    "WITHCECILIA": [["zzz-poly", 300], ["zzz-denny", 30000], ["zzz-senior-log", 2], ["zzz-energy-module", 3]]
+  },
   "실버 팰리스": {
     "SILVERPALACE1214": [
       [
