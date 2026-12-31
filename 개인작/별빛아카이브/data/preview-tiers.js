@@ -423,18 +423,18 @@ const hugOfficial="https://zenless.hoyoverse.com/ko-kr/character?id=167500";
 const cecBeta="https://zzz.gachabase.net/agents/1671/1671/beta?lang=en";
 const hugBeta="https://zzz.gachabase.net/agents/1691/1691/beta?lang=en";
 prereleaseTiers["젠레스 존 제로"].push(
- {name:"세실리아 로레이",rarity:"S",path:"지원",element:"바람",typeIcons:{path:"./images/preview-tiers/icons/zzz-support.webp",element:"./images/preview-tiers/icons/zzz-wind.webp"},tier:null,roles:["서포터","서브 딜러"],meta:"3.5 전반 예상 · 1월 13일경 · v3.5.3 테스트",role:"공격형 지원 / 대기 중 협동 공격",portrait:previewPortrait("cecilia.webp",cecBeta,"HoYoverse 게임 일러스트 · Gachabase 테스트"),
- why:"망상의 천사 보컬 코치이자 과거 가수였던 세실리아입니다. 테스트판 핵심 능력은 초기 치확을 파티 공격력에 전환하고 그로기 피해 배율과 바람 관련 효과를 강화합니다.",
- evidence:"공식 프로필과 v3.5.3 D21468887 데이터를 대조했습니다. ZZZ Analytics에 3.5.3 초기 시연 기록이 있으나 출시 전 조건이라 확정 티어는 보류합니다.",revisit:"12월 30일 공식 방송 이후 획득 일정, 전용 W-엔진 효과, 치확 기준과 세베리안 조합의 실전 성능을 검증합니다.",
+ {name:"세실리아 로레이",rarity:"S",path:"지원",element:"바람",typeIcons:{path:"./images/preview-tiers/icons/zzz-support.webp",element:"./images/preview-tiers/icons/zzz-wind.webp"},tier:null,roles:["서포터","서브 딜러"],meta:"3.5 전반 · 1월 13일 업데이트 후 ~ 2월 3일 12:59 KST · v3.5.3 테스트",role:"공격형 지원 / 대기 중 협동 공격",portrait:previewPortrait("cecilia.webp",cecBeta,"HoYoverse 게임 일러스트 · Gachabase 테스트"),
+ why:"로스캘리퍼 완공 기념일 무대에 돌아오는 전설의 가수입니다. 공식 방송에서 바람·지원, 강공 에이전트와의 시너지, 파티 피해 지원, 그로기 약화 배율 증가와 에테르 장막 발동이 공개되었습니다. 테스트판의 초기 치확 기반 공격력 지원 수치는 변경될 수 있습니다.",
+ evidence:"공식 프로필과 v3.5.3 D21468887 데이터를 대조했습니다. ZZZ Analytics에 3.5.3 초기 시연 기록이 있으나 출시 전 조건이라 확정 티어는 보류합니다.",revisit:"12월 30일 방송에서 변조 기간과 전용 W-엔진 이름을 확인했습니다. 출시판 효과 수치, 치확 기준 및 세베리안 조합의 실전 성능은 출시 후 검증합니다.",
  party:previewTeam(["세베리안","록시","세실리아 로레이"],["강공 메인 딜러","격파 지원","공격력 / 피해 지원"]),partyNote:"바람 강공 중심. 노르마로 격파 자리를 바꾸거나 시그리드·록시·세실리아도 비교 후보입니다.",
- previewBuild:[["핵심 스킬 · 최신 테스트","v3.5.3 기준 기본 공격력 지원 200, 초기 치확 50% 초과 1%p당 공격력 지원 20 추가(추가 최대 1,000). 추가 능력은 강공 또는 같은 진영 동료가 필요하며 강화 특수 스킬 명중으로 그로기 피해 배율 +20%/50초. 바람 관련 상태 유지 및 비바람 다음 동료의 오염 속성 전환 지원."],["W-엔진","전용 Lost Pearl of the Ocean's Heart (공식 한국어명 미정) 치확 중심. 테스트 신규 A급 Perfect Audience, 호전적인 꽝꽝이 등 지원 엔진을 대안으로 비교합니다."],["디스크","달빛 기사의 칭송 4세트(지원 E/Q 조건 파티 피해 18%) + 우드페커 일렉트로 2세트(치확 8%) 후보. 4번 치확, 5번 바람 피해/공격력%, 6번 에너지 자동 회복."],["스탯·육성","초기 치확 100%는 공격력 추가 버프 상한 조건. 핵심 스킬 → 특수 스킬 → 일반/콤보 순. 지원 인증 배지, 바람 칩과 핵심 재료는 공식 출시판 확인 후 수치 추가."],["형상 시네마","테스트 M1 바람 관련 피해 및 공격력 버프 강화, M2 모든 속성 저항 무시, M4 파티 피해 지원, M6 협동 공격 강화. 최종 수치·추천 돌파는 보류."]],
- links:[previewLink("공식 에이전트 프로필",cecOfficial),previewLink("3.5.3 테스트 데이터",cecBeta),previewLink("비공식 전투 비교","https://zzz.analytics.moe/wiki/agents/cecilia"),previewLink("테스트 장비/파티","https://tradee.gg/blog/zenless-zone-zero/cecilia-build-guide")]},
- {name:"휴기 허먼드",rarity:"S",path:"명파",element:"얼음",typeIcons:{path:"./images/preview-tiers/icons/zzz-rupture.webp",element:"./images/preview-tiers/icons/zzz-ice.webp"},tier:null,roles:["메인 딜러"],meta:"3.5 후반 예상 · 2월 초 · v3.5.3 테스트",role:"HP 기반 명파 메인 딜러",portrait:previewPortrait("hugie.webp",hugBeta,"HoYoverse 게임 일러스트 · Gachabase 테스트"),
- why:"리두 타임스 기자입니다. 공중 전투에서 자신의 HP를 사용해 콤보를 모으고, 강력한 마무리 공격을 하는 얼음 관입 피해 딜러로 확인됩니다.",
+ previewBuild:[["핵심 스킬 · 최신 테스트","v3.5.3 기준 기본 공격력 지원 200, 초기 치확 50% 초과 1%p당 공격력 지원 20 추가(추가 최대 1,000). 추가 능력은 강공 또는 같은 진영 동료가 필요하며 강화 특수 스킬 명중으로 그로기 피해 배율 +20%/50초. 바람 관련 상태 유지 및 비바람 다음 동료의 오염 속성 전환 지원."],["W-엔진","공식 공개 S급 전용 푸른 마음속 진주, A급 지원 W-엔진 만점짜리 관객(이벤트 보상). 테스트판 치확 기반 효과와 호전적인 꽝꽝이 등 대체 엔진은 출시 수치로 비교합니다."],["디스크","달빛 기사의 칭송 4세트(지원 E/Q 조건 파티 피해 18%) + 우드페커 일렉트로 2세트(치확 8%) 후보. 4번 치확, 5번 바람 피해/공격력%, 6번 에너지 자동 회복."],["스탯·육성","초기 치확 100%는 공격력 추가 버프 상한 조건. 핵심 스킬 → 특수 스킬 → 일반/콤보 순. 지원 인증 배지, 바람 칩과 핵심 재료는 공식 출시판 확인 후 수치 추가."],["형상 시네마","테스트 M1 바람 관련 피해 및 공격력 버프 강화, M2 모든 속성 저항 무시, M4 파티 피해 지원, M6 협동 공격 강화. 최종 수치·추천 돌파는 보류."]],
+ links:[previewLink("3.5 공식 방송 정보 일람","https://game.naver.com/lounge/ZZZ/board/detail/8643093"),previewLink("공식 에이전트 프로필",cecOfficial),previewLink("3.5.3 테스트 데이터",cecBeta),previewLink("비공식 전투 비교","https://zzz.analytics.moe/wiki/agents/cecilia"),previewLink("테스트 장비/파티","https://tradee.gg/blog/zenless-zone-zero/cecilia-build-guide")]},
+ {name:"휴기 허먼드",rarity:"S",path:"명파",element:"얼음",typeIcons:{path:"./images/preview-tiers/icons/zzz-rupture.webp",element:"./images/preview-tiers/icons/zzz-ice.webp"},tier:null,roles:["메인 딜러"],meta:"3.5 후반 · 2월 3일 13:00 ~ 2월 23일 15:59 KST · v3.5.3 테스트",role:"HP 기반 명파 메인 딜러",portrait:previewPortrait("hugie.webp",hugBeta,"HoYoverse 게임 일러스트 · Gachabase 테스트"),
+ why:"리두 타임스 기자입니다. 공식 방송에서 HP 최대치 기반 치확 증가, 공중 공격 및 그로기 기간 궁극기 집중 공격이 공개되었습니다. HP 사용과 연격 조건, 관입 피해 수치는 테스트판 기준입니다.",
  evidence:"공식 프로필과 v3.5.3 D21468887에 기반합니다. 공개된 커뮤니티 전투 기록은 베타 4건으로 적어 정규 순위를 결정하지 않습니다.",revisit:"정식 출시 후 HP 기준, 그로기 구간 콤보 회전, W-엔진별 치확 초과 및 위험한 강습전 성능 확인.",
  party:previewTeam(["휴기 허먼드","노르마","루시아"],["명파 딜러","격파 / 콤보","관입력·HP 지원"]),partyNote:"노르마 대신 귤복복·다이아린·리카온을 비교합니다. 지원 또는 격파 동료의 추가 능력 조건을 충족하세요.",
- previewBuild:[["핵심 스킬 · 최신 테스트","HP 1당 관입력 0.1; 얼음 스킬은 방어력을 무시하는 관입 피해. 공중 연계로 콤보 저장, 강화 특수 스킬 마무리, 궁극기로 강화 콤보 획득. 지원 또는 격파/동일 진영 동료 조건 시 얼음 피해 +20%. 낮은 HP에서는 보호막·대기 회복 효과."],["추천 W-엔진","전용 명파 W-엔진(공식 이름 미확정): HP·치피 및 강화 특수 스킬 얼음 관입 피해. 이드하리 전용 엔진(HP 감소 조건), Cauldron of Clarity, Radiowave Journey 등 명파 엔진 후보."],["디스크","운규 이야기 4세트 + HP 또는 치피 2세트. 4번 치피/HP%, 5번 얼음 피해/HP%, 6번 HP%. 치확 과포화 방지."],["필수·종결 스탯","v3.5.3 테스트 초기 HP 11,500 초과 400당 치확 +2%p, 19,500에서 +40%p 상한. 초기 HP 19,500은 버프 발동 목표이지 종결 확정값이 아닙니다. HP와 관입력, 실전 치확 100% 이내, 치피 순으로 비교."],["육성","명파 인증 배지, 얼음 칩, 핵심 재료 후보 확인. 핵심 → 특수 → 콤보 순으로 투자하고 정식 출시 수치 확인."]],
- links:[previewLink("공식 에이전트 프로필",hugOfficial),previewLink("3.5.3 테스트 데이터",hugBeta),previewLink("베타 전투 자료","https://zzz.analytics.moe/wiki/agents/hugie"),previewLink("테스트 장비/스탯","https://www.icy-veins.com/zenless-zone-zero/hugie-guide-best-builds"),previewLink("한국어 파티 분석","https://tradee.gg/ko/blog/zenless-zone-zero/hugie-build-guide")]}
+ previewBuild:[["핵심 스킬 · 최신 테스트","HP 1당 관입력 0.1; 얼음 스킬은 방어력을 무시하는 관입 피해. 공중 연계로 콤보 저장, 강화 특수 스킬 마무리, 궁극기로 강화 콤보 획득. 지원 또는 격파/동일 진영 동료 조건 시 얼음 피해 +20%. 낮은 HP에서는 보호막·대기 회복 효과."],["추천 W-엔진","공식 공개 S급 전용 깃털에 숨긴 칼날. 테스트판 HP·치피 및 강화 특수 스킬 얼음 관입 피해 효과는 변경 가능. 이드하리 전용 엔진(HP 감소 조건), Cauldron of Clarity, Radiowave Journey 등 명파 엔진 후보."],["디스크","운규 이야기 4세트 + HP 또는 치피 2세트. 4번 치피/HP%, 5번 얼음 피해/HP%, 6번 HP%. 치확 과포화 방지."],["필수·종결 스탯","v3.5.3 테스트 초기 HP 11,500 초과 400당 치확 +2%p, 19,500에서 +40%p 상한. 초기 HP 19,500은 버프 발동 목표이지 종결 확정값이 아닙니다. HP와 관입력, 실전 치확 100% 이내, 치피 순으로 비교."],["육성","명파 인증 배지, 얼음 칩, 핵심 재료 후보 확인. 핵심 → 특수 → 콤보 순으로 투자하고 정식 출시 수치 확인."]],
+ links:[previewLink("3.5 공식 방송 정보 일람","https://game.naver.com/lounge/ZZZ/board/detail/8643093"),previewLink("공식 에이전트 프로필",hugOfficial),previewLink("3.5.3 테스트 데이터",hugBeta),previewLink("베타 전투 자료","https://zzz.analytics.moe/wiki/agents/hugie"),previewLink("테스트 장비/스탯","https://www.icy-veins.com/zenless-zone-zero/hugie-guide-best-builds"),previewLink("한국어 파티 분석","https://tradee.gg/ko/blog/zenless-zone-zero/hugie-build-guide")]}
 );
 const kafkaPreview=prereleaseTiers["젠레스 존 제로"].find(c=>c.name==="카프카");
 Object.assign(kafkaPreview,{
@@ -462,8 +462,8 @@ const previewOfficialMetadata={
   },
   "젠레스 존 제로":{
     "카프카":{officialTypes:["path","element"],officialRarity:true,publicMeta:"3.4 후반 · 2027년 1월 1일 합류 예정"},
-    "세실리아 로레이":{officialTypes:["path","element"],officialRarity:true,publicMeta:"공식 에이전트 파일 공개 · 채널 일정 미확정"},
-    "휴기 허먼드":{officialTypes:["path","element"],officialRarity:true,publicMeta:"공식 에이전트 파일 공개 · 채널 일정 미확정"}
+    "세실리아 로레이":{officialTypes:["path","element"],officialRarity:true,publicMeta:"3.5 전반 · 1월 13일 업데이트 후 ~ 2월 3일 12:59 KST"},
+    "휴기 허먼드":{officialTypes:["path","element"],officialRarity:true,publicMeta:"3.5 후반 · 2월 3일 13:00 ~ 2월 23일 15:59 KST"}
   }
 };
 for(const [game,entries] of Object.entries(prereleaseTiers))for(const entry of entries){
