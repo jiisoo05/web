@@ -17,7 +17,7 @@ const rankBasis = {
   '스타레일':'4.8 출시 초기 · 엘렌/아스트라 야오 참고 평가, 기존 4.7 실전 기록 유지',
   '원신':'원신 7.3 · 기존 캐릭터는 7.2 실전 기록 참고 · 7.3 신규 2명은 편집 기준',
   '명조':'4.0 전반 · 안나 출시 초기 평가 / 기존 3.8 실전 기록 유지',
-  '젠레스 존 제로':'3.4 전반 · 시유 방어전 격변 구간과 위험한 강습전 일반 시련'
+  '젠레스 존 제로':'3.4 후반 · 카프카 출시 초기 잠정 평가 / 기존 실전 기록 유지'
 };
 function applyGameRankings(){
   for(const [game,roster] of Object.entries(gameCharacters)){
@@ -127,11 +127,12 @@ function showRankNote(){
   const notes=Object.entries(conditions).map(([name,note])=>
     '<li><strong>'+escapeHTML(name)+'</strong> · '+escapeHTML(note)+'</li>').join('');
   document.querySelector('#rankNote').innerHTML=
-    '<strong>'+escapeHTML(rankBasis[currentGame])+'</strong> · '+(currentGame==='스타레일'?'2026. 12. 23':currentGame==='명조'?'2026. 12. 22':'2026. 12. 16')+' 기준<br>'+
+    '<strong>'+escapeHTML(rankBasis[currentGame])+'</strong> · '+(currentGame==='스타레일'?'2026. 12. 23':currentGame==='명조'?'2026. 12. 22':currentGame==='젠레스 존 제로'?'2027. 01. 01':'2026. 12. 16')+' 기준<br>'+
     '역할과 추천 파티에서의 기여도를 종합한 참고용 티어입니다. 같은 티어 안의 순서는 성능 차이를 의미하지 않습니다.'+
     '<details class="book-links"><summary>캐릭터별 평가 조건</summary><ul>'+notes+'</ul>'+
     (hold?'<p>정규 순위 보류 · '+escapeHTML(hold)+'</p>':'')+'</details>'+
-    '<details class="book-links"><summary>티어표 출처</summary>'+guideLinks(links)+'</details>';
+    '<details class="book-links"><summary>티어표 출처</summary>'+guideLinks(links)+'</details>'+
+    (currentGame==='젠레스 존 제로' && Date.now() < Date.parse('2027-01-12T04:59:59+09:00') ? '<p class="book-version"><img src="./images/redeem-rewards/zzz-poly.webp" alt="폴리크롬" width="32" height="32" style="vertical-align:middle"> <strong>서프라이즈 배송 중 · 폴리크롬 1,600</strong><br>2027. 1. 1. 11:00 ~ 1. 12. 04:59 (KST) · 인게임 누적 7일 로그인, 로프넷 Lv.5 이상·프롤로그 「토끼와 로프」 완료·이벤트 해금. HoYoLAB 웹 출석과 별도입니다. <a href="https://zenless.hoyoverse.com/ko-kr/news/168539" target="_blank" rel="noopener">공식 안내</a></p>' : '');
 }
 function guideProse(value){
   if(!value)return '';

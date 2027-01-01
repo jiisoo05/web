@@ -648,6 +648,19 @@
       "source": "https://askpetitplanet.com/ko/codes",
       "codes": [
         {
+          "code": "PTPL2027GIFT",
+          "reward": "루아 40",
+          "source": "https://x.com/PetitPlanetGame/status/2138666509362745666",
+          "expiresAt": "2027-04-01T00:59:00+09:00",
+          "official": true,
+          "items": [
+            [
+              "pp-lua",
+              40
+            ]
+          ]
+        },
+        {
           "code": "EB6BZW2FK4YV",
           "reward": "바다 호루라기 1 · 루아 60",
           "items": [

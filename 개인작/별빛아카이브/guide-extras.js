@@ -124,7 +124,7 @@ async function addGuideExtras(page, character) {
   if(!data){showExtraFailure(content);return;}
   const [records, icons] = data;
   if (!content.isConnected || currentGame !== game) return;
-  const info = records[character.name];
+  const info = records[character.name] || (key==='zzz' && character.name==='카프카' ? archiveKafkaExtra : null);
   if (!info) {
     // 기존 압축 공략에 아직 등록되지 않은 출시 캐릭터에만 적용합니다.
     const patch=key==='genshin'?genshinPatchMaterialInfo(gameBooks[game]?.characters[character.name],records):null;
