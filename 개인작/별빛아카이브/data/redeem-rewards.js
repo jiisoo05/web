@@ -1,6 +1,13 @@
 (() => {
   "use strict";
   const items = {
+  // New Year game data icons from Alioth.wiki and Tooltip.GG.
+  "gi-everwinter": {"name":"영원한 겨울의 은혜","game":"원신","icon":"./images/redeem-rewards/gi-everwinter.webp"},
+  "gi-order": {"name":"아침의 질서","game":"원신","icon":"./images/redeem-rewards/gi-order.webp"},
+  "gi-energy-meal": {"name":"에너지 보충식","game":"원신","icon":"./images/redeem-rewards/gi-energy-meal.webp"},
+  "gi-hoarfrost": {"name":"눈서리꽃 수프","game":"원신","icon":"./images/redeem-rewards/gi-hoarfrost.webp"},
+  "gi-aria": {"name":"비늘빛 아리아","game":"원신","icon":"./images/redeem-rewards/gi-aria.webp"},
+  "sp-stabilizer": {"name":"안정제","game":"실버 팰리스","icon":"./images/redeem-rewards/sp-stabilizer.webp"},
   "gi-gem": {
     "name": "원석",
     "game": "원신",
@@ -273,6 +280,7 @@
   }
 };
   window.archiveBroadcastRewards = {
+  "원신": {"GENSHIN2026RADIO":[["gi-gem",30],["gi-hero",3],["gi-mystic",3]]},
   // Official 3.5 special program: https://game.naver.com/lounge/ZZZ/board/detail/8643093
   "젠레스 존 제로": {
     "WITHCECILIA": [["zzz-poly", 300], ["zzz-denny", 30000], ["zzz-senior-log", 2], ["zzz-energy-module", 3]]

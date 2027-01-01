@@ -1,11 +1,69 @@
 {
-  "checkedOn": "2026-12-28",
+  "checkedOn": "2027-01-01",
   "games": {
     "원신": {
       "redeemUrl": "https://genshin.hoyoverse.com/ko/gift",
       "instructions": "모험 등급 10 이상. 서버를 확인하고 입력한 뒤 인게임 우편을 확인하세요.",
       "source": "https://gachafeed.moe/genshin/codes/",
       "codes": [
+        {
+          "code": "TSARITSA",
+          "reward": "원석 30 · 모라 20,000 · 영웅의 경험 2",
+          "source": "https://www.hoyolab.com/article/47989075",
+          "official": true,
+          "expiresAt": "2027-01-31T01:00:00+09:00",
+          "items": [
+            [
+              "gi-gem",
+              30
+            ],
+            [
+              "gi-mora",
+              20000
+            ],
+            [
+              "gi-hero",
+              2
+            ]
+          ]
+        },
+        {
+          "code": "HAPPYNEWYEAR",
+          "reward": "모라 20,000 · 영웅의 경험 3 · 특제 요리 5종 각 1",
+          "source": "https://genshin.hoyoverse.com/en/news/detail/168500",
+          "official": true,
+          "expiresAt": "2027-01-10T01:00:00+09:00",
+          "items": [
+            [
+              "gi-mora",
+              20000
+            ],
+            [
+              "gi-hero",
+              3
+            ],
+            [
+              "gi-everwinter",
+              1
+            ],
+            [
+              "gi-order",
+              1
+            ],
+            [
+              "gi-energy-meal",
+              1
+            ],
+            [
+              "gi-hoarfrost",
+              1
+            ],
+            [
+              "gi-aria",
+              1
+            ]
+          ]
+        },
         {
           "code": "ULBBS93Q1I7R",
           "reward": "모라 10,000 · 모험가의 경험 10 · 정제용 광물 5 · 절운고추 치킨 5 · 생선 볶음면 5",
@@ -184,6 +242,19 @@
       "instructions": "서버를 확인하고 입력한 뒤 인게임 우편을 확인하세요.",
       "source": "https://timesaver.gg/blog/honkai-star-rail-codes",
       "codes": [
+        {
+          "code": "5S6ZHRWTDNJB",
+          "reward": "성옥 60",
+          "source": "https://gachafeed.moe/hsr/codes/",
+          "kind": "커뮤니티 사용 가능 목록",
+          "items": [
+            [
+              "sr-jade",
+              60
+            ]
+          ],
+          "note": "1월 1일 복수 코드 목록 기준. 공식 만료일 확인 전이며 계정별 실제 사용 가능 여부는 교환 화면에서 확인하세요."
+        },
         {
           "code": "STARRAILZZZERO",
           "reward": "여행 가이드 3 · ≪복슬복슬호≫ 다기능 응원봉 2",

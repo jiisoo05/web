@@ -25,17 +25,19 @@
     "channel": "UCcum1rCJ5GJeQ_xv0xrohqg",
     "redeemUrl": "https://genshin.hoyoverse.com/gift",
     "broadcast": {
-      "id": "Txo97chYKFU",
-      "title": "7.3 버전 특별 방송",
-      "startsAt": "2026-12-04T21:00:00+09:00",
-      "expiresAt": "2026-12-07T13:00:00+09:00",
-      "codes": [],
-      "source": "https://www.youtube.com/watch?v=Txo97chYKFU"
+      "id": "UMBscyHucDE",
+      "title": "원신｜2026 특별 라디오",
+      "startsAt": "2026-12-31T21:00:00+09:00",
+      "expiresAt": "2027-01-14T00:59:59+09:00",
+      "codes": [
+        "GENSHIN2026RADIO"
+      ],
+      "source": "https://www.youtube.com/watch?v=UMBscyHucDE"
     },
     "latest": {
-      "id": "TV8AL_O0qzM",
-      "title": "원신｜「스네즈나야 특별 배급소」 여행자와 함께한 따뜻한 순간",
-      "publishedAt": "2026-12-31T06:00:32+00:00",
+      "id": "UMBscyHucDE",
+      "title": "원신｜2026 특별 라디오",
+      "publishedAt": "2026-12-31T21:00:00+09:00",
       "short": false
     }
   },
