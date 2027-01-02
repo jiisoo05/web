@@ -29,6 +29,8 @@
     a.href = href; a.target = "_blank"; a.rel = "noopener noreferrer";
     return a;
   };
+  const travelCard = $("#sp-travel-guide");
+  if(travelCard && Date.now() >= Date.parse("2027-01-14T05:00:00+09:00")) travelCard.hidden = true;
   const sk = new URLSearchParams(location.search);
   const slug = "silver-palace";
   const game = "실버 팰리스";
@@ -140,6 +142,7 @@
       ["red-rose","붉은 장미","2027-01-04","1.0 후반","https://x.com/SilverPalace_EN/status/2128323335775772703"],
       ["bunsen","분젠","2027-01-25","1.1","https://x.com/SilverPalace_EN/status/2129772901847216159"]
     ]){
+      if(data.guides[key] || (key==="red-rose" && data.guides.redrose)) continue;
       const card=el("article","sp-upcoming-card"); card.dataset.upcoming=key;
       const art=link(imgBase+"upcoming/"+key+"-art.webp","");
       art.className="sp-upcoming-image";
@@ -150,8 +153,67 @@
       const when=el("time","sp-muted","2027년 1월 "+Number(date.slice(-2))+"일");when.dateTime=date;
       body.append(when,el("p","sp-upcoming-source"));
       body.lastElementChild.append(link(reveal,"공식 캐릭터 소개"));
+      if(key==="red-rose"){
+        body.append(el("p","sp-muted","★★★★★ · 연소 · 세이비어 · 쌍권총"));
+        const a=el("a","sp-upcoming-guide-link","출시 전 추천 세팅·파티 보기");a.href="#sp-red-rose-preview";body.append(a);
+      }
       card.append(art,body);previews.append(card);
     }
+  }
+  if(previews && previews.querySelector('[data-upcoming="red-rose"]')){
+    const rr=el("section","sp-box sp-red-rose-preview");rr.id="sp-red-rose-preview";
+    rr.append(el("h4","","붉은 장미 · 출시 전 공략"),el("p","sp-muted","2027.01.02 검토 · 공식 PV 공개 / 출시 예정(1월 4일~25일) · 아래 전투·육성 수치는 공개 게임 자료 기반 사전 준비용이며 정식 출시 후 확인합니다. 비교 가능한 실전 표본이 없어 티어와 종결 스펙은 평가 보류입니다."));
+    rr.append(el("p","","연소 주력 딜러의 피해를 끌어올리는 지원형입니다. 자체 회복이나 보호막 대신 팀 피해 증폭, 치명타 피해, 연소 피해 증가를 제공할 것으로 예상됩니다."));
+    const type=el("div","forecast-type-row");
+    type.append(el("span","forecast-type-chip","★★★★★"),el("span","forecast-type-chip","연소"),el("span","forecast-type-chip","세이비어"),el("span","forecast-type-chip","쌍권총"));rr.append(type);
+    const play=pane(rr,"red-rose-play","스킬 우선순위와 운용","출시 전 공개 데이터 기준 · 스킬 → 필살기 → 기습기 → 일반 공격, 패시브 별도 해금");
+    list(play,[
+      "막간의 데뷔(기습기): 교대 게이지가 찼을 때 등장해 꽃잎 6장을 확보합니다. 기습기가 없다면 일반 공격 1·3·5타에서 1·2·3장, 2단 차지로 3장을 모읍니다.",
+      "장미는 곧 전쟁(스킬): 꽃잎 6장을 모두 사용한 뒤 경쾌한 리듬에 들어갑니다. 10초 안에 일반 공격을 길게 눌러 진홍빛 만개를 마쳐야 팀 피해 증폭 20%와 장미꽃 3송이(적중 조건)를 받습니다. 바로 교대하지 마세요.",
+      "블루밍 피날레(필살기): 파티 치명타 피해 40%에 자신의 공격력 100당 1%p를 더합니다(추가분 최대 20%p). 마무리에 장미꽃 8송이를 남깁니다.",
+      "무대 준비(패시브): 꽃은 5초 후 또는 연소 공격을 받으면 터집니다. 폭발 적중 시 팀 연소 피해 2%씩 최대 5중첩. 버프들은 50초 지속 기준입니다."
+    ]);
+    const st=pane(rr,"red-rose-stats","추천 주옵션과 조건","필살기 충전 효율 우선, 회전이 충분하면 공격력. 125%는 특정 장비 발동 조건이지 모든 세팅의 필수 컷이 아닙니다.");
+    grid(st,[
+      tile("ui/icons/equipment.webp","머리 · 공격력 / 목걸이 · 공격력%","권장","꽃들과 운명 5성 부위별 추가 능력치 공개 자료: 공격력+162 및 공격력+15%."),
+      tile("ui/icons/equipment.webp","보조 무기 · 필살기 충전 효율 / 장신구 · 공격력%","권장","동일 세트 기준 +22.5% 및 +10%. 공격력 2,000은 필살기 치명타 피해 추가분 상한에 대응하는 수치로, 실제 필수/종결 컷은 아닙니다.")
+    ]);
+    const eq=pane(rr,"red-rose-equipment","동기 · 장비 · 깨달음","공개 데이터의 1단계 동기와 장비 세트 기준. 실제 장비 획득 및 효과는 출시 후 검증합니다.");
+    grid(eq,[
+      tile(null,"피의 세례 수수께끼","5성 · 전용","장미 전쟁 독백 예정. 공격력 22%, 기습기 후 본인 연소 피해 +12%(16초), 스킬 사용 시 파티 연소 피해 +10%씩 최대 2중첩(50초)."),
+      tile("motive-art/12045001.webp","상아탑 수수께끼","4성 · 대체","충전 효율 21%, 기습기·스킬로 팀 공격력 3%씩 최대 2중첩. 다른 속성 딜러와도 쓰기 좋습니다."),
+      tile("motive-art/12055003.webp","백설공주 수수께끼","5성 · 대체","충전 효율 21%, 필살기로 팀 공격력 8%를 50초 지원합니다."),
+      tile("motive-art/12035001.webp","납탄의 수수께끼","3성 · 초기","필살기 충전 효율 12%, 기습기 후 자신의 피해 증가. 전용 연소 지원은 대체하지 못합니다."),
+      tile(null,"꽃들과 운명","4세트 · 도주범의 계략","연소 피해를 주면 같은 속성의 다른 파티원 공격력 12% 증가(50초). 연소 주력 중심."),
+      tile("gear/4.webp","실버 스트림 이전의 빛","4세트 · 기사의 결투","충전 효율 125% 이상에서 기습기 발동 시 팀 치명타 피해 20.2%를 50초 지원. 범용 치명타 파티 후보."),
+      tile(null,"빨간 구두","깨달음 · 찬란한 세월 Ⅳ~Ⅵ","필살기 사용 후 연소 피해가 3중첩까지 4%씩 증가하는 공개 효과. 연소 파티용."),
+      tile(null,"신부와 빵 도둑","깨달음 · 대체","같은 속성 파티원의 치명타 피해 19.2%를 높이는 후보. 전용 수치와 발동은 출시 후 확인합니다.")
+    ]);
+    const team=pane(rr,"red-rose-team","예상 파티","연소 주력 + 제압 + 붉은 장미 + 생존. 정식 비교 전 추천 예시입니다.");
+    grid(team,[
+      tile(photos("cinderella"),"신데렐라","주력","연소 연타로 장미꽃을 터뜨리고 버프 지속 시간 동안 강화 공격을 활용합니다.","sp-party"),
+      tile(photos("cordelia"),"코델리아","제압","연소 속성을 유지하며 그로기 구간을 만듭니다. 틴슬리로 바꾸면 제압은 유지되지만 연소 연계가 줄어듭니다.","sp-party"),
+      tile("upcoming/red-rose-portrait.webp","붉은 장미","지원 · 출시 예정","기습기→스킬→강화 홀드→필살기 순서로 버프 준비 후 교대합니다.","sp-party"),
+      tile(photos("gratia"),"그라티아","생존","공격 시간에 보호막을 유지합니다. 회복이 필요하면 퍼소가 대체 후보입니다.","sp-party")
+    ]);
+    const growth=pane(rr,"red-rose-mats","미리 모을 육성 재료","Lv.80 돌파 예상 합계 · 현행 공개 자료 기준(경험치 책과 수법 비용 별도).");
+    quantities(growth,[
+      ["items/ounce.png","온스",354000,"어젠다 · 자금 조달"],
+      ["growth/11740001.webp","정제 고온 원액",47,"잠재 능력 탐색 · 연소 실험"],
+      ["growth/41030004.webp","캔뱅이",93,"필드 채집"],
+      ...["견습","정식","고급","왕실"].map((n,i)=>["growth/"+(14020002+i*10000)+".webp",n+" 메이드의 명찰",[3,8,13,5][i],"메이드 협회"])
+    ]);
+    growth.append(el("h5","","수법 Lv.1→10 준비(공개 계산기 기본 설정)"));
+    quantities(growth,[
+      ...["본능","깨달음","챌린지","계승"].map((n,i)=>["growth/"+(11405001+i)+".webp","세이비어의 "+n,[35,32,32,52][i],"수법 축적 · 세이비어의 손길"]),
+      ["items/embryo.webp","병 속의 호문쿨루스 배아",36,"사건 회고 · 영원과 찰나"],
+      ["items/strands.webp","쌍둥이 실버 스트림",4,"내부 정보 교환"],
+      ["items/ounce.png","온스",1204750,"자금 조달"]
+    ]);
+    rr.append(el("p","sp-muted","천성 참고: 2단계 필살기 후 방어 무시 10%, 5단계 스킬 후 치명타 확률 +18%의 공개 수치가 있습니다. 출시 전 수치로 확정하지 않습니다."));
+    const refs=el("p","sp-muted");
+    refs.append(link("https://www.youtube.com/watch?v=CL-qrp7zQ5Y","공식 한국어 캐릭터 PV"),document.createTextNode(" · "),link("https://silvernia.dev/guides/builds/red-rose/","사전 빌드 및 파밍"),document.createTextNode(" · "),link("https://tooltip.gg/ko/silver-palace/characters/red-rose/","공개 스킬·육성 데이터"));rr.append(refs);
+    previews.after(rr);
   }
   if(previews){
     const watch=el("section","forecast-watch"); watch.setAttribute("aria-labelledby","sp-watch-title");

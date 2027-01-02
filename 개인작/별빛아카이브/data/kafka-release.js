@@ -955,11 +955,15 @@ const archiveKafkaExtra = {
     ]
   }
 };
+kafkaReleaseGuide.status="출시 초기 공략 · 1월 2일 공유 실전 기록 참고";
+kafkaReleaseGuide.checkedAt="2027. 01. 02";
+kafkaReleaseGuide.skillPriorityDetail += " 1월 2일 LaQoos 보유자 사용률: 위험한 강습전 65.1%(1/1~1/15), 시유 방어전 10.3%(12/24~1/7), 절망 강습전 10.0%(1/1~1/15); 전용 엔진 사용 87.9%. 공유 표본 모수 및 동일 투자 조건이 확인되지 않아 최초 잠정 티어를 유지합니다.";
+kafkaReleaseGuide.sources.push({label:"1/2 LaQoos 공유 전투 기록 · 표본 한계",url:"https://www.laqoos.com/ko-KR/zzz/characters/1651/active"});
 zzzBook.characters["카프카"]=kafkaReleaseGuide;
 Object.assign(zzzBook.metadata,{count:Object.keys(zzzBook.characters).length,roster:"3.4 후반 출시 기준",checkedAt:"2027-01-01 KST"});
 previewGames["젠레스 존 제로"].characters.push({"name":"카프카","id":1651,"path":"이상","element":"전기","alias":"Kafka","rarity":5,"image":"./images/zzz/kafka/portrait.webp","art":"./images/zzz/kafka/splash.webp","skills":[{"name":"고통 · 무질서한 메아리","path":"일반 공격","image":"./images/zzz/kafka/skill-0.webp"},{"name":"황혼의 사냥곡 · 황혼의 사냥곡·광상","path":"특수 스킬","image":"./images/zzz/kafka/skill-1.webp"},{"name":"그림자 추격 · 약탈","path":"회피","image":"./images/zzz/kafka/skill-2.webp"},{"name":"달빛 협주 · 어제에 바치는 만가","path":"콤보 스킬","image":"./images/zzz/kafka/skill-3.webp"},{"name":"다정한 손길 · 지배","path":"지원 스킬","image":"./images/zzz/kafka/skill-6.webp"},{"name":"종말의 소나타 · 자비와 무관한 용서","path":"핵심 스킬","image":"./images/zzz/kafka/skill-5.webp"}],"bonus":[],"tree":[]});
 previewGames["젠레스 존 제로"].weapons.push({"name":"거미가 남긴 악장","image":"./images/zzz/kafka/engine.webp","path":"W-엔진","code":14165});
 prereleaseTiers["젠레스 존 제로"]=prereleaseTiers["젠레스 존 제로"].filter(c=>c.name!=="카프카");
 rankings["젠레스 존 제로"].rows.splice(rankings["젠레스 존 제로"].rows.findIndex(x=>x[1]===0.5),0,["카프카",0.5,"이상","전기"]);
-rankings["젠레스 존 제로"].conditions["카프카"]="출시 초기 잠정 0.5 · 명함 혼돈 파티 기믹/사전 비교 기반, 위험한 강습전·시유 방어전 동일 투자 실전 표본 확보 후 재평가";
-rankings["젠레스 존 제로"].links.push({"label":"공식 3.4 후반 변조 기간","url":"https://zenless.hoyoverse.com/ko-kr/news/168538"},{"label":"3.4 출시판 한국어 게임 데이터(R21131851)","url":"https://zzz.gachabase.net/agents/1651/kafka/release?lang=ko"});
+rankings["젠레스 존 제로"].conditions["카프카"]="출시 초기 잠정 0.5 · 1/2 LaQoos 공유 기록의 보유자 사용률: 일반 강습전 65.1%, 시유 방어전 10.3%, 절망 강습전 10.0%. 집계 모수·보유율 표시 일관성·투자 조건 미확인으로 아직 티어를 바꾸지 않습니다.";
+rankings["젠레스 존 제로"].links.push({label:"1/2 LaQoos 공유 전투 기록 (공식 전체 통계 아님)",url:"https://www.laqoos.com/ko-KR/zzz/characters/1651/active"},{"label":"공식 3.4 후반 변조 기간","url":"https://zenless.hoyoverse.com/ko-kr/news/168538"},{"label":"3.4 출시판 한국어 게임 데이터(R21131851)","url":"https://zzz.gachabase.net/agents/1651/kafka/release?lang=ko"});
